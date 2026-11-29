@@ -1,6 +1,32 @@
 {
-  "derniere_mise_a_jour": "2026-11-28",
+  "derniere_mise_a_jour": "2026-11-29",
   "articles": [
+    {
+      "titre": "Séance publique du 28 novembre 2026 (matin) - Direct Sénat",
+      "date": "2026-11-28",
+      "type": "Repérage documentaire",
+      "statut": "Non vérifié — signalement RSS, à contrôler dans la source originale",
+      "resume": "Publication repérée automatiquement dans un flux d’actualités. Son contenu, sa date et ses affirmations n’ont pas été vérifiés indépendamment. Ouvrir la source avant toute conclusion.",
+      "sources": [
+        {
+          "titre": "Lien vers la publication repérée (Google Actualités)",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOcWVZVEhBc25vc3NTeWlUN3hOeXgtdFg4RVctOFRuWU1jZFVhZzB6SjF5Vk1YRUx6c3AwS1RMSFRYY1ByeWd2dl9KLVRNUTY1LVd1dnhyZVhkWHBQX25HN0lmN0Rramd0al8tekVHbEN0N1JIRmFfdW1IbEJqSW9ZVkppWE0yb0tOTmUtdTcwSlVtRzlQT2wtXw?oc=5"
+        }
+      ]
+    },
+    {
+      "titre": "Maintenir les pharmacies existantes dans les communes rurales - Sénat",
+      "date": "2026-11-28",
+      "type": "Repérage documentaire",
+      "statut": "Non vérifié — signalement RSS, à contrôler dans la source originale",
+      "resume": "Publication repérée automatiquement dans un flux d’actualités. Son contenu, sa date et ses affirmations n’ont pas été vérifiés indépendamment. Ouvrir la source avant toute conclusion.",
+      "sources": [
+        {
+          "titre": "Lien vers la publication repérée (Google Actualités)",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5LZ0pNam8tX1hMMjhtYW5iV2N5cGhjNHV1Q25aSE1HUTRTR1YtVXR2d3drWE5tZDdrZDM3R2M0VkhsOHJwN1ZHREJWcWRvSDhG?oc=5"
+        }
+      ]
+    },
     {
       "titre": "Séance publique du 26 novembre 2026 (après-midi) - Direct Sénat",
       "date": "2026-11-27",
@@ -145,6 +171,19 @@
       ]
     },
     {
+      "titre": "Communes de moins de 25 000 habitants : quelle perception de la sécurité informatique ? - Vie publique",
+      "date": "2026-11-27",
+      "type": "Repérage documentaire",
+      "statut": "Non vérifié — signalement RSS, à contrôler dans la source originale",
+      "resume": "Publication repérée automatiquement dans un flux d’actualités. Son contenu, sa date et ses affirmations n’ont pas été vérifiés indépendamment. Ouvrir la source avant toute conclusion.",
+      "sources": [
+        {
+          "titre": "Lien vers la publication repérée (Google Actualités)",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQMFl5WExRQTdpalNUZk4zd1RYdGRaZ1ltTVJScGk4S29ndGxteEg1Z2VhRWJxbnNPR1RPSGlXcmlRVmdtX0V2Mjd0eFRSMzFLVkFwNHB5UHVtNFQyc3E4bTFUX1NjQ0JxakdsZy1OZUtBR2daZnRSOGltbkNjbWhzcW5oTTNHZklHdWFWSTNxem1Gb3BJc1lFSHRnMWlHckZZRUo0?oc=5"
+        }
+      ]
+    },
+    {
       "titre": "UE : adoption du budget pour l'année 2027 - Vie publique",
       "date": "2026-11-26",
       "type": "Repérage documentaire",
@@ -206,6 +245,58 @@
         {
           "titre": "Lien vers la publication repérée (Google Actualités)",
           "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOaHFiWjY2UHZtLUF4d0RDWm5qeldKSlFlZUZISkpzTEs5LUtDX3dMeXg3akJ2dmFOWXJ3TWN2MnNsd3RTWEZlWDJwdHdTdHFZc0RYWnd2Y2hRVi03MGNtZWo5Smd1Yk5pMUpVT21PcHptcVhLbzlObTBzc0xJV2sxclFhQ2dxaGd6eVotWmVDMUZZc0Y1cDA5V3I5cUlYZExOaXdfclV2VzNiOW42TFNMNTU1dzFUam4xU0llRUZOVjZPY1pBTlZnRmY1MTFLRjJhNGU0WWN2WWMyUUx1d3c?oc=5"
+        }
+      ]
+    },
+    {
+      "titre": "Villes moyennes : des pistes pour mieux répondre aux réalités territoriales - Vie publique",
+      "date": "2026-11-26",
+      "type": "Repérage documentaire",
+      "statut": "Non vérifié — signalement RSS, à contrôler dans la source originale",
+      "resume": "Publication repérée automatiquement dans un flux d’actualités. Son contenu, sa date et ses affirmations n’ont pas été vérifiés indépendamment. Ouvrir la source avant toute conclusion.",
+      "sources": [
+        {
+          "titre": "Lien vers la publication repérée (Google Actualités)",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQUDA4Q1h4RlBJamxoT2I3aTM0SENKSlFBdkhURVp3ZFVhN0o4Rzh2X1FmalBnVk1lVHBYb0NpRGFsUWV6R0hKdHV2VndMM2pobkNvM1pZY1RBNFdNdmdSRmVmZ2lLSlJ4MGF3dzhpYW03NXBhZ3d4MUJGNm1SS0thd1V3LVdmakY1TDhDdDlweXBYbWZBR29ReHJXakhldTNtYWVGY2xfUFNtV0VK?oc=5"
+        }
+      ]
+    },
+    {
+      "titre": "L'Assemblée des idées - Assemblée nationale",
+      "date": "2026-11-26",
+      "type": "Repérage documentaire",
+      "statut": "Non vérifié — signalement RSS, à contrôler dans la source originale",
+      "resume": "Publication repérée automatiquement dans un flux d’actualités. Son contenu, sa date et ses affirmations n’ont pas été vérifiés indépendamment. Ouvrir la source avant toute conclusion.",
+      "sources": [
+        {
+          "titre": "Lien vers la publication repérée (Google Actualités)",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPcF84SE9VZXVILTJod3M2Y2h4TmotLWdXdXE2VURwTmRWQ0kwVXh3VVFZeW1ZeDhmaFZ0c3lXSXRqcy1PQ2tyTGk2aVR2aHRMVUpCOTBMOTd2Ri0wOWNWbjZFY2VyaG9uaktGS1lSRXlkSFI5VjFBeTNaRkdBRnkzWFlzTDVwbTJ6V1hlVQ?oc=5"
+        }
+      ]
+    },
+    {
+      "titre": "Ouverture de l’événement « Matatiki : L’art iconographique marquisien » - Assemblée nationale",
+      "date": "2026-11-26",
+      "type": "Repérage documentaire",
+      "statut": "Non vérifié — signalement RSS, à contrôler dans la source originale",
+      "resume": "Publication repérée automatiquement dans un flux d’actualités. Son contenu, sa date et ses affirmations n’ont pas été vérifiés indépendamment. Ouvrir la source avant toute conclusion.",
+      "sources": [
+        {
+          "titre": "Lien vers la publication repérée (Google Actualités)",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBGOVNfbDVUZ2NsNFRBRnVYZ3l6N1J3UnV6akEtQzdVdk9PZUZLcnhELU02dTIxVFUzQVJEMWFtd0ZYRllJcUptN0dmQTBWWFZuUEhJQjdYMEZ0d2lPUUdITGw5VzdHN01yY3dWUFRlNXctUzFLd0Q4?oc=5"
+        }
+      ]
+    },
+    {
+      "titre": "Séance publique du 26 novembre 2026 (matin) - Direct Sénat",
+      "date": "2026-11-26",
+      "type": "Repérage documentaire",
+      "statut": "Non vérifié — signalement RSS, à contrôler dans la source originale",
+      "resume": "Publication repérée automatiquement dans un flux d’actualités. Son contenu, sa date et ses affirmations n’ont pas été vérifiés indépendamment. Ouvrir la source avant toute conclusion.",
+      "sources": [
+        {
+          "titre": "Lien vers la publication repérée (Google Actualités)",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOX2NrVF9VTFh2QUh4NlZJRnBCUmVHNzVBVzMzaXdNZTJ5aktCeHh3czY5ZUoxTHNIaFpwanpmRFZDc2JDa2FCRmxxWXBZUlI3XzFhVHQ5d1VZcGFkN0VLUnhXazdkVVZuRTlvc1VFT0NXaUtsb2VJZDk3RDEzMEE1ckhBTE5mUDRJRzFBd3g2Qnh5aFozV3g4Uw?oc=5"
         }
       ]
     },
