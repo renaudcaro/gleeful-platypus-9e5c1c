@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "derniere_mise_a_jour": "2026-12-01",
+  "derniere_mise_a_jour": "2026-12-02",
   "description": "Base documentaire des propositions politiques pour la présidentielle française de 2027. Les absences ne signifient pas absence de position. Les propositions de partis ne sont pas nécessairement des engagements personnels pour 2027.",
   "personnalites": [
     "David Lisnard",
@@ -12372,6 +12372,633 @@
         {
           "titre": "Sport : le programme de Villepin pour 2027 - Sport Stratégies",
           "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBkWU42NXQ2c0JCNTZVcDlhekJrX0h5WXk5c3o0c2toaE1fdlJSRURDc2Zrd0dpaTBmRWdob0p4dnRIOWRXWDFrcHk0UnR2VGJCdi0wNVhLSmdwcHVMYloydWh6NEJYeV8tUUo5VEJYQUxpeEV2VU1PY04wUUZvdw?oc=5"
+        }
+      ]
+    },
+    {
+      "personnalite": "David Lisnard",
+      "theme": "Autres propositions",
+      "mesure": "SONDAGE. Présidentielle 2027 : David Lisnard mesuré pour la première fois au 2nd tour, s’il est le seul candidat de la droite et du centre - Sud Ouest",
+      "proposition": "Publication à examiner : aucune proposition précise encore vérifiée.",
+      "date": "2026-12-02",
+      "nature": "Repérage automatique dans un flux RSS",
+      "statut": "Non vérifié — à examiner",
+      "cout_annuel": null,
+      "cout_cinq_ans": null,
+      "financement": "Non documenté",
+      "analyse": "Source primaire et contexte à vérifier.",
+      "sources": [
+        {
+          "titre": "SONDAGE. Présidentielle 2027 : David Lisnard mesuré pour la première fois au 2nd tour, s’il est le seul candidat de la droite et du centre - Sud Ouest",
+          "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxQS216Y251QzBjTHpndUUtU3YwLTZVSnI4NUgwSmxYZEpjanNTWWxTMnk0ajJ0TlpnTE5ub0xnNFlXcGdsNGRwZjJhb2oxVFZqMkNtOGRoOTlJMTZyejFNMUd0TnNJVy1xMm1fZzhyRkxZeDFGM0ZvSmV1QXBadmRCZ0x0dUpyaDVPeHFMOXF4amswMmU1TEtCc1ozZ1VoaFkzWEtHN3MzRTRvMTBmMXROS1hFTlN5WWxHRk9BdHczODY4Tmc3OUp4cnB6c1RjWHlGZWV6U0RUNWdSWU13Y0JWdTVYcHNCVktYb0hJNnp0TUpaR09ub3oyTUZsdWNXOEVrOWFpNjBPMWdsT3otRTRfNjFZS2NvSnJZbHdvb2Z5WFctQQ?oc=5"
+        }
+      ]
+    },
+    {
+      "personnalite": "David Lisnard",
+      "theme": "Autres propositions",
+      "mesure": "« David Lisnard est-il en train de s’imposer comme l’adversaire du RN ou comme celui qui achèvera de lui dégager le terrain ? » - Le Monde.fr",
+      "proposition": "Publication à examiner : aucune proposition précise encore vérifiée.",
+      "date": "2026-12-01",
+      "nature": "Repérage automatique dans un flux RSS",
+      "statut": "Non vérifié — à examiner",
+      "cout_annuel": null,
+      "cout_cinq_ans": null,
+      "financement": "Non documenté",
+      "analyse": "Source primaire et contexte à vérifier.",
+      "sources": [
+        {
+          "titre": "« David Lisnard est-il en train de s’imposer comme l’adversaire du RN ou comme celui qui achèvera de lui dégager le terrain ? » - Le Monde.fr",
+          "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxQeDBaVWxRbWVNSURwT3A1cFVTRmZVdzh6djBTcW5xWFJMdVgtZ1l2dG5VZXdFUUZKNGxfU2RkcTRidGFsZ2xMbGVsbjcxWThCTkxmSDY0QVpvRW15OHdtLWVXYWRqN2pfWG9hOHpoVTFHcVgtZk1obHlXZThoMVlJaFFqSE55eFhNZ2o5aUw1WkgtSTNTdVBibGxocHVhN2p2R09aZElEM1BSajY2bmJFa1l0U0kwbzBwcnp6LXRuX3hlSVBfQmZDWlhaaW9OTEpvSkNXVWVyRDRTckZhdjZoTDhhYnFsY0FSQ2JLX25Jc2ozS1BOZUZKd2hUR3UxSjc4VFZPdVJ3UFQzeXRVR0tOZGFIUUtFQQ?oc=5"
+        }
+      ]
+    },
+    {
+      "personnalite": "David Lisnard",
+      "theme": "Autres propositions",
+      "mesure": "Présidentielle 2027 : un nouveau sondage donne David Lisnard qualifié au second tour face à Marine Le Pen en cas d'union de la droite et du centre - RTL",
+      "proposition": "Publication à examiner : aucune proposition précise encore vérifiée.",
+      "date": "2026-12-01",
+      "nature": "Repérage automatique dans un flux RSS",
+      "statut": "Non vérifié — à examiner",
+      "cout_annuel": null,
+      "cout_cinq_ans": null,
+      "financement": "Non documenté",
+      "analyse": "Source primaire et contexte à vérifier.",
+      "sources": [
+        {
+          "titre": "Présidentielle 2027 : un nouveau sondage donne David Lisnard qualifié au second tour face à Marine Le Pen en cas d'union de la droite et du centre - RTL",
+          "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxNUkEtcXJEZmhfZ0dDbVMxd05zVFBfNXNsWHFhQldlV1ptREpaaTN4NFB5Ry1jSTF0SklvMEg2MGFnOUtSWTNwamhJWjRUdEdLcndjVS1lOE1wUGRLU2dHTW1Bd2xZYXhkNGlQV2lqaEExaDhSV202aHJad3VRay1ycUo4N3lpV2tsd1Rza1dsU3lfSG1wSDRlZXpHSzVNdHlkMWJWTWtmMFpWOERiV2R1bmNsZ2FaUTRXVTVMSE5oRTlEOHh2bWpmaTR6Tlg3SVVQWXlNcXl2VHRRSzNxX1JpMzNMdjJWeHJMTHJLdURfMW83SU55eFdMYmlTNHR0TjB0cGU3NndsQk13WERHdTJnd1NsWTI?oc=5"
+        }
+      ]
+    },
+    {
+      "personnalite": "David Lisnard",
+      "theme": "Autres propositions",
+      "mesure": "David Lisnard : du racisme à l’anti-science, il se passe toujours quelque chose - Bon Pote",
+      "proposition": "Publication à examiner : aucune proposition précise encore vérifiée.",
+      "date": "2026-12-01",
+      "nature": "Repérage automatique dans un flux RSS",
+      "statut": "Non vérifié — à examiner",
+      "cout_annuel": null,
+      "cout_cinq_ans": null,
+      "financement": "Non documenté",
+      "analyse": "Source primaire et contexte à vérifier.",
+      "sources": [
+        {
+          "titre": "David Lisnard : du racisme à l’anti-science, il se passe toujours quelque chose - Bon Pote",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNdWpmVXp6VVJVbXBaZXY0cklOREY3bTlRbVhnd2J4aTltdC0zTzRNMlpYN3RXWUN3RUpITzJLOTZOaHdSU083U0dvdnNGWmotNDZTM0xaSDM5amdvUkVoMmFRWUFHU0Vlc291dXd1U3NuNTVScktjTV8tZmgtS0JJRGVxemNxNUNLeGxOXzQyWXJsS3d5NU1lalc4Qnc?oc=5"
+        }
+      ]
+    },
+    {
+      "personnalite": "David Lisnard",
+      "theme": "Autres propositions",
+      "mesure": "Présidentielle 2027 : David Lisnard qualifié au second tour en cas de candidature unique de la droite et du centre, selon un nouveau sondage - CNews",
+      "proposition": "Publication à examiner : aucune proposition précise encore vérifiée.",
+      "date": "2026-12-01",
+      "nature": "Repérage automatique dans un flux RSS",
+      "statut": "Non vérifié — à examiner",
+      "cout_annuel": null,
+      "cout_cinq_ans": null,
+      "financement": "Non documenté",
+      "analyse": "Source primaire et contexte à vérifier.",
+      "sources": [
+        {
+          "titre": "Présidentielle 2027 : David Lisnard qualifié au second tour en cas de candidature unique de la droite et du centre, selon un nouveau sondage - CNews",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOcW5Ucmw3MFUyTUs5QUdaSzdmZmw4RkhydkhuSEdqeTNFRENqa21mc1EzR1lwci1uRUVvUTlWWmhJWm5fa0xqa1NSd0dHSVZVdTROS2toS2N6VUhKQWdGNDdnamhwcGlnQmJqb18wMF9ONFFYTV9OU000TEQ0YUwzSWZBMVBoLXFNTWxpRjV5N2FaMnhPVzdrQjltRkwtdmJiY2ZKaVM1SFZCSFRpQTlMajh3NWFSczZhNEE?oc=5"
+        }
+      ]
+    },
+    {
+      "personnalite": "Édouard Philippe",
+      "theme": "Europe",
+      "mesure": "Programmes de la présidentielle 2027 : l'Europe combative d'Édouard Philippe - Touteleurope.eu",
+      "proposition": "Publication à examiner : aucune proposition précise encore vérifiée.",
+      "date": "2026-12-01",
+      "nature": "Repérage automatique dans un flux RSS",
+      "statut": "Non vérifié — à examiner",
+      "cout_annuel": null,
+      "cout_cinq_ans": null,
+      "financement": "Non documenté",
+      "analyse": "Source primaire et contexte à vérifier.",
+      "sources": [
+        {
+          "titre": "Programmes de la présidentielle 2027 : l'Europe combative d'Édouard Philippe - Touteleurope.eu",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPM3ROcVotVGxDU0p3aEZodmJMV2o4QzFxcW1LcmVJRFFpU1ptaHpiRjNWX0hFbHBkQlNmRm1IS3hULVRDenhXWVBjbGZETUhuVFlKUktNRmFLR1RSYmxXdXEwSnJWVnF1OTdwOE93aEx3cTFZU1NhRThKVFRmQWNQdWdLekIxSHpPVnpBY3lCQi1ZdjR0NUlHUW93MkpMUkVnM1lXME9obG0yQWo3eUcxeGtwb3BFamlJR2dZc1FOZkd3dW9wWDNzXzJIbHJ2TWEz?oc=5"
+        }
+      ]
+    },
+    {
+      "personnalite": "Édouard Philippe",
+      "theme": "Santé",
+      "mesure": "Présidentielle 2027 : le programme santé très libéral d’Edouard Philippe - Medscape",
+      "proposition": "Publication à examiner : aucune proposition précise encore vérifiée.",
+      "date": "2026-12-01",
+      "nature": "Repérage automatique dans un flux RSS",
+      "statut": "Non vérifié — à examiner",
+      "cout_annuel": null,
+      "cout_cinq_ans": null,
+      "financement": "Non documenté",
+      "analyse": "Source primaire et contexte à vérifier.",
+      "sources": [
+        {
+          "titre": "Présidentielle 2027 : le programme santé très libéral d’Edouard Philippe - Medscape",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOYXJOa04zRzRxbVFxakJ2eGtmcjYzWWV6MS1qNHlnLTQtV1hMTnhFSkVqeWEyV3NsUnd6NWRYcGg0ejROUHBHOC1RN3RyX0Q2d2RKQjZfRkFyZ2F5X1BIVFVFMDdpUkpENldYTnJhbndHR1lmeXRBXzk5NzBtdWZSUlVqd1VEZHI3dU5SZUxLUjdwUDRteExvSkFGS0JnREt0dXpCU0hkRmRCUQ?oc=5"
+        }
+      ]
+    },
+    {
+      "personnalite": "Édouard Philippe",
+      "theme": "Autres propositions",
+      "mesure": "Présidentielle 2027 : qui est Édouard Philippe ? Prises de position, programme, soutiens… tout ce qu’il faut savoir sur le candidat Horizons - Midi Libre",
+      "proposition": "Publication à examiner : aucune proposition précise encore vérifiée.",
+      "date": "2026-12-01",
+      "nature": "Repérage automatique dans un flux RSS",
+      "statut": "Non vérifié — à examiner",
+      "cout_annuel": null,
+      "cout_cinq_ans": null,
+      "financement": "Non documenté",
+      "analyse": "Source primaire et contexte à vérifier.",
+      "sources": [
+        {
+          "titre": "Présidentielle 2027 : qui est Édouard Philippe ? Prises de position, programme, soutiens… tout ce qu’il faut savoir sur le candidat Horizons - Midi Libre",
+          "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxPc3NVbXQyUnJtNGs5cUxZemZIUkZrODJSYWMxdzRfa3NiRFhVS1RrWmdvaUltM18zYjRVZHN2UUlUYjJybnJnRHJ5TnNiZzU4TEFIR2xBNHIxRGZ6bVAybm9LY2V4TllsUWI0LXczQ2pBc3lweUdESGdhVXJUS1c0bmdIT3ZjNnFKXzFCc3VlanlFS1h4Q0Z5N1BNbTZ1Uy13R2hDZHZRME55N3pnODBSWWhFeGplVkVJQkVlSHJ3MjlXVDE4c2V2dDFwYXRud1FDd2JXLVZLcGJvRDJnbGUwYVItRWZMTXNVSFJCZnM1RFpka0VnWlRBTDFWRWduQ3dZSFF4YkJqdXh4NVFWVjV0Q3MybGdsWm5KUFQ0?oc=5"
+        }
+      ]
+    },
+    {
+      "personnalite": "Édouard Philippe",
+      "theme": "Europe",
+      "mesure": "Primaire : quelles suites après le statu quo entre Edouard Philippe, Gabriel Attal, Bruno Retailleau et David Lisnard ? - Europe 1",
+      "proposition": "Publication à examiner : aucune proposition précise encore vérifiée.",
+      "date": "2026-12-01",
+      "nature": "Repérage automatique dans un flux RSS",
+      "statut": "Non vérifié — à examiner",
+      "cout_annuel": null,
+      "cout_cinq_ans": null,
+      "financement": "Non documenté",
+      "analyse": "Source primaire et contexte à vérifier.",
+      "sources": [
+        {
+          "titre": "Primaire : quelles suites après le statu quo entre Edouard Philippe, Gabriel Attal, Bruno Retailleau et David Lisnard ? - Europe 1",
+          "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNMUJESDlCOWc0Z003c2FBWkY4MTY4QTI3UnR2ZE8wS1BnWnp3cl8zWHI3XzlHN1RMdXlCNU15eU5mRURjZFJNajFEbEhtOVdQeHRMenJjTUY0SjctVlhKVFl6ZjM5c2RaX3NQcWY5T3ZkSWxOV1g2b2N1TE1ybVpjXzRMSTZZeUcwODR3WW5sWDdvQWJVaS1wTTFjeGhDZzRDODhjSDRvX2xPLWZ6dUVHMVFBOUpsNDlxM0M2V2dwRjB0WC11ZUp4MEVtM3RBYS1KbUtnN1dYcTFOYjBON3FKUTRMbGtaTDVWN0E?oc=5"
+        }
+      ]
+    },
+    {
+      "personnalite": "Édouard Philippe",
+      "theme": "Autres propositions",
+      "mesure": "Présidentielle 2027 : que contient le programme d’Edouard Philippe ? - CNews",
+      "proposition": "Publication à examiner : aucune proposition précise encore vérifiée.",
+      "date": "2026-11-15",
+      "nature": "Repérage automatique dans un flux RSS",
+      "statut": "Non vérifié — à examiner",
+      "cout_annuel": null,
+      "cout_cinq_ans": null,
+      "financement": "Non documenté",
+      "analyse": "Source primaire et contexte à vérifier.",
+      "sources": [
+        {
+          "titre": "Présidentielle 2027 : que contient le programme d’Edouard Philippe ? - CNews",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOMWlTckg5b3hJWEpLQjVVT3dKa1lOcFBlY1R5Y184V3pKM0ZkWnhfaGJDWWl5R3czakdnU1lnSUYyQTc4OVpTaFJRblJ6RzJhU2NudUVlWkp0bHZFWlRZN1FBWWI3alhqbVRwck4xeGdwQTRDc05JYWh1R0R6Sm5zMVl1UHd3T2F4Y1ZlTWxNTnp0dGtmaXdyaVVvdmYycEJDa2QwSkVCd0R2TUN5WFJN?oc=5"
+        }
+      ]
+    },
+    {
+      "personnalite": "Bruno Retailleau",
+      "theme": "Autres propositions",
+      "mesure": "Gouvernance des universités, Parcoursup, SHS... Les propositions de Bruno Retailleau (LR) pour l'ESR - AEF info",
+      "proposition": "Publication à examiner : aucune proposition précise encore vérifiée.",
+      "date": "2026-12-01",
+      "nature": "Repérage automatique dans un flux RSS",
+      "statut": "Non vérifié — à examiner",
+      "cout_annuel": null,
+      "cout_cinq_ans": null,
+      "financement": "Non documenté",
+      "analyse": "Source primaire et contexte à vérifier.",
+      "sources": [
+        {
+          "titre": "Gouvernance des universités, Parcoursup, SHS... Les propositions de Bruno Retailleau (LR) pour l'ESR - AEF info",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPWlZoV19jUEtPX2ttT3dqb05RbXNqRDV2bmtxZlBGQ1RxejJWWTRGNkdta0pmR2tMUkg0bzJVaE10SUl5SnBkdFJIZkFrUVlVVmJKNEZ3aFloRERIb3JZTENBU296U3o1MkFIZ1VXZ0o0QmtHbVBORHpPSE43RmJkYlJ2UXdtLU1FSnlaZGpWbFdkdlJNRjFlNGMwSDRTNGtWNkVwcVJHUlR3aHVuZk1JQ3R2bl9EdzR1dHJPTlA1ZXYxQmZsaXAzSTdn?oc=5"
+        }
+      ]
+    },
+    {
+      "personnalite": "Jordan Bardella",
+      "theme": "Autres propositions",
+      "mesure": "Présidentielle 2027 : Jordan Bardella en visite aux Antilles, où le vote RN progresse malgré la faiblesse des structures locales du parti - Le Monde.fr",
+      "proposition": "Publication à examiner : aucune proposition précise encore vérifiée.",
+      "date": "2026-11-30",
+      "nature": "Repérage automatique dans un flux RSS",
+      "statut": "Non vérifié — à examiner",
+      "cout_annuel": null,
+      "cout_cinq_ans": null,
+      "financement": "Non documenté",
+      "analyse": "Source primaire et contexte à vérifier.",
+      "sources": [
+        {
+          "titre": "Présidentielle 2027 : Jordan Bardella en visite aux Antilles, où le vote RN progresse malgré la faiblesse des structures locales du parti - Le Monde.fr",
+          "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxNYUl1OTRiaWs1Q1FBTzFZOXU2VE5mbldHVFkxMnZaVkViNVJ5RzFJSkNHb2wwY1ItckNGeEpfY0hoZTVVX1ZsMG5LeW5JdmZCRmI4MG5ZS2JqMmdlSzRRUnQwWlRCRU95dEhyV2xqNDZGM3ZqVkdCRWZvNFZWWXJhSkpUbW56RmsyVllOcXRtdXEyZGdmQWJ4R0czQXpzNWNIQV83LWVNT0d0NVdVaDFLWGJwLUFKZ3Zyc1BoY2hfOW16TnZBM3o1ZEJOMXRxV0djRnlKaF9Ra1hjMWlyR0hxODFYX2xqV3lScGFrNl9oNk44THowRHZoWjRDLWxGOV80MnROV0NIZTVTSTE0WG81TW1fVXpFQQ?oc=5"
+        }
+      ]
+    },
+    {
+      "personnalite": "Marine Le Pen",
+      "theme": "Autres propositions",
+      "mesure": "SONDAGE EXCLUSIF - David Lisnard, seul candidat de la droite et du centre en mesure de se qualifier au second tour face à Marine Le Pen - TF1 Info",
+      "proposition": "Publication à examiner : aucune proposition précise encore vérifiée.",
+      "date": "2026-12-01",
+      "nature": "Repérage automatique dans un flux RSS",
+      "statut": "Non vérifié — à examiner",
+      "cout_annuel": null,
+      "cout_cinq_ans": null,
+      "financement": "Non documenté",
+      "analyse": "Source primaire et contexte à vérifier.",
+      "sources": [
+        {
+          "titre": "SONDAGE EXCLUSIF - David Lisnard, seul candidat de la droite et du centre en mesure de se qualifier au second tour face à Marine Le Pen - TF1 Info",
+          "url": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxQMnFwT0Y5VTJweHA1VFdhVl9wVm82a0dFdG1tR2RfcFloYTVBcmNXc19qVnlqbkFBN0VsaTVfQ09kczJBQzBURlM3ei1GS0w3WlczaHdhWWVzVVctNGdadzBiejZPNDJoSjZ4M2wtRzBBMHVsanpsa1JidEFFaWxYcHhMVUE3ZnJoTjI0b3RhZ05XUkFnNFRmbEV1amxRZVBSdEV0SU5teXFYV1laLXdOdGhCODN3eUxFQlpCLTBzdThjaWM1d3NJeUp5d0swN01WVWs1TV9ock9URG1aQ0pnVXlmNEp2SzJ1UjlXWjF0Z254QlJuYTVwSTZ3QXFRdDRlTFgwSzM2dG01Z3ZvMXZWZ1V2bW96NnAxSTgxLTZBWTNzemdRSVNlbmEyRnV4WTdGTzJ0V3N1RGs2c3ZFMm9XMVdLQQ?oc=5"
+        }
+      ]
+    },
+    {
+      "personnalite": "Marine Le Pen",
+      "theme": "Autres propositions",
+      "mesure": "Présidentielle 2027 : Marine Le Pen dévoile ses priorités pour les Outre-mer et Mayotte - Mayotte Hebdo",
+      "proposition": "Publication à examiner : aucune proposition précise encore vérifiée.",
+      "date": "2026-12-02",
+      "nature": "Repérage automatique dans un flux RSS",
+      "statut": "Non vérifié — à examiner",
+      "cout_annuel": null,
+      "cout_cinq_ans": null,
+      "financement": "Non documenté",
+      "analyse": "Source primaire et contexte à vérifier.",
+      "sources": [
+        {
+          "titre": "Présidentielle 2027 : Marine Le Pen dévoile ses priorités pour les Outre-mer et Mayotte - Mayotte Hebdo",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOSTZzd3hQcDFDZ2RGQTVoaGtYQWVia3RjemhHTzM0TGxMMlRoekhnVFZ0UjBaS2tGLXNHZkI2RlRfOEwzUUpLTGNoTTc1b2x6RzE2ODVoT2VmQm93VXBJUkd4SEc4bDRpb2Z4WkZuR2dVbkJpNXZSSFVRT3l3MTNYMjZsQ0lIVExoRVBNQWNRaWR0Ny1lNmpLUE5PUzdBY21rNkNJblpWdXN0Tmx2UlpUTnJXemhxMnJsTHFNdU9CWkF5VVZLRnkzS1Z0a0lKaHY1?oc=5"
+        }
+      ]
+    },
+    {
+      "personnalite": "Marine Le Pen",
+      "theme": "Retraites",
+      "mesure": "Cette note du gouvernement sur la réforme des retraites de Marine Le Pen fait bondir le RN - Le HuffPost",
+      "proposition": "Publication à examiner : aucune proposition précise encore vérifiée.",
+      "date": "2026-11-30",
+      "nature": "Repérage automatique dans un flux RSS",
+      "statut": "Non vérifié — à examiner",
+      "cout_annuel": null,
+      "cout_cinq_ans": null,
+      "financement": "Non documenté",
+      "analyse": "Source primaire et contexte à vérifier.",
+      "sources": [
+        {
+          "titre": "Cette note du gouvernement sur la réforme des retraites de Marine Le Pen fait bondir le RN - Le HuffPost",
+          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPS0FZR0xyQ2JWaDdxZ2lIWXZBY0hwbkdoT1pCUkVaaWpUVXJwak9MeGQyQ3lpZFp1MUE0dkFXX3JZclNpU3pLZkxRck9NbEpiak1MVGVZYkxWeEF0cUFyMWVwR0E3cTZTbFVYX0dlMm9oclpZZHJKQS1kbnN4YS1hdXUzcS1WbURGamI3QnRVamNrdmIxZXh6clh4Z3c4bFJrVFVUdHI5NU1OeGZqOXJDMUhjUGlCNzI1dEhkeGx6dy1ybXM1UE05ajJjTjNQTW04OUMxRGpzVjdyb1Ayd2d5c0JvakI?oc=5"
+        }
+      ]
+    },
+    {
+      "personnalite": "Jean-Luc Mélenchon",
+      "theme": "Europe",
+      "mesure": "Programmes de la présidentielle 2027 : l'Europe en confrontation de Jean-Luc Mélenchon - Touteleurope.eu",
+      "proposition": "Publication à examiner : aucune proposition précise encore vérifiée.",
+      "date": "2026-12-02",
+      "nature": "Repérage automatique dans un flux RSS",
+      "statut": "Non vérifié — à examiner",
+      "cout_annuel": null,
+      "cout_cinq_ans": null,
+      "financement": "Non documenté",
+      "analyse": "Source primaire et contexte à vérifier.",
+      "sources": [
+        {
+          "titre": "Programmes de la présidentielle 2027 : l'Europe en confrontation de Jean-Luc Mélenchon - Touteleurope.eu",
+          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOczlkc1htelB4Yk9PeHpybG9CNTJvRTVJd1kzY1NMQlR6VmhLcERTTFcxeWRYclJjUENEN3E1elBZQ25YQlFBenF2RWdpbWpwaFRPWnNzSEJIZTJFN2s0YWdkenNPTVQteVRGblJGSFVOTENKTTNveGlSbEdmTFdCVkpYVkwwaEFSSWJRcnNhN3QwNTlkdThpQTZCbU5LZ1ppSE5taVU4Sk5NelZxc3VUYzBDX0FiNU1ab01sQlp3YktFVGdfVU93RUdGNGR1UGhRMDFSeWZQTHp5WUk2LUE?oc=5"
+        }
+      ]
+    },
+    {
+      "personnalite": "Jean-Luc Mélenchon",
+      "theme": "Autres propositions",
+      "mesure": "«Un programme de rupture» les Écologistes prêts à faire campagne pour Jean-Luc Mélenchon en échange de 95 circonscriptions et de ministères - Gentside",
+      "proposition": "Publication à examiner : aucune proposition précise encore vérifiée.",
+      "date": "2026-12-01",
+      "nature": "Repérage automatique dans un flux RSS",
+      "statut": "Non vérifié — à examiner",
+      "cout_annuel": null,
+      "cout_cinq_ans": null,
+      "financement": "Non documenté",
+      "analyse": "Source primaire et contexte à vérifier.",
+      "sources": [
+        {
+          "titre": "«Un programme de rupture» les Écologistes prêts à faire campagne pour Jean-Luc Mélenchon en échange de 95 circonscriptions et de ministères - Gentside",
+          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOb0dCeFhiWk1rRXBxOHVscnVNQlBaTkU5akx0X2lCbGx1S0E3ZEFtRU4wZ1FlaVZZaHJGM0UwNGhtWnU2eFdJcVpSMFNFbHZjd3Ewd0FEOUZDa3l2dkVEeXRsaEI4Uzl6WTRhd1BNWTBvYU1mQVNqTjMtX2RncHY1OXdKVHlPWEZDekR5cWNHRUdvTzk2bGZ5bmtGWG5VTVR2SGZ6c0VLak1EMlNUUTdGalZOZHQxRHVVUXJWaVlSQVg4czZoVDB5ZDRXT044c1FlUFNQMExkajk5QQ?oc=5"
+        }
+      ]
+    },
+    {
+      "personnalite": "Jean-Luc Mélenchon",
+      "theme": "Autres propositions",
+      "mesure": "Quand Terra Nova dézingue le programme énergétique de Jean-Luc Mélenchon - Valeurs actuelles",
+      "proposition": "Publication à examiner : aucune proposition précise encore vérifiée.",
+      "date": "2026-12-02",
+      "nature": "Repérage automatique dans un flux RSS",
+      "statut": "Non vérifié — à examiner",
+      "cout_annuel": null,
+      "cout_cinq_ans": null,
+      "financement": "Non documenté",
+      "analyse": "Source primaire et contexte à vérifier.",
+      "sources": [
+        {
+          "titre": "Quand Terra Nova dézingue le programme énergétique de Jean-Luc Mélenchon - Valeurs actuelles",
+          "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQTHJxVldJbDFWZW45Rnk3UWVrUGgwcC0telJFSVBNeFM3WUN2VVBPZFJKdGFWcXI3MEdyeWlyQnRiWG5KTGZpdlpGRUpka2tEcUtuSHo2NTFKQnNYbWViZkV0MVc4UnRtMjBVVld5TUdBVkxUS0Q4MWU5RUwxQ2JrdTJjbGN4bmdEYlBsbXhCS3pyWmQzXzZxYmFBU1Rra1NYRWxnYWxSYjhPaXVPRjh5R0tudEplSjFKaFd0ZkdHWUs4V2MtMTVuZ29kOGtMTWctREM4VldHUGxWZlVSVXNPczVQa2s1dk0ydkZRNGI0MTIyQQ?oc=5"
+        }
+      ]
+    },
+    {
+      "personnalite": "Jean-Luc Mélenchon",
+      "theme": "Autres propositions",
+      "mesure": "LFI-Ecologistes : un accord qui n’engage en rien le candidat Mélenchon - l'Opinion",
+      "proposition": "Publication à examiner : aucune proposition précise encore vérifiée.",
+      "date": "2026-12-01",
+      "nature": "Repérage automatique dans un flux RSS",
+      "statut": "Non vérifié — à examiner",
+      "cout_annuel": null,
+      "cout_cinq_ans": null,
+      "financement": "Non documenté",
+      "analyse": "Source primaire et contexte à vérifier.",
+      "sources": [
+        {
+          "titre": "LFI-Ecologistes : un accord qui n’engage en rien le candidat Mélenchon - l'Opinion",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOSDlfOGt5bXJOaE1CNHVnckNkMjRBQUxtenJIMThxVlB3YVctVVNVVE8wQmZnalpSSFdmUUVoQ2JwbzdWaGxYeFRZMGtJYmhCWlc0WEJVTXh1YktTLXlhb1NDWEhHbHlOdldHcFB5TGNDREVfLWs1M1RnZFo1VTRfSXBrU0tISllQeEdZUHBZWDExUGUzeVJ5djVWakJxaWJsajM4?oc=5"
+        }
+      ]
+    },
+    {
+      "personnalite": "Jean-Luc Mélenchon",
+      "theme": "Autres propositions",
+      "mesure": "Réponse de la France insoumise au manifeste pour garantir le droit à l’alimentation - Mélenchon 2027",
+      "proposition": "Publication à examiner : aucune proposition précise encore vérifiée.",
+      "date": "2026-11-30",
+      "nature": "Repérage automatique dans un flux RSS",
+      "statut": "Non vérifié — à examiner",
+      "cout_annuel": null,
+      "cout_cinq_ans": null,
+      "financement": "Non documenté",
+      "analyse": "Source primaire et contexte à vérifier.",
+      "sources": [
+        {
+          "titre": "Réponse de la France insoumise au manifeste pour garantir le droit à l’alimentation - Mélenchon 2027",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPb21qeVQzTEd6bUpqV2VmS1VNRzJiZkszSG9yLV85RS15X3FGcW9WNDNSZk9LSVdySTNNV0U4NXRYeUZkTXVCNEZEOTJLZkNial9Ld0padTI4eHhoaDF4QWE4Q3dORGZiNVhaNXVnTTYwb1BMVHdtbWJJYmxvX0JNMkNPV3hodVM5ZWJlYWdMLS1ucFZGcEI3X3VYb1FpeUNjSVI4WTFpcGNhUEdsN2JXWElBNXN0TkN1VTM4TXFCLWtmS291VkltWlRn?oc=5"
+        }
+      ]
+    },
+    {
+      "personnalite": "Jean-Luc Mélenchon",
+      "theme": "Autres propositions",
+      "mesure": "Accord LFI-Les Écologistes : les concessions sur l’international seront-elles respectées ? - France 24",
+      "proposition": "Publication à examiner : aucune proposition précise encore vérifiée.",
+      "date": "2026-12-01",
+      "nature": "Repérage automatique dans un flux RSS",
+      "statut": "Non vérifié — à examiner",
+      "cout_annuel": null,
+      "cout_cinq_ans": null,
+      "financement": "Non documenté",
+      "analyse": "Source primaire et contexte à vérifier.",
+      "sources": [
+        {
+          "titre": "Accord LFI-Les Écologistes : les concessions sur l’international seront-elles respectées ? - France 24",
+          "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQMHprOGk3eXdTdUhjaVVWd000N05iRWN1ampXUHNzM1Z6SE5heDlWMjhWSnJNQUFtVHVMbW1CbDNVMWRsdHR4NEZlcjdiQnhGN0poRHF2X0xtLWRRN2RvdDg3Nm12eWx4LTZnYWVLYXpIMG5mTTh6ajVQWUt3Z2tUWUptYmpLSGJnNGk1OVplMnVZelQzR1JrS09hTmwzaTYxdGZYem1uOEdOYThHNUdOemxuZzJZbFNVeUxZQW5lNmFhM3NDS1g1OEo5ZGpOY0tGUUpMa2lCLTdId05vM3NmNVBLay1mZ3F3OGs0QW5ZY2h6NC11MFVfb1RHMXR5am5kTTA2YmlSanNralJja2VUR1N3?oc=5"
+        }
+      ]
+    },
+    {
+      "personnalite": "Jean-Luc Mélenchon",
+      "theme": "Autres propositions",
+      "mesure": "Les Écologistes font \"allégeance au programme présidentiel de Jean-Luc Mélenchon\", affirme Laurence Rossignol, sénatrice PS et porte-parole de Raphaël Glucksmann - BFM",
+      "proposition": "Publication à examiner : aucune proposition précise encore vérifiée.",
+      "date": "2026-12-01",
+      "nature": "Repérage automatique dans un flux RSS",
+      "statut": "Non vérifié — à examiner",
+      "cout_annuel": null,
+      "cout_cinq_ans": null,
+      "financement": "Non documenté",
+      "analyse": "Source primaire et contexte à vérifier.",
+      "sources": [
+        {
+          "titre": "Les Écologistes font \"allégeance au programme présidentiel de Jean-Luc Mélenchon\", affirme Laurence Rossignol, sénatrice PS et porte-parole de Raphaël Glucksmann - BFM",
+          "url": "https://news.google.com/rss/articles/CBMi3gJBVV95cUxOdkxfVFR1N3BLd0tvQTBBbzFOTmJzeFhSSFE0VkNOUGJSUHBNWXJFSkx6NWRoM2RwY3owMi1BcVFpeWZQcnRGWXhQTHlsT3hTU1JCdVJPczlzTXZNay0xWUM2VnRaYzdFX2lidVV2cExueFdaOUo2VXpXSFNkVEJlS0Z0S0djcGJfRE9DSW1FcnB1T1NKVU56TmNKTF8xWU10OWF1OG5fYUdyWnE3R2tqREhRQ09HRGNSTjVvNXNBU1Jaa1ZBT0lsdVA5RlA5X2owRnFid0V0S3FFc25JWGI2N1EwTi1HLVRuZkkwbGNzS21McFNCbFBJQjJIVENfQ1dlNXBRRlNRLTRYQVV2ZnZDaHY3QTViajFSa0lBT0xpOE5qRlg2bzJENnhMRnVWSzF0TTZYWUdOME5qeEFnaDVmMXpBMVdkdjhmeXNYU1lyQTVIY0NBVGQ5ZFlpeFdudw?oc=5"
+        }
+      ]
+    },
+    {
+      "personnalite": "Marine Tondelier",
+      "theme": "Autres propositions",
+      "mesure": "Présidentielle : la cheffe des Écologistes Marine Tondelier s’allie à Mélenchon - Euronews.com",
+      "proposition": "Publication à examiner : aucune proposition précise encore vérifiée.",
+      "date": "2026-12-01",
+      "nature": "Repérage automatique dans un flux RSS",
+      "statut": "Non vérifié — à examiner",
+      "cout_annuel": null,
+      "cout_cinq_ans": null,
+      "financement": "Non documenté",
+      "analyse": "Source primaire et contexte à vérifier.",
+      "sources": [
+        {
+          "titre": "Présidentielle : la cheffe des Écologistes Marine Tondelier s’allie à Mélenchon - Euronews.com",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQRFhaTDhPdzh6d29ILVBMTnpjVTF1ekFZSG1KQ0hOZVFELWdkdDk3b1dfZ2ZlY3RVN1dkNVo5NnZfUnBiNTBQb2RDTlJZRXpvallhZFVVdXNjT28yQ1Y5RXNlSDZ0ZElkRC02UGpneHdvZlU3b1pHYzdKR0tyWnlfYWlJR01wbzdTMVZWYlpJeUMxV2VmOEY4b0VhSW9FeExXUkgxaHpXQm94eEhnbl9DWA?oc=5"
+        }
+      ]
+    },
+    {
+      "personnalite": "Marine Tondelier",
+      "theme": "Autres propositions",
+      "mesure": "Médiatisé par Marine Tondelier, au cœur d’une proposition de loi à l’Assemblée… Le DPI-A, un examen mal connu mais promu par les spécialistes - Libération",
+      "proposition": "Publication à examiner : aucune proposition précise encore vérifiée.",
+      "date": "2026-12-01",
+      "nature": "Repérage automatique dans un flux RSS",
+      "statut": "Non vérifié — à examiner",
+      "cout_annuel": null,
+      "cout_cinq_ans": null,
+      "financement": "Non documenté",
+      "analyse": "Source primaire et contexte à vérifier.",
+      "sources": [
+        {
+          "titre": "Médiatisé par Marine Tondelier, au cœur d’une proposition de loi à l’Assemblée… Le DPI-A, un examen mal connu mais promu par les spécialistes - Libération",
+          "url": "https://news.google.com/rss/articles/CBMiugJBVV95cUxOLWlqRnM4V1F4aXdBaXBsZmM4VV91bVhtWU5TTWhnYWt1NGlXMUdXdFZzZmFBa0JOcmVBbmpzeDVfbVMyNF9HS0xXemREWnE3V2xUaUJYamtpcTIwRUtfSmVhTmdldFhJc05POUZ6OGdqZUVZUGRlWWpHV09pS0NKanVFU0NacnpVVVFzbmJzTVZ5Y3czTlA4a0NqalMzanRDcDlQeEp4ZFJvdW9JOEVFeld5WmpuNkg1cUJBUGhsNEFoVHZBRlNhTWl0MEJGQTFVc3d4cHJkUWNxNElzNWdXa2hnQTNfenJac0xaX2lacUpwSGtxV1RaX1FyOHV0MFhHY29kUnAyd193QktUOFd4NjNZOXMyZlBMZUJGX1BFS0dxblZhS09vdXBYbjNDN2xPSklfb2p1MGlfZw?oc=5"
+        }
+      ]
+    },
+    {
+      "personnalite": "Marine Tondelier",
+      "theme": "Autres propositions",
+      "mesure": "Ce que Marine Tondelier et Jean-Luc Mélenchon ont lâché et obtenu pour trouver un accord - Le HuffPost",
+      "proposition": "Publication à examiner : aucune proposition précise encore vérifiée.",
+      "date": "2026-12-01",
+      "nature": "Repérage automatique dans un flux RSS",
+      "statut": "Non vérifié — à examiner",
+      "cout_annuel": null,
+      "cout_cinq_ans": null,
+      "financement": "Non documenté",
+      "analyse": "Source primaire et contexte à vérifier.",
+      "sources": [
+        {
+          "titre": "Ce que Marine Tondelier et Jean-Luc Mélenchon ont lâché et obtenu pour trouver un accord - Le HuffPost",
+          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPTVRDa2ctTHR1NV85d01qMExlUFN6Q1ZkUnU1SV9Nc3pVd0x0dldKS0tfOFBoekM0TlRJUERqMXNGSVM4c1o2VFBXUmpveG01Mm83cURRWXlacVJSMEpJS1ZLeFI2aTBrVmtMckZ1akZjTnpVZm1MNmZQTHAzZmhZVVY1aEEyRWVZU1FudkI5MmJHbjNIbFZ0cks4U0g1M3BWaVUtUDF6UEVKa1lMSlktWUE0SFYzSy03SE4wZEhVejVUZldUT2VEZmtSNUYtQ3I5b3pITEJiQkVTeVQycE5aS0J3?oc=5"
+        }
+      ]
+    },
+    {
+      "personnalite": "Marine Tondelier",
+      "theme": "Autres propositions",
+      "mesure": "Marine Tondelier annonce un \"accord de coalition\" pour la présidentielle avec La France insoumise qui sera soumis au vote des Écologistes - BFM",
+      "proposition": "Publication à examiner : aucune proposition précise encore vérifiée.",
+      "date": "2026-11-30",
+      "nature": "Repérage automatique dans un flux RSS",
+      "statut": "Non vérifié — à examiner",
+      "cout_annuel": null,
+      "cout_cinq_ans": null,
+      "financement": "Non documenté",
+      "analyse": "Source primaire et contexte à vérifier.",
+      "sources": [
+        {
+          "titre": "Marine Tondelier annonce un \"accord de coalition\" pour la présidentielle avec La France insoumise qui sera soumis au vote des Écologistes - BFM",
+          "url": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxOVnFjZFZudXhEWGFJUGM1V2tzUGp1VUp6TExrZE1DeG9sZFFWSFZRR25ub0dTUi1iSl9raXlFV1VpcmFJZHRpS0dxczhpbFk5WnNmYXR6R2lBY0NjbHZSb1FKQ1RycHE5MHl2SGdtbnpsQTk1NkNZWGlxUzRiVGtVd1VxMEZzY2tQV19MQ0hublBhaERzOUtNcDZDdTZTLUdBWHFZUFlHeEFsT0RpaE9aQWRYUkJpcFlvbHVJeHZPcGVZME9IU3BmNUlwSTdoRzZ3QnpaODBhZ3lkLUNDaFJhR29ZMWViZ3JvZ3JQcEV4NVQ4dWRuWjNhZ1RfM0hOVF9LYlgxaEoxTUtPOFBLc1VmZkNQQ3dPU0hTZGlJdlFUMG82WE1kNTBmWTFpNlZRR3BlSEVFdkt6Vmw?oc=5"
+        }
+      ]
+    },
+    {
+      "personnalite": "Marine Tondelier",
+      "theme": "Autres propositions",
+      "mesure": "Mélenchon - Tondelier : le calice de la paix - Libération",
+      "proposition": "Publication à examiner : aucune proposition précise encore vérifiée.",
+      "date": "2026-12-01",
+      "nature": "Repérage automatique dans un flux RSS",
+      "statut": "Non vérifié — à examiner",
+      "cout_annuel": null,
+      "cout_cinq_ans": null,
+      "financement": "Non documenté",
+      "analyse": "Source primaire et contexte à vérifier.",
+      "sources": [
+        {
+          "titre": "Mélenchon - Tondelier : le calice de la paix - Libération",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQVVdMTmFveDZ4UlptZEpjTjFMTmI0OGxNQTBabzF3SFM3VEhJWDJVMFMwN1gxbnhLRVJGTnp2TnNpdFNVNWNsdWpJcGU5SnVkU3lheVZET1Q0bmp1RHg0OUQtM1hBUGliaGdZZnpoUTdYbnEyVFlkUXVJc0JDSEJSSUxLejY1MUd6aFdjMFBHU3RUWlg5Zl8yalU1SHNTZHlURmk2d3BybXFsZEI4dkh6S2d5cw?oc=5"
+        }
+      ]
+    },
+    {
+      "personnalite": "Marine Tondelier",
+      "theme": "Autres propositions",
+      "mesure": "Marine Tondelier, un beau retournement de veste verte - Le Soir",
+      "proposition": "Publication à examiner : aucune proposition précise encore vérifiée.",
+      "date": "2026-12-01",
+      "nature": "Repérage automatique dans un flux RSS",
+      "statut": "Non vérifié — à examiner",
+      "cout_annuel": null,
+      "cout_cinq_ans": null,
+      "financement": "Non documenté",
+      "analyse": "Source primaire et contexte à vérifier.",
+      "sources": [
+        {
+          "titre": "Marine Tondelier, un beau retournement de veste verte - Le Soir",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPUnhIMWlpQnlMZXFwaUhMWEduNHgtbXNuQnBVTWtsc0kzQ2hZeGpST1FXRjhnYXFrSzB1dk9zVF9FVmc4Sl93MzZSRFE0YW5tOVJCd3lpQWR5LWlwYzAtRWtfTXlCeF9PeGRkaG5DRkVkWUh2bTFfLWNqOGQ1TlN2Zk9JWk9vVENqRkRpQjV0Q2NucHZhMjF5TWJHMjZOVXFQQ3c?oc=5"
+        }
+      ]
+    },
+    {
+      "personnalite": "Teddy Riner",
+      "theme": "Autres propositions",
+      "mesure": "\"Des désaccords profonds sur la stratégie de campagne\" : Teddy Riner confronté à plusieurs départs au sein de son équipe - TF1 Info",
+      "proposition": "Publication à examiner : aucune proposition précise encore vérifiée.",
+      "date": "2026-11-30",
+      "nature": "Repérage automatique dans un flux RSS",
+      "statut": "Non vérifié — à examiner",
+      "cout_annuel": null,
+      "cout_cinq_ans": null,
+      "financement": "Non documenté",
+      "analyse": "Source primaire et contexte à vérifier.",
+      "sources": [
+        {
+          "titre": "\"Des désaccords profonds sur la stratégie de campagne\" : Teddy Riner confronté à plusieurs départs au sein de son équipe - TF1 Info",
+          "url": "https://news.google.com/rss/articles/CBMitAJBVV95cUxOSVFpalVyXzNDUXdWdkRienRRRXlZRF9UWkE2M0Z6VmxlamdLSEdhY0MtaEROZ0RYSFVJVE9xUjlwSFVORU04djBXenNudzZ2anFXYUR2cUNmUTZqUFdrMTdvb0Y2RHQ3RUdnS1YzQUZlanA3WWZ4UFZmb0NOLWZMbFRrVzRwbDdHOFhoQWVmdVJmWENrVTc0ZmZFTjl1WGN0djJveDA4S1V5NTNvQzRlemJhdkZxTy1yNy1GNFUxNWc3cElMWmtXWWJtU0JaQnFZZmdaeWRNcFQ3WU8yOHVLcGdwalI5bTZabE5fQVJxVGF1R1hkZW1GWTJOY0VZNlpyOXRSU25RMjdOeFJTdVlQeFBxUHRhMWhsWjRFLWpBZnVVTURGUUFkbFpLQzR2WFo2UzJmNw?oc=5"
+        }
+      ]
+    },
+    {
+      "personnalite": "Teddy Riner",
+      "theme": "Autres propositions",
+      "mesure": "Départs en cascade, dérapages incontrôlés, programme sibyllin… Le naufrage de la campagne de Teddy Riner - Les Echos",
+      "proposition": "Publication à examiner : aucune proposition précise encore vérifiée.",
+      "date": "2026-12-01",
+      "nature": "Repérage automatique dans un flux RSS",
+      "statut": "Non vérifié — à examiner",
+      "cout_annuel": null,
+      "cout_cinq_ans": null,
+      "financement": "Non documenté",
+      "analyse": "Source primaire et contexte à vérifier.",
+      "sources": [
+        {
+          "titre": "Départs en cascade, dérapages incontrôlés, programme sibyllin… Le naufrage de la campagne de Teddy Riner - Les Echos",
+          "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQV01kMDVGYXZNQnBrQjBIVWFncHNaU0UtM2ItRzlYQzNMVjVXZ0wwQUxwMUNmUkotVlRwZzJud2Z1NDZaNHlxVm5QYUZTWjFDNEs2UmFrbm50a3ZHakdCRXptZ2l6OVdyejR4UHF5bk8yYW1sUTRwMUhPb1ZvaHg1Z2VfdXR1Zk5uTDVPdmtuejdsREJyZnhxalBtbVl3U0syUjZVakZpOWg1Z3FOTGNMRFEtcVZQOXZ3c294ajA0YUo1eURTUzI1TDlhS25VekRIVXR1RG9IU3ViVE5VMUVKUnpVUXpwRGZtWjh0VEZSOTIwRDQ?oc=5"
+        }
+      ]
+    },
+    {
+      "personnalite": "Teddy Riner",
+      "theme": "Autres propositions",
+      "mesure": "Teddy Riner présidentielle 2027 : programme, sondages et actualité - L'Hémicycle",
+      "proposition": "Publication à examiner : aucune proposition précise encore vérifiée.",
+      "date": "2026-11-30",
+      "nature": "Repérage automatique dans un flux RSS",
+      "statut": "Non vérifié — à examiner",
+      "cout_annuel": null,
+      "cout_cinq_ans": null,
+      "financement": "Non documenté",
+      "analyse": "Source primaire et contexte à vérifier.",
+      "sources": [
+        {
+          "titre": "Teddy Riner présidentielle 2027 : programme, sondages et actualité - L'Hémicycle",
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5jOVJTVUlQZXV6U2czRnc2Q2NFWlg5Z2dLQnc0X0diQTUwNEdBbnJCVDZLWk9IdGpLZ19BUF9KNFBTaUVUNDJBWG1hZTF6b2NWUDRtMjBycw?oc=5"
+        }
+      ]
+    },
+    {
+      "personnalite": "Teddy Riner",
+      "theme": "Autres propositions",
+      "mesure": "Cette « ligne » du programme jeunesse de Teddy Riner n’a pas manqué de faire réagir - Le HuffPost",
+      "proposition": "Publication à examiner : aucune proposition précise encore vérifiée.",
+      "date": "2026-11-27",
+      "nature": "Repérage automatique dans un flux RSS",
+      "statut": "Non vérifié — à examiner",
+      "cout_annuel": null,
+      "cout_cinq_ans": null,
+      "financement": "Non documenté",
+      "analyse": "Source primaire et contexte à vérifier.",
+      "sources": [
+        {
+          "titre": "Cette « ligne » du programme jeunesse de Teddy Riner n’a pas manqué de faire réagir - Le HuffPost",
+          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNa3ZNQW5nYmdRRGZqdGpaZ215RlROWEZYVmxQU2JqOGI5N0Y1aFhSSlVNOXVUWWVNM3JEUE5hcVhCMkI5S3Ayb1Vicm9tVW45Y3gwMlJlSW85WHlTZlZRYjNuZ2RtZllJQ0F5RmR3Mm44dFZrLTczWDhLZ1luOFhCSU9RT2hBbEx4RFJ1Mm9DX2p0dTEtODR6bkt2N29vSDNSYVJsZnZVZDJ5SlByOVEwRDNPM0NiNFVuVDd1QXVGQkpaNWR6U2p3eVZrM0gwdFdTQmRJ?oc=5"
+        }
+      ]
+    },
+    {
+      "personnalite": "Teddy Riner",
+      "theme": "Autres propositions",
+      "mesure": "Présidentielle 2027 : La lettre aux Français de Teddy Riner est très artificielle - Le Canard enchaîné",
+      "proposition": "Publication à examiner : aucune proposition précise encore vérifiée.",
+      "date": "2026-11-30",
+      "nature": "Repérage automatique dans un flux RSS",
+      "statut": "Non vérifié — à examiner",
+      "cout_annuel": null,
+      "cout_cinq_ans": null,
+      "financement": "Non documenté",
+      "analyse": "Source primaire et contexte à vérifier.",
+      "sources": [
+        {
+          "titre": "Présidentielle 2027 : La lettre aux Français de Teddy Riner est très artificielle - Le Canard enchaîné",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQQ1lOMDJMTi1QUjhzaEZIdGFmZUFjektpeVBWNU1fM3RHa3hSSmpLT3FQenNCM3pSZFVkaDlQVHptUFBDc1ItcktOOVFYMEZPVkVxTVFST3BBRTJnTGpFR3JyRThGZHduVi0xM29vY0ZnUlptSlc3MDBMVXFlbi1JRVZmb1JlTDFVUEp5Skd3eDhuNXl4U1BQRV9EN0NFNDhrZUtlV3pTdXJHWWc?oc=5"
         }
       ]
     }
