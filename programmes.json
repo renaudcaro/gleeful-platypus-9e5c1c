@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "derniere_mise_a_jour": "2026-12-02",
+  "derniere_mise_a_jour": "2026-12-03",
   "description": "Base documentaire des propositions politiques pour la présidentielle française de 2027. Les absences ne signifient pas absence de position. Les propositions de partis ne sont pas nécessairement des engagements personnels pour 2027.",
   "personnalites": [
     "David Lisnard",
@@ -13151,6 +13151,576 @@
         {
           "titre": "EDITO. Le ralliement des écologistes adoube la méthode Jean-Luc Mélenchon - franceinfo",
           "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQQWM5VURUcEtlOEx5UkZLZ2EzY2FoTTQxQkVZUDE5QXdyRXVac0RwOXFVVm44UTY5X3VpN05pa0ltUG9XUXZwMlpmYkFtMGgyanFIdjdvUFRENE9FZXI4WEJOeUlRTDhXY0hsZkhDNENHY041WnA0RlVJdW85QXJPQW96dGhSUUFaY1NncU03VG9QT0ZSY1dsZHpJNHNSUVY1Wm9zbHM2VFJxYWdnUWV0Q3RJN1RUaTJmb2RFd2lFUVh4NFhjUWM2MlZKei1wVmdaM3pYRUhYVU12QQ?oc=5"
+        }
+      ]
+    },
+    {
+      "personnalite": "Gabriel Attal",
+      "theme": "Autres propositions",
+      "mesure": "Gabriel Attal présente un slogan et un programme pour conjurer les mauvais sondages - l'Opinion",
+      "proposition": "Publication à examiner : aucune proposition précise encore vérifiée.",
+      "date": "2026-12-02",
+      "nature": "Repérage automatique dans un flux RSS",
+      "statut": "Non vérifié — à examiner",
+      "cout_annuel": null,
+      "cout_cinq_ans": null,
+      "financement": "Non documenté",
+      "analyse": "Source primaire et contexte à vérifier.",
+      "sources": [
+        {
+          "titre": "Gabriel Attal présente un slogan et un programme pour conjurer les mauvais sondages - l'Opinion",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNanJ2aV9XTmp2RmptYTU1TU10QW5rQVRxMVl4cHdsWmZCc1AxZ3d1MnVWMUVZeGRnNmpSUmltUVQ4dTBXTTlYY0tMbFB6OExoWDJnUnVwckhBZDREcXVjN1pKdnJmTmdrTno4a0VFYmlMSUNfSUdWWVVwdXlubFZpcWRTSW9zTlRWWlNTRmhCQ1JRTXoxN1lDX2RhTFVGNVR5UXJXVTNrS1BZUnhQeld0OGh0SV9VRXVX?oc=5"
+        }
+      ]
+    },
+    {
+      "personnalite": "Gabriel Attal",
+      "theme": "Autres propositions",
+      "mesure": "HEC Débats – Public Sénat : la rencontre avec Gabriel Attal - Public Sénat",
+      "proposition": "Publication à examiner : aucune proposition précise encore vérifiée.",
+      "date": "2026-12-02",
+      "nature": "Repérage automatique dans un flux RSS",
+      "statut": "Non vérifié — à examiner",
+      "cout_annuel": null,
+      "cout_cinq_ans": null,
+      "financement": "Non documenté",
+      "analyse": "Source primaire et contexte à vérifier.",
+      "sources": [
+        {
+          "titre": "HEC Débats – Public Sénat : la rencontre avec Gabriel Attal - Public Sénat",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPY0FwT0hCQ2tyWEhSLU9FNGdFcUhTWUw4N3JVb09ySWFJWlp5QVJHT3U4OG5QbDRyVTZkSVhvLW0wTENvS1dUVm5UWmtIYnlvZjVER2l2MXBPSXZWRkRvYWxUbVhwWENaVFRxbDZ2V0YySzIycXdDX044LXo5R0JvUldnNUVLTXpxMDVLUFFLX2dRdUNNQmN1b3RSUHlJbTBGbnA4M09zSVFBQmNNY0JWb0NYSXYxektJdlNTRA?oc=5"
+        }
+      ]
+    },
+    {
+      "personnalite": "Gabriel Attal",
+      "theme": "Autres propositions",
+      "mesure": "Présidentielle 2027 : Gabriel Attal veut faire de la jeunesse le fil rouge de son programme et continue à défendre sa primaire - lanouvellerepublique.fr",
+      "proposition": "Publication à examiner : aucune proposition précise encore vérifiée.",
+      "date": "2026-12-02",
+      "nature": "Repérage automatique dans un flux RSS",
+      "statut": "Non vérifié — à examiner",
+      "cout_annuel": null,
+      "cout_cinq_ans": null,
+      "financement": "Non documenté",
+      "analyse": "Source primaire et contexte à vérifier.",
+      "sources": [
+        {
+          "titre": "Présidentielle 2027 : Gabriel Attal veut faire de la jeunesse le fil rouge de son programme et continue à défendre sa primaire - lanouvellerepublique.fr",
+          "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPbko2RWwyTWVSQmdXS29RRmdfMlVVMW5WQzNSMkJzd29oakpnNF9MYmFTSTZYQTBpdlpDQkF6SDY0UjdfRFdOTS1zblBxbUZFMFhjeC1hSjMzM051YkRUbEV4OU9ZSWdRR3ZLTEJYYXVtdWVNdkk1NXpJRWdOTTFVdG1DUEFBcy1sbVRROGNMVDljbnNSQ0ZnYXRhRzRRNzRPemtTejN6UHhwZXNvLXlLRW50UWtEcDJkS2lmd1QzM2xGeko0TzE3Wk9TX3dNbTE1TEZOOEpqQjJYa1ZrcFRDRVd0N3BuNzktWlkzTFdfTGl6Y21UWkladElPVHg2dk5WbDk4MEJyWWM5YTVi?oc=5"
+        }
+      ]
+    },
+    {
+      "personnalite": "Gabriel Attal",
+      "theme": "Autres propositions",
+      "mesure": "Présidentielle 2027 : quand Gabriel Attal utilise un spot animé pour promouvoir son programme - La Provence",
+      "proposition": "Publication à examiner : aucune proposition précise encore vérifiée.",
+      "date": "2026-12-02",
+      "nature": "Repérage automatique dans un flux RSS",
+      "statut": "Non vérifié — à examiner",
+      "cout_annuel": null,
+      "cout_cinq_ans": null,
+      "financement": "Non documenté",
+      "analyse": "Source primaire et contexte à vérifier.",
+      "sources": [
+        {
+          "titre": "Présidentielle 2027 : quand Gabriel Attal utilise un spot animé pour promouvoir son programme - La Provence",
+          "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPYXRSbXgxUHhkSHNqNHVYZWN4dXlkc1hiLTV2QmhPZFo0UWZ3VEFqWF9teHYwZnBUNkRTdURiQmU1Z1k1c1E2aUVwejBYZ28xSENaVkJsMVByMlQxeVV2Q2g2OXJYQktsV3pCZWFGQU9UN21uUEZlYzFBRHJUNjQxVWJ5T3ROTlU0N3hCWmxaa09fYzBlajFuVkl5ZUN3aGsxUGxzLVppLUlNclNUNS1QTnNWZ0dZd005NEpkTHNOam1uT0F1LUJUTTdKazQ0N3Y5SmtURFpSdG8zRldRUHJDMFBJcGFPQ2Ft?oc=5"
+        }
+      ]
+    },
+    {
+      "personnalite": "Gabriel Attal",
+      "theme": "Emploi",
+      "mesure": "Salaire net en hausse, dépenses sociales sous pression : ce que le programme Attal pourrait changer pour les Français - https://www.parlons-politique.fr/",
+      "proposition": "Publication à examiner : aucune proposition précise encore vérifiée.",
+      "date": "2026-12-02",
+      "nature": "Repérage automatique dans un flux RSS",
+      "statut": "Non vérifié — à examiner",
+      "cout_annuel": null,
+      "cout_cinq_ans": null,
+      "financement": "Non documenté",
+      "analyse": "Source primaire et contexte à vérifier.",
+      "sources": [
+        {
+          "titre": "Salaire net en hausse, dépenses sociales sous pression : ce que le programme Attal pourrait changer pour les Français - https://www.parlons-politique.fr/",
+          "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQY3Q2bEQ3VEV5QjY5QS1iVXRkQTZueTNXTU5BQVdWcnI0VEE1MGdlU1RFTWhMSEIzaGc0aVFZZU1NQ3dVaUh4RHF1U2doZzVLY0xJLXhjTmdJOG5FSG9pMEFIak82TEpoWm9qUzBtNHdVbEd0Z1lvNjZjZ0RoUkVweXVxQlZJcGkzR3lydDZ1WXhtaURrMGhOZlQ5blNPQ2xSSzlPd3Y1NXV3N01Mb1VIQ1hDNFJEU2hYRVpaVjV6bnlGQTA4TDJMRURQVEZVdVRZcXQ4MFBJTG5ydlFiZlhSd2Q1R1lnWUZVZ3hUdTNRemhIaWVJeEFF?oc=5"
+        }
+      ]
+    },
+    {
+      "personnalite": "Gabriel Attal",
+      "theme": "Europe",
+      "mesure": "L'Europe a déjà essayé, sans succès: Gabriel Attal veut mobiliser les 200 milliards d'avoirs russes gelés pour aider l'Ukraine mais son idée serait très difficile à mettre en place - BFM",
+      "proposition": "Publication à examiner : aucune proposition précise encore vérifiée.",
+      "date": "2026-12-02",
+      "nature": "Repérage automatique dans un flux RSS",
+      "statut": "Non vérifié — à examiner",
+      "cout_annuel": null,
+      "cout_cinq_ans": null,
+      "financement": "Non documenté",
+      "analyse": "Source primaire et contexte à vérifier.",
+      "sources": [
+        {
+          "titre": "L'Europe a déjà essayé, sans succès: Gabriel Attal veut mobiliser les 200 milliards d'avoirs russes gelés pour aider l'Ukraine mais son idée serait très difficile à mettre en place - BFM",
+          "url": "https://news.google.com/rss/articles/CBMi4gJBVV95cUxOdGRlTUFKQ2dPeGoxaXFBOEFGR3VHTWQ5VVo1WFpKZ2xnNkViN1BqMnlWSTk4c1RRY1BNbkk4YmxVYW5kbTFZclFmYmNSQmZiVDljSFVfSGRVT0ZXT1NuUDNTQVFZUDR5SFp6VWNISXJiSl9BRmZlaFNhbDVab09aaXNTZS1TZTl0M1NGU3hFR203a3dpSHAwZ2dzNXlLUUktZTVfaGZMbVlrRTQwQXJqOGJfejhPX2dxMjFFNkhiLWszVXVSbEM2ZUFLdHRMcWtuOWw4endBVkxxbTFNc1M3Tk1EdXFRdDNiYmtybWtTZGlqMmlHRER4eTQzUU5vOW5ad0FvQURoYWo0bW91dmE3LVFIaGZubTBrWnRfc3BnZGV3TGxldHFJUHJWZ1VoSzJFdVFGNktqb3MzY3RiZ3E0V2FGaXNVaFVDYVI3cm9FWHB4NkU4Q3pkTnJUb2dqQm5LWmc?oc=5"
+        }
+      ]
+    },
+    {
+      "personnalite": "Gabriel Attal",
+      "theme": "Autres propositions",
+      "mesure": "Présidentielle 2027 : à mi-chemin dans sa campagne, Gabriel Attal appelle à «investir massivement vers la jeunesse» - CNews",
+      "proposition": "Publication à examiner : aucune proposition précise encore vérifiée.",
+      "date": "2026-12-02",
+      "nature": "Repérage automatique dans un flux RSS",
+      "statut": "Non vérifié — à examiner",
+      "cout_annuel": null,
+      "cout_cinq_ans": null,
+      "financement": "Non documenté",
+      "analyse": "Source primaire et contexte à vérifier.",
+      "sources": [
+        {
+          "titre": "Présidentielle 2027 : à mi-chemin dans sa campagne, Gabriel Attal appelle à «investir massivement vers la jeunesse» - CNews",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNeGpvN1V6azU5N0lVejNvaTRKTk9vZkl1MkxmcTlHRzRvcVZuUzZJYnVtN0JXNV9COFpBdDNpcHBLNzBLOGN1SEU2VzFDWlpVZldQbjJqdjhPTmM0LTBuODRlOG43ZHRZT09DcEFpVVdVcG9XTnQwdFY2Rng4VUhrV3RlcjVIQWdZdjQ1RGxVODhHTXlNaXJNRF9ZUFI4b0ZabzcwcktiOWVuWmV4UUJ0eEVJOXlXZjg?oc=5"
+        }
+      ]
+    },
+    {
+      "personnalite": "Gabriel Attal",
+      "theme": "Autres propositions",
+      "mesure": "Gabriel Attal vient de dévoiler son premier clip de campagne avec son programme sous forme de dessin animé et c’est vraiment pas terrible… - Regardez - Jean-Marc Morandini",
+      "proposition": "Publication à examiner : aucune proposition précise encore vérifiée.",
+      "date": "2026-12-02",
+      "nature": "Repérage automatique dans un flux RSS",
+      "statut": "Non vérifié — à examiner",
+      "cout_annuel": null,
+      "cout_cinq_ans": null,
+      "financement": "Non documenté",
+      "analyse": "Source primaire et contexte à vérifier.",
+      "sources": [
+        {
+          "titre": "Gabriel Attal vient de dévoiler son premier clip de campagne avec son programme sous forme de dessin animé et c’est vraiment pas terrible… - Regardez - Jean-Marc Morandini",
+          "url": "https://news.google.com/rss/articles/CBMipwJBVV95cUxQR3YxRHNXa3dIVkZ2b1A0UlBoeXNRSnlEcWNUMjdVeGw1dkR1c2FGM0xiOTM5d0NKbFFLMkh2NUVDN3lSS0QzamxmR2FNNVFvRjBWbVZyNzREVU4xZ2k3T3hDVGthUGw2Z0V6OF90TjJWTm90bnlreFNneEJxWmlsOFB4ZWtqRU5FMTNqRUJYemJrS1FQOHNPMDlrUUUtRS16VWlfTm5PS1Vubkw3YWxYa3NLWkZYTzhiSXZnYk5yUVcxc3ZhZmNacFZkVWxFajlZNGc2SGxOdFdGemotcGNmOUlUV2w5VlRuS0ZMVU5XOUpwcWhQaE80LXpWYlpTd21sZ19sMU5XY2NTZDk1SGZkaEVfRzJQc3RueWw0UG02bmUtQ3FFN0dv?oc=5"
+        }
+      ]
+    },
+    {
+      "personnalite": "Bruno Retailleau",
+      "theme": "Autres propositions",
+      "mesure": "«Elles ont appauvri les Français» : Bruno Retailleau annonce vouloir supprimer les 35 heures - CNews",
+      "proposition": "Publication à examiner : aucune proposition précise encore vérifiée.",
+      "date": "2026-11-21",
+      "nature": "Repérage automatique dans un flux RSS",
+      "statut": "Non vérifié — à examiner",
+      "cout_annuel": null,
+      "cout_cinq_ans": null,
+      "financement": "Non documenté",
+      "analyse": "Source primaire et contexte à vérifier.",
+      "sources": [
+        {
+          "titre": "«Elles ont appauvri les Français» : Bruno Retailleau annonce vouloir supprimer les 35 heures - CNews",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNbUtYMVNadldJemJPcU52anBya09QdVVqcHFSZjlwTUQtczZwd0R4ZU9RNHRoUmJZc2JUOU9YeG9IbGp0a29lVjZYSGs1SE5qM2RZSnZkT2hRT3N2SGtlNkpRRnYtUm02ZGZqTVdybmNBNEZIWk1qLWpNSjJUUFk3Skt3a04zaTlwWnRrT3c3ZE1hZFJJUnd1dkJoaVRRakpXd0hWeUQtZ01zTkJULTdSaFpuZUU2bkRhRnJCYg?oc=5"
+        }
+      ]
+    },
+    {
+      "personnalite": "Jordan Bardella",
+      "theme": "Autres propositions",
+      "mesure": "REPORTAGE. En déplacement en Martinique, Jordan Bardella rappelle le programme du RN concernant les prisons - franceinfo",
+      "proposition": "Publication à examiner : aucune proposition précise encore vérifiée.",
+      "date": "2026-12-02",
+      "nature": "Repérage automatique dans un flux RSS",
+      "statut": "Non vérifié — à examiner",
+      "cout_annuel": null,
+      "cout_cinq_ans": null,
+      "financement": "Non documenté",
+      "analyse": "Source primaire et contexte à vérifier.",
+      "sources": [
+        {
+          "titre": "REPORTAGE. En déplacement en Martinique, Jordan Bardella rappelle le programme du RN concernant les prisons - franceinfo",
+          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOMkdJb1RzV0JCVnNUenpQeEJ6YkYwYTNCcVNCaERWbmtSc004cUtoRTVTcXJNTUhHUzgtWW1SRFZBSGFfeHFDTVFwUGQ0VkVZRUZwSWd1N3NRdmV4VDluVWpHZDQzNWhuSW0yQmJIbmJiVUNDNllBTkE3ZGpxb25Pb2hpT011VU5vc0V2R21wOVZlaGtBTklKOW1sRzUxMjdlZXptejFETlNEWjY0MVJJbUJ6LS1wZGZPU1c2RUNvY18yNGFuenI1dGN0MkJ2cDdWdG4ySXFIQ1VnNVlt?oc=5"
+        }
+      ]
+    },
+    {
+      "personnalite": "Marine Le Pen",
+      "theme": "Institutions",
+      "mesure": "Marine Le Pen veut inclure le référendum d’initiative citoyenne dans son programme - La Tribune",
+      "proposition": "Publication à examiner : aucune proposition précise encore vérifiée.",
+      "date": "2026-12-03",
+      "nature": "Repérage automatique dans un flux RSS",
+      "statut": "Non vérifié — à examiner",
+      "cout_annuel": null,
+      "cout_cinq_ans": null,
+      "financement": "Non documenté",
+      "analyse": "Source primaire et contexte à vérifier.",
+      "sources": [
+        {
+          "titre": "Marine Le Pen veut inclure le référendum d’initiative citoyenne dans son programme - La Tribune",
+          "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQdjFhNjU2WjY3Q2lKaV9xbWh6ay1tZ2VHTUF6REpycGcxamtnaFJEdzNHOG8yODVwME5JNVVDdDg5ejJzNkkyLW8tTlRKemp2a21OVnRrb3pueHBIUmxRcDJrN0Y5dUZ6UkVCTkczVFpWd3h3RUFuY19GTEpzRTJBZlByd0pYQmFNQnZ5V1NaZ3pUcmFiVEFZa2NWM2VnYmw2cHJfb2xXc25SMFB6Zjh6N0RIYUFJNV84MzRtd2RHU1BaUnBuNVVXUUQyVnNmTmRsdGxmRmZBRUFMZEZTX3RwaHVvYjRBMW5wQW9SX0RHRUlYUQ?oc=5"
+        }
+      ]
+    },
+    {
+      "personnalite": "Marine Le Pen",
+      "theme": "Autres propositions",
+      "mesure": "Présidentielle 2027 : Emmanuel Macron assure qu’il serait en mesure de battre Marine Le Pen une troisième fois s’il pouvait se représenter - Le Parisien",
+      "proposition": "Publication à examiner : aucune proposition précise encore vérifiée.",
+      "date": "2026-12-02",
+      "nature": "Repérage automatique dans un flux RSS",
+      "statut": "Non vérifié — à examiner",
+      "cout_annuel": null,
+      "cout_cinq_ans": null,
+      "financement": "Non documenté",
+      "analyse": "Source primaire et contexte à vérifier.",
+      "sources": [
+        {
+          "titre": "Présidentielle 2027 : Emmanuel Macron assure qu’il serait en mesure de battre Marine Le Pen une troisième fois s’il pouvait se représenter - Le Parisien",
+          "url": "https://news.google.com/rss/articles/CBMiywJBVV95cUxNSGxqSVdrRTh0SVJIYmRham1oTEF5a0dOUjUta2x1UzhubXdoNmZZS09BbG56VW5taUVra05wbW1Ldlk1VzRIckhhV1ptV2RwT2J2b0QyVzBZY3B6WXlnaUtfRlFfa2UyUnp2OXdmdEdOMjdBM3pfdE1jRnBiM2xJdkVpbmwybExvX3lpOW56cER4S1RjNlhVMkd1ay0wNEpWLXBWWVY1U0hrb0RyZlZMUUc4MEh2Wk1hSS1BMC1pcGRMeC1IcEFSM1U0cEJxOHA2UUpnR2s5aVhUQ0I1RGdRcjVIQTRhY0JYaU5GSVVzb2NINUs1VjdveHhQNFdYWjFMaEJRd2paQl8zaTdacXNxOTBmVmNMcU5SNlAxVGhUYWtVZnA4bWx0S1d2MUlkOG0zVzV2b0dCQ3p5S01yc3pKbmgyR0dXNXptZUow?oc=5"
+        }
+      ]
+    },
+    {
+      "personnalite": "Marine Le Pen",
+      "theme": "Autres propositions",
+      "mesure": "Présidentielle : Emmanuel Macron estime qu’il battrait Marine Le Pen « sans aucun doute » s’il pouvait se présenter en 2027 et ouvre la porte à un retour - Public Sénat",
+      "proposition": "Publication à examiner : aucune proposition précise encore vérifiée.",
+      "date": "2026-12-02",
+      "nature": "Repérage automatique dans un flux RSS",
+      "statut": "Non vérifié — à examiner",
+      "cout_annuel": null,
+      "cout_cinq_ans": null,
+      "financement": "Non documenté",
+      "analyse": "Source primaire et contexte à vérifier.",
+      "sources": [
+        {
+          "titre": "Présidentielle : Emmanuel Macron estime qu’il battrait Marine Le Pen « sans aucun doute » s’il pouvait se présenter en 2027 et ouvre la porte à un retour - Public Sénat",
+          "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxPTDlra2t2UV8yVjdTcVZzRU9pVTNnZHRkSE43SEJ4S3RwX0daUTR3T1l4S3NHTzh5a2JHUjBDcFhXVUltbE1BSHhEZndncFpfRFgwWXM2VnRfUmpjTmhIczdFbkV2N0JHMXNtTGFHSWVKN21uZFltcVF2TVJpeWhaVXRfQ0FUTTNQclBUenV2WFVEWmFuRC1qNlBTVHA0UG1uaXIxdlpmR2RQaWpNMTVia2JOU2V2UEpWRzAxek1EdUdQclN1M3E4VkdkazdFLXlrVTJkNWs3N2FYWWpnYzJKQmhYa2dCZ3RqWS1hWVhkdlV1aERoQkRWMWlydDFXbVJKaUdWN080a1J6T1NISGtsVEpxTFZSZy1NWGJ3U1ZB?oc=5"
+        }
+      ]
+    },
+    {
+      "personnalite": "Marine Le Pen",
+      "theme": "Autres propositions",
+      "mesure": "Présidentielle 2027 : Emmanuel Macron estime qu’il serait en mesure de battre Marine Le Pen une troisième fois s’il pouvait se représenter - Atlantico",
+      "proposition": "Publication à examiner : aucune proposition précise encore vérifiée.",
+      "date": "2026-12-02",
+      "nature": "Repérage automatique dans un flux RSS",
+      "statut": "Non vérifié — à examiner",
+      "cout_annuel": null,
+      "cout_cinq_ans": null,
+      "financement": "Non documenté",
+      "analyse": "Source primaire et contexte à vérifier.",
+      "sources": [
+        {
+          "titre": "Présidentielle 2027 : Emmanuel Macron estime qu’il serait en mesure de battre Marine Le Pen une troisième fois s’il pouvait se représenter - Atlantico",
+          "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNWTAwUVhMSXlCRDlJc1l0NWRZSUstei15SWZ5dFlweXU3NmRoQ2phZW15R2cyMTJrSXFjeTVIN1M2eDZwMWNmcWotV0E0ZVRiZTNHTmJ1elk5cTR1ZUhjQmtDWWN0VFRtX2xZeDBlblhCU2RKSWVBdDdHTFdsTnFaNUdCekprUUE1NXhTTWFrVVJ5aVc3RUR6U24wV0ZpcDY4dGZ0Ums4YVpESjhtaHBxWlptZ01aeXdHUFlLVUdkMURrRkVreGVaQlFLQWhfYnkwQTJGdGJrRGFiX0pjLTNtbzZoSEJXR2o4anpfS3RDNV9PcHM0VHo2aGtUNTlBdGlHSmY4aQ?oc=5"
+        }
+      ]
+    },
+    {
+      "personnalite": "Marine Le Pen",
+      "theme": "Autres propositions",
+      "mesure": "Emmanuel Macron assure qu’il serait en mesure de battre Marine Le Pen une troisième fois s’il pouvait se représenter - Gentside",
+      "proposition": "Publication à examiner : aucune proposition précise encore vérifiée.",
+      "date": "2026-12-02",
+      "nature": "Repérage automatique dans un flux RSS",
+      "statut": "Non vérifié — à examiner",
+      "cout_annuel": null,
+      "cout_cinq_ans": null,
+      "financement": "Non documenté",
+      "analyse": "Source primaire et contexte à vérifier.",
+      "sources": [
+        {
+          "titre": "Emmanuel Macron assure qu’il serait en mesure de battre Marine Le Pen une troisième fois s’il pouvait se représenter - Gentside",
+          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQQ1VfUXpDOXpTOE04UG81cDczTjhfZm9qMTB6YktZcDV6dEsyOVlOTnozd1AxM2kzUDhJQ3JtWU9va2M4ZHJ1ZFZremRWTExuem5ENDlKTGh4ZUJpeUdfR1JFek0yd0RxdzktNVZfZHhNd3phUXJLUktzLVI0NVNLeGgtQWNfRTlZSHBPMHFrTFFQRzZOVTVZS19SX0g5anIyYUFUR09uYllUOVJIOXV2Q1JyemVqc2tpZVdmLTE3eUk3Y1F5ZGtya2NLel9iMG1zM2RrYVFxLWtNUkE?oc=5"
+        }
+      ]
+    },
+    {
+      "personnalite": "Marine Le Pen",
+      "theme": "Europe",
+      "mesure": "«Les gens ne perçoivent pas forcément Marine Le Pen comme une extrême» : Pascal Praud s'interroge sur la radicalité prêtée au RN - Europe 1",
+      "proposition": "Publication à examiner : aucune proposition précise encore vérifiée.",
+      "date": "2026-12-02",
+      "nature": "Repérage automatique dans un flux RSS",
+      "statut": "Non vérifié — à examiner",
+      "cout_annuel": null,
+      "cout_cinq_ans": null,
+      "financement": "Non documenté",
+      "analyse": "Source primaire et contexte à vérifier.",
+      "sources": [
+        {
+          "titre": "«Les gens ne perçoivent pas forcément Marine Le Pen comme une extrême» : Pascal Praud s'interroge sur la radicalité prêtée au RN - Europe 1",
+          "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQYlN1d3ZDU0plTGdLeGVjeWh1REdVSi1jQnhtV0lrOUY4blEwM0NYSlhZMkJhNllXbi1vTFlvbzBSMFBjRHEtOG91QVJaUXNJYldaQTJaakdzRVZscUV0V0E1WEl3TTRlajdkV21PbE1EMDNsb2pIM1pmanBBeXNXV2diaExZcldpZEV4bDV4RVJ1NXNzRERYYjZydkVNcU51SkowYzFpdHRRQnpUbTl2TjIyVnQ4bHNia0VGdkRRV0ZKWTliNDB5LV9kdFdvUEhEOW8zWFBFVmNuYW1CdjV4ZFNud2VoWlF5ZXRjRmFZWUpDa3FEVlpz?oc=5"
+        }
+      ]
+    },
+    {
+      "personnalite": "Marine Le Pen",
+      "theme": "Défense",
+      "mesure": "Sortie de l’Otan : Jean-Noël Barrot dénonce la proposition « dangereuse » de Marine Le Pen et Jean-Luc Mélenchon - Sud Ouest",
+      "proposition": "Publication à examiner : aucune proposition précise encore vérifiée.",
+      "date": "2026-12-02",
+      "nature": "Repérage automatique dans un flux RSS",
+      "statut": "Non vérifié — à examiner",
+      "cout_annuel": null,
+      "cout_cinq_ans": null,
+      "financement": "Non documenté",
+      "analyse": "Source primaire et contexte à vérifier.",
+      "sources": [
+        {
+          "titre": "Sortie de l’Otan : Jean-Noël Barrot dénonce la proposition « dangereuse » de Marine Le Pen et Jean-Luc Mélenchon - Sud Ouest",
+          "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPR1VFOUh1X1ZVOE9rXzZEN3lDaVJLQmVfVFpuVHlVY29Ea0w4MjJIa25GRms3T3Z3Rm53aHpUTDZZUUplZ1p6R0JNNXNpb2xZbGd4aWVMclkxZzF3d3RwSzdQYVcxTEIxZE96QXc4OEZtSlU1YzlWYTE2MHRINkxSUU15SjVYVE9Md3ZTdGZFdC1WVVJNcDVvQ1ViMC1iWTJJSm1FTFBBbnI0Vjd1elFZcHpkYXpzVlNrUXFCaFJ3QjMzeEpBNXRMWUV5MlE2aDA3MTZZMGlXcHlQX1VYUHdqcllCOU90VmR6Wm1FcUt6anI?oc=5"
+        }
+      ]
+    },
+    {
+      "personnalite": "Raphaël Glucksmann",
+      "theme": "Europe",
+      "mesure": "Raphaël Glucksmann propose le «couscous de la République» : «On est dans la caricature identitaire», déplore une auditrice - Europe 1",
+      "proposition": "Publication à examiner : aucune proposition précise encore vérifiée.",
+      "date": "2026-12-01",
+      "nature": "Repérage automatique dans un flux RSS",
+      "statut": "Non vérifié — à examiner",
+      "cout_annuel": null,
+      "cout_cinq_ans": null,
+      "financement": "Non documenté",
+      "analyse": "Source primaire et contexte à vérifier.",
+      "sources": [
+        {
+          "titre": "Raphaël Glucksmann propose le «couscous de la République» : «On est dans la caricature identitaire», déplore une auditrice - Europe 1",
+          "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNdmM0Vk1tTlRCeWRDVHIxUGhtV2FjeV9Wdmtyb2NJTEkxQUVEbUxKUzcxdlcyMXFHTVVBaWNBblV4WUJCalBSdy1ta3FFYy0tSUZGUFQ5YkpjbkVqakJnNG1mNXRKTjlzd1ZIU1VBM2tSMkdodmRGd1FQNVBRNmhZWlBLLV8tSlE3cE9WNlc5RkZkQm9JeGJwR2VqSWtsNVFJcmVpOHBHdGcwb2x2eXdlemlQekNSUk9QTTBOR0VrazhTempZR0RYdC1MUmMyYnEyUmNNQnVEOUxBR3VLbjhLSlpramI4NktHNHc?oc=5"
+        }
+      ]
+    },
+    {
+      "personnalite": "Raphaël Glucksmann",
+      "theme": "Autres propositions",
+      "mesure": "Créer des « Couscous de la République » pour concurrencer le Canon français : que donnerait l’idée de Raphaël Glucksmann à la sauce Côte d’Azur ? - Nice-Matin",
+      "proposition": "Publication à examiner : aucune proposition précise encore vérifiée.",
+      "date": "2026-12-02",
+      "nature": "Repérage automatique dans un flux RSS",
+      "statut": "Non vérifié — à examiner",
+      "cout_annuel": null,
+      "cout_cinq_ans": null,
+      "financement": "Non documenté",
+      "analyse": "Source primaire et contexte à vérifier.",
+      "sources": [
+        {
+          "titre": "Créer des « Couscous de la République » pour concurrencer le Canon français : que donnerait l’idée de Raphaël Glucksmann à la sauce Côte d’Azur ? - Nice-Matin",
+          "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxObkdveEV3ZjhGRkM4OXJUNUw5NHZ6NnhYMzQ1S25zLXpRM0xuanZCRlVnS2ViZjJQbUF0NjBJVjdfZ2hMZ0pHTnplTFFjMmFEXy00eU54Qk5VVGwtQzlHXzhzUFZtNkxUdVA0b1l5TWY4VUtITXdGZ0NwcW83aXF1aVlONy1OMGo2a04wTURoT0hoSktIVmhMeXN5YmgtZC0zajFtb1RleHc4eF9WdUtvRnBVZS1XNEVyNW9vN2NTUEpvY3lLeGFLOC03LXRzX01KOE5LaHlEQ1VUOGk1RlROaG1MMDBhcXVnZTctNW42ME45eXZQeS1BcU4yVUszNG40S00yMkxoaks3NEs5YzVKNWd3V1VDUzkzbXc?oc=5"
+        }
+      ]
+    },
+    {
+      "personnalite": "Raphaël Glucksmann",
+      "theme": "Autres propositions",
+      "mesure": "Présidentielle 2027 : « Route Nationale » avec Raphaël Glucksmann - TF1 Info",
+      "proposition": "Publication à examiner : aucune proposition précise encore vérifiée.",
+      "date": "2026-11-29",
+      "nature": "Repérage automatique dans un flux RSS",
+      "statut": "Non vérifié — à examiner",
+      "cout_annuel": null,
+      "cout_cinq_ans": null,
+      "financement": "Non documenté",
+      "analyse": "Source primaire et contexte à vérifier.",
+      "sources": [
+        {
+          "titre": "Présidentielle 2027 : « Route Nationale » avec Raphaël Glucksmann - TF1 Info",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPQmtaQV85S3hoQzZmN3l5WXBNdjRadGVNWmJENVRwY19POGwya3VadWtGWWRNLUVFTnhxTGRkbmVGY0xhaWZ0U2xnWUlhUk5zaWJBTTdGUWNDb3FZOHpkdU5NUnYtWUtOdHM4a2xVM1dfNDlzWTQ5cW8tSzZMOW9DU2xMZzVZNElGSGdLNEJQTmhmXy1yX01nMzdiVklsalNVVlE2VDBXWFhsMWFHSkRkajBGNHlldGx4UVZjMUpVUUw?oc=5"
+        }
+      ]
+    },
+    {
+      "personnalite": "Jean-Luc Mélenchon",
+      "theme": "Santé",
+      "mesure": "VÉRIF' - Remboursement des frais de santé : défendu par Jean-Luc Mélenchon, le \"100% Sécu\" existe-t-il déjà en Alsace-Moselle - TF1 Info",
+      "proposition": "Publication à examiner : aucune proposition précise encore vérifiée.",
+      "date": "2026-12-02",
+      "nature": "Repérage automatique dans un flux RSS",
+      "statut": "Non vérifié — à examiner",
+      "cout_annuel": null,
+      "cout_cinq_ans": null,
+      "financement": "Non documenté",
+      "analyse": "Source primaire et contexte à vérifier.",
+      "sources": [
+        {
+          "titre": "VÉRIF' - Remboursement des frais de santé : défendu par Jean-Luc Mélenchon, le \"100% Sécu\" existe-t-il déjà en Alsace-Moselle - TF1 Info",
+          "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPSDRPQ1dBUE16cDZHQTBIaUN6SVJ6V3hCcGRDYkpJN1h4TDBvcjN1UGlMQlc5cjNXSUZxUkxZdHM2OGV2elQ1QlM4ZDRXZ2E0WlF1Q1VvcTFPR2VROV8yRzRiVmZqaFg0eHEtRDFVUDhxNnBCdmh1UjdlSkdIWmpnS0toX1NUZEI1Rk5hSnZYWUJNcUxlbzVSSE1MX3ZBeUZfamRfc2t2OEREUzlZUTdJcjZYYVVYS1llWHJhRjJuMl9uUHk2X3V4MTFuWlE2bDNFNkVmXzdDOG41SXk1d2tBN1RZZFo3QUFFdlVVaERkT014djRFQTBN?oc=5"
+        }
+      ]
+    },
+    {
+      "personnalite": "Jean-Luc Mélenchon",
+      "theme": "Autres propositions",
+      "mesure": "Le programme de Jean-Luc Mélenchon dépasse les ventes du prix Goncourt - 20 Minutes",
+      "proposition": "Publication à examiner : aucune proposition précise encore vérifiée.",
+      "date": "2026-11-11",
+      "nature": "Repérage automatique dans un flux RSS",
+      "statut": "Non vérifié — à examiner",
+      "cout_annuel": null,
+      "cout_cinq_ans": null,
+      "financement": "Non documenté",
+      "analyse": "Source primaire et contexte à vérifier.",
+      "sources": [
+        {
+          "titre": "Le programme de Jean-Luc Mélenchon dépasse les ventes du prix Goncourt - 20 Minutes",
+          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNQ2lTWWZrZFZKcmhHTkM2VDY4a0Z3REdWRzJFeTlmYnhtVHJZVUhYNU9CYmNiaERBZDNMUUc2dFdudkpBNmF3Z3JIWUJ3RHZ1RkNZLXpMZFJhWDBXOFBwN2R5M21qaXBjRWZFMnRiV0VZRTdZNWdXQXdnZEZ4WkhMb1B6VjdaVWtDaWl4NUZOYUxHZUJVTFhBUEN5blROZE95UkRnMFFkMUNhOExOOFpZS3NQNjFtaG1vV2dvX3h6bk9IZG42ZlFSLTdMOGhtTDRJeUZDeUhMMA?oc=5"
+        }
+      ]
+    },
+    {
+      "personnalite": "Marine Tondelier",
+      "theme": "Autres propositions",
+      "mesure": "Marine Tondelier, un beau retournement de veste verte - Courrier international",
+      "proposition": "Publication à examiner : aucune proposition précise encore vérifiée.",
+      "date": "2026-12-02",
+      "nature": "Repérage automatique dans un flux RSS",
+      "statut": "Non vérifié — à examiner",
+      "cout_annuel": null,
+      "cout_cinq_ans": null,
+      "financement": "Non documenté",
+      "analyse": "Source primaire et contexte à vérifier.",
+      "sources": [
+        {
+          "titre": "Marine Tondelier, un beau retournement de veste verte - Courrier international",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPM09xMWd2MWQzRmV4VFh4LTdDUFkyMTJyanU3VkV2RVoza0xsM3l2YmJQdFBiWHQ2Vmpaa2k2c1BYVUlnemtaTk1JN3F6M296R0JFWHNNWG1uYVRqLVUyNldRRnJEcDFNYmJzcWZlSUVDRE40Z1doT0tjSVVSS2NvM0VuWHZ5NnJGd3F3eFZWOWh2cGNMRGo5NS1jS2lGTnMyLXduX0EzVXNhaFJoWnB4aGdIakliQzZQOTRyaQ?oc=5"
+        }
+      ]
+    },
+    {
+      "personnalite": "Marine Tondelier",
+      "theme": "Autres propositions",
+      "mesure": "Qu’est-ce que le DPI-A, ce test illégal en France qu’une proposition de loi veut autoriser ? - Le HuffPost",
+      "proposition": "Publication à examiner : aucune proposition précise encore vérifiée.",
+      "date": "2026-12-03",
+      "nature": "Repérage automatique dans un flux RSS",
+      "statut": "Non vérifié — à examiner",
+      "cout_annuel": null,
+      "cout_cinq_ans": null,
+      "financement": "Non documenté",
+      "analyse": "Source primaire et contexte à vérifier.",
+      "sources": [
+        {
+          "titre": "Qu’est-ce que le DPI-A, ce test illégal en France qu’une proposition de loi veut autoriser ? - Le HuffPost",
+          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNM0g4TWQ0T1VidWZnRXJhT3ZScFI5ZHpqaldMdGo4UGEwNzdycHhVRWxWeGhqVmZMLW9UQmlBblNZUEdWQWRQaWhOemNPSndJLWVfQjRkYWs1MG9ERFloSTdqNVlDamFwLXV3MU44Y0VzckZ1T0xTUkFTZGdhSW5oWGphNVBybmhwUzdRT25VSlRYRFlhNUZoTUh6WWhqZGxQdlB5VzktWXVMaGZnT25VVFhPNkF1Z05KN2hPOGV0V3NwTEQ4MHJqeXlEdlljSTRpOWdHNGlYMVdLeFNyem4ta3A4U0g?oc=5"
+        }
+      ]
+    },
+    {
+      "personnalite": "Teddy Riner",
+      "theme": "Autres propositions",
+      "mesure": "\"Il a manqué de préparation\" : pourquoi la campagne de Teddy Riner prend l'eau, l'analyse de Christophe Barbier - TF1 Info",
+      "proposition": "Publication à examiner : aucune proposition précise encore vérifiée.",
+      "date": "2026-12-02",
+      "nature": "Repérage automatique dans un flux RSS",
+      "statut": "Non vérifié — à examiner",
+      "cout_annuel": null,
+      "cout_cinq_ans": null,
+      "financement": "Non documenté",
+      "analyse": "Source primaire et contexte à vérifier.",
+      "sources": [
+        {
+          "titre": "\"Il a manqué de préparation\" : pourquoi la campagne de Teddy Riner prend l'eau, l'analyse de Christophe Barbier - TF1 Info",
+          "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNY0VWVzVndm5PNEI2UzhKSE9XQnpuRnFYTmpDbVVTNkkyREphX0tNUlVWWlV0d3FsNEpxenI4cUcyRUhoTDhobzd3NEVDR3hrb0VmbmJQUUtHT18ySWRIQUhzYjViVWxEaE9uay1RTnlxTFdxd0RTSkJ1Ulp3bUtsOHluZk4tc0VYdl9wZ1pRQVlXeXBKWlBRekdlZlhfREpxSXM3djlxQnpYaE9CWDBRSTg1Z1NFLXdpWWtTM0pfNncyOHBPQkdmNlBzMGlNay1neEtTZURrNHdsb2dfT1o3ZmhPcGtCc2VmcHROSmJqQkhkeTZYZVUyUjlWUC1VNUdoTHBVUDRzcw?oc=5"
+        }
+      ]
+    },
+    {
+      "personnalite": "Teddy Riner",
+      "theme": "Autres propositions",
+      "mesure": "Teddy Riner, une campagne présidentielle qui n'en finit plus de prendre l'eau - France 24",
+      "proposition": "Publication à examiner : aucune proposition précise encore vérifiée.",
+      "date": "2026-12-02",
+      "nature": "Repérage automatique dans un flux RSS",
+      "statut": "Non vérifié — à examiner",
+      "cout_annuel": null,
+      "cout_cinq_ans": null,
+      "financement": "Non documenté",
+      "analyse": "Source primaire et contexte à vérifier.",
+      "sources": [
+        {
+          "titre": "Teddy Riner, une campagne présidentielle qui n'en finit plus de prendre l'eau - France 24",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPQWxxUEMwZVl6ajQzT1hPcVR0aVFCSENLS082djdwZk5hZEEtYTY2WkxGNmJ4czRQcndPNkk5WXZZeEJXRXU0SFo5TVYwWnhUalhBaFhBZTdMX3hfekJKbDNEVnpDcm5rT2k3XzZiTmlFaEktdnZ3NjJlWWNISkpfM3R6cGQwVkxsRUdUSUxiX0hvZTRGcU5WdXl6X2lOX0JsM3VTOERaOWs1UDh5UzhQbmZfS0ExR1JMMVlHV3l3?oc=5"
+        }
+      ]
+    },
+    {
+      "personnalite": "Teddy Riner",
+      "theme": "Autres propositions",
+      "mesure": "Présidentielle 2027 : programme qui fait défaut, défections, propos sur l’Ukraine… Pourquoi la campagne de Teddy Riner prend l’eau - Ouest-France",
+      "proposition": "Publication à examiner : aucune proposition précise encore vérifiée.",
+      "date": "2026-12-02",
+      "nature": "Repérage automatique dans un flux RSS",
+      "statut": "Non vérifié — à examiner",
+      "cout_annuel": null,
+      "cout_cinq_ans": null,
+      "financement": "Non documenté",
+      "analyse": "Source primaire et contexte à vérifier.",
+      "sources": [
+        {
+          "titre": "Présidentielle 2027 : programme qui fait défaut, défections, propos sur l’Ukraine… Pourquoi la campagne de Teddy Riner prend l’eau - Ouest-France",
+          "url": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxQNEpyeU5ITFdXXzh1bDhXa0tlZFZZcTh4akRuR05VQU8zWEVkTkRyUjJnY0k5NVU2ZTJJMGdISGRjTXBVLUM5UTlFRGpkQnRhemFLQ1FDSVZWSW8yVVczUDFGbFBTeXZrZjUyZHpnLUNOWnRYSnZYU1ZxYm9sYUdZUDF0LXU3M3lBd0FwTlJKTVpUcWNleDE5STRRQUZ0aXlzN19JU2MxU0JwTVJYb2tYeXRkOVRTNDUwOWFabzJNZFBHeVpVcFJnV1Zqb3ItVlpYOHpwRS1zallKRVprbXcwb0dsR2luTHpoTTJSeE1pdGZtYU04eGxsUTVsZnBQMGwteWNWTWRhNU1rTWhJQU5rRmhiSnQzS3RjaFVPY19YaXRPZ1c1Z3VvNlhzeFBsZDNvS0UyQzRXdWctNEVhWmRDMg?oc=5"
+        }
+      ]
+    },
+    {
+      "personnalite": "Teddy Riner",
+      "theme": "Autres propositions",
+      "mesure": "« C’est mal barré » : les coulisses des défections en série et de la crise qui ébranlent le camp Teddy Riner - Le Point",
+      "proposition": "Publication à examiner : aucune proposition précise encore vérifiée.",
+      "date": "2026-12-02",
+      "nature": "Repérage automatique dans un flux RSS",
+      "statut": "Non vérifié — à examiner",
+      "cout_annuel": null,
+      "cout_cinq_ans": null,
+      "financement": "Non documenté",
+      "analyse": "Source primaire et contexte à vérifier.",
+      "sources": [
+        {
+          "titre": "« C’est mal barré » : les coulisses des défections en série et de la crise qui ébranlent le camp Teddy Riner - Le Point",
+          "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPcWljcUgzWDJvTjFhTTdIQ1lFUFRPSXNuT2w2QThaZUtuT3NLTl9OWklyVDZkQjFKSm5Yc1BvTDktTUNYa3A3eVozUFdIZ3BXNzRpZm1rTHZkYTU0WnFDTTFnX09vVV9ZNzVoMDM5SlFBQXFGUUZoTzVWOVpmREI1U1E5eUtGS2NNZkEwcVp1Mlg2RHR4UFJFU2dYMktYRzA3d0xUb3hpWFNMdnZocHBjRHZZTDFBOUFiUURIZk1aVmppZzZpQTNkMDZ3eXEtV29iRjhzTUlzVVJUTVdRMkhOY2gzUEQ3b2pYSE9QamlTMnRzQQ?oc=5"
+        }
+      ]
+    },
+    {
+      "personnalite": "Dominique de Villepin",
+      "theme": "Autres propositions",
+      "mesure": "Présidentielle 2027 : Dominique de Villepin, un candidat qui se mouille enfin pour le sport - Sud Radio",
+      "proposition": "Publication à examiner : aucune proposition précise encore vérifiée.",
+      "date": "2026-12-03",
+      "nature": "Repérage automatique dans un flux RSS",
+      "statut": "Non vérifié — à examiner",
+      "cout_annuel": null,
+      "cout_cinq_ans": null,
+      "financement": "Non documenté",
+      "analyse": "Source primaire et contexte à vérifier.",
+      "sources": [
+        {
+          "titre": "Présidentielle 2027 : Dominique de Villepin, un candidat qui se mouille enfin pour le sport - Sud Radio",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNZnVWYXljUFRlSmhGWTZxcTVqWWhCTlVMTDY0d1Q3dEZSeG96TU5SLW0ybzBXX2wxM0FBVDZmakVEc0JaUjMtOVF3dVBpUFlUOGtyaDNjeTlNcFM3N3BOTndxX0h3X2xUNFM0T2NOQ3I1UDhkSDNWTE9GdnEwZU5pVjRzZE1xV0djWTBJemxOR3JzUHFWNGQ2eXRYX1dyTGF1bVZHZFJBRUQwNXVRWERLY1ZaMlZ3R0x6ZmVDdUxvWQ?oc=5"
+        }
+      ]
+    },
+    {
+      "personnalite": "Dominique de Villepin",
+      "theme": "Autres propositions",
+      "mesure": "Point d'indice indexé, retour de l'ENA et des DDE... les propositions de Dominique de Villepin pour la fonction publique - AEF info",
+      "proposition": "Publication à examiner : aucune proposition précise encore vérifiée.",
+      "date": "2026-12-02",
+      "nature": "Repérage automatique dans un flux RSS",
+      "statut": "Non vérifié — à examiner",
+      "cout_annuel": null,
+      "cout_cinq_ans": null,
+      "financement": "Non documenté",
+      "analyse": "Source primaire et contexte à vérifier.",
+      "sources": [
+        {
+          "titre": "Point d'indice indexé, retour de l'ENA et des DDE... les propositions de Dominique de Villepin pour la fonction publique - AEF info",
+          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPLURSbTFRSF9qSUJRcjgzQUZqMGh4ZDFaNVRzY25xSGZ3dkg5NGJUSThBNXZUMkFqYnpmbUhlWkw2WldRSXVpYlpTYThjQmVrVHBKdlpLLVUxcnd2ckpaRVJGcy1ESGJDTk5sV3o3RnRYY24tckpReDhQLTVBbEUwNkNpN0hVbHFMQ0tiVHdtRHJBb1k4eEcyVENHOHBhZ1dodS1YTDF3QUY0eTF2UElMVkJwOHJfdDhLMVJ5alByN3N4VGw4RkFnbDc3cTFxSVB3bzE2QkhONHNiV2Q3QnV1eDZXaG5pckk?oc=5"
         }
       ]
     }
