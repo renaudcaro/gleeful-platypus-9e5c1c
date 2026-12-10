@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "derniere_mise_a_jour": "2026-12-09",
+  "derniere_mise_a_jour": "2026-12-10",
   "description": "Base documentaire des propositions politiques pour la présidentielle française de 2027. Les absences ne signifient pas absence de position. Les propositions de partis ne sont pas nécessairement des engagements personnels pour 2027.",
   "personnalites": [
     "David Lisnard",
@@ -17711,6 +17711,576 @@
         {
           "titre": "Le vert est dans LFI - Les Jours",
           "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5iU0VORHZ4c09WQXIzSnljQjVUVUdhSlAxQ2F4VEZjdUllUDdJTHhfNkFBRExTUU5xODBJRUROSW5fWVNnUkNpME50dm5PMWFlTFFyX2RIeEdrRFlOczB4S1RmMVIxMDRmdUc2SFdpLXVrVzNnaVFlcjEydUJZdw?oc=5"
+        }
+      ]
+    },
+    {
+      "personnalite": "David Lisnard",
+      "theme": "Énergie",
+      "mesure": "\"On attend le vrai programme de David Lisnard sur ce sujet\" : le nucléaire, thème majeur de la présidentielle ? L'analyse de Christophe Barbier - TF1 Info",
+      "proposition": "Publication à examiner : aucune proposition précise encore vérifiée.",
+      "date": "2026-12-09",
+      "nature": "Repérage automatique dans un flux RSS",
+      "statut": "Non vérifié — à examiner",
+      "cout_annuel": null,
+      "cout_cinq_ans": null,
+      "financement": "Non documenté",
+      "analyse": "Source primaire et contexte à vérifier.",
+      "sources": [
+        {
+          "titre": "\"On attend le vrai programme de David Lisnard sur ce sujet\" : le nucléaire, thème majeur de la présidentielle ? L'analyse de Christophe Barbier - TF1 Info",
+          "url": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxPRFNIVTd1a0cwOFB5VndCQlNzd25ncUxZTDZhZDRscEhoSVlNTW5QYlRlUC1TWmdNUmNwRkFvdy1QSDdNUkp4OUVtMkctVlRkcmtpZmJkX19oSklUazJ0X3ZhampTLUUtR2l6cTBZQmNNdHpSTGlJdEdzeDBrdjdQTkR5X19ia1cyQjhTbFYwcFE2SGN6ZDlWdlVRczlpN243TnkwSVU5VUR0MEdzU0NnRnZ5ZnJoNmttSjg5UkU1VUVpZV9XdU5rRV9TXzNqQ19vZ2VrR2lmYVd3X1dXLWtCOUNNdUJzbElpWU95X0N0S0V6YnhiREQ1YW1NZUNMdUlsZjUwMnV2Z1dHZFdiY0xQNXRESEdGNFVseXRHOWxnTVUtVG9yUFQ2S0xOSThTMjJPYjkzN1hHZEc?oc=5"
+        }
+      ]
+    },
+    {
+      "personnalite": "David Lisnard",
+      "theme": "Sécurité",
+      "mesure": "Présidentielle 2027: David Lisnard veut-il, ou non, privatiser la Sécurité sociale? - LCP-Assemblée nationale",
+      "proposition": "Publication à examiner : aucune proposition précise encore vérifiée.",
+      "date": "2026-12-10",
+      "nature": "Repérage automatique dans un flux RSS",
+      "statut": "Non vérifié — à examiner",
+      "cout_annuel": null,
+      "cout_cinq_ans": null,
+      "financement": "Non documenté",
+      "analyse": "Source primaire et contexte à vérifier.",
+      "sources": [
+        {
+          "titre": "Présidentielle 2027: David Lisnard veut-il, ou non, privatiser la Sécurité sociale? - LCP-Assemblée nationale",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPTTZTSzNxQ2x1Rk5PS0ZYZERvREoweTVwMVFuelpEVU5XRlFHbEczMFF2aHFxTFN3eDh1b1lDcl83b0o4MDdkbjBzSHVPY0JlbWtkc0dzRFN4NlprcEx6YjV5ZnJob0VNdE5nNURUeC15QTdYN21fZXFOaURoRkNuTTY2dWZ5aFZNbGVVRjNkLVZhYzQ5Z1pUTVZzeTQ4YXFZNllZT21BX2xTU1FHaHZZSlZ3?oc=5"
+        }
+      ]
+    },
+    {
+      "personnalite": "David Lisnard",
+      "theme": "Sécurité",
+      "mesure": "Programme de David Lisnard: \"Sur la Sécurité sociale, c'est problématique\", affirme Louis Aliot, maire RN de Perpignan - BFM",
+      "proposition": "Publication à examiner : aucune proposition précise encore vérifiée.",
+      "date": "2026-12-09",
+      "nature": "Repérage automatique dans un flux RSS",
+      "statut": "Non vérifié — à examiner",
+      "cout_annuel": null,
+      "cout_cinq_ans": null,
+      "financement": "Non documenté",
+      "analyse": "Source primaire et contexte à vérifier.",
+      "sources": [
+        {
+          "titre": "Programme de David Lisnard: \"Sur la Sécurité sociale, c'est problématique\", affirme Louis Aliot, maire RN de Perpignan - BFM",
+          "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxNaE1WWjRhT2lVM3RDWU1ldG02emZrT0FtNll1Ml83YmRDZWJXNy1VVmVIWFREd1dIN2ZtWlVlVE42SFM2QmxvcFhLQkJrS0djSXZtdE9SU1poYVI4OEpqMThVM0otaWhPb2pxU0NPTW9TdVo2MFZ5czBuS1pUNFdET3FxYXVFcEpVd3NXS1RDM0RPQXVFLVE5RDRJeVZxNG1YNXJLTzRRc1BmMmNFNjlCaEQ3cGZzN1lLQlBHdFN5bXRmMU9hUzU5SzFOeWpReHRTUHotV1NkcjZuVDJ5a0R1Sm1FS0l6VlhuR3BadVJYVFpLUWNySkkwZHF1NXNPZ3cwS3AyNi1HRXNPR2dnWVVIUWMxLVRiQXlPMFE?oc=5"
+        }
+      ]
+    },
+    {
+      "personnalite": "David Lisnard",
+      "theme": "Europe",
+      "mesure": "Programmes de la présidentielle 2027 : l'Europe des projets de David Lisnard - Touteleurope.eu",
+      "proposition": "Publication à examiner : aucune proposition précise encore vérifiée.",
+      "date": "2026-12-10",
+      "nature": "Repérage automatique dans un flux RSS",
+      "statut": "Non vérifié — à examiner",
+      "cout_annuel": null,
+      "cout_cinq_ans": null,
+      "financement": "Non documenté",
+      "analyse": "Source primaire et contexte à vérifier.",
+      "sources": [
+        {
+          "titre": "Programmes de la présidentielle 2027 : l'Europe des projets de David Lisnard - Touteleurope.eu",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOVUlfT1ROS2xHUFhNbU1uY3JmWkxzOGN0bkFVZjVPbGFMcEU1eV9jWnlNTDN5T1QzeURpNUR3ZjFZVUJYMDM1TDBTUGdOSFktTHNDcDMxUWotUzlkOEFOWjNnUW1kZHFLSDRSa0RVYWl2V1Z1TVVDRWpNZHBnenNubGhvbldYUzBQakFYU18yWUF3dktuTVhoX2tBSkVzTF9kNWV6Z1dKaFFVaHd3Rjg0YkVwUHcxVFpVU1VYbnpURHgwMVhORjdTOE5PTFAwTEJF?oc=5"
+        }
+      ]
+    },
+    {
+      "personnalite": "David Lisnard",
+      "theme": "Retraites",
+      "mesure": "Programme de David Lisnard : immigration, retraites, sécurité... Les premières grandes lignes pour la présidentielle 2027 - Linternaute.com",
+      "proposition": "Publication à examiner : aucune proposition précise encore vérifiée.",
+      "date": "2026-12-09",
+      "nature": "Repérage automatique dans un flux RSS",
+      "statut": "Non vérifié — à examiner",
+      "cout_annuel": null,
+      "cout_cinq_ans": null,
+      "financement": "Non documenté",
+      "analyse": "Source primaire et contexte à vérifier.",
+      "sources": [
+        {
+          "titre": "Programme de David Lisnard : immigration, retraites, sécurité... Les premières grandes lignes pour la présidentielle 2027 - Linternaute.com",
+          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOcHZNbFQxZWU5R2thNjktdTRzT05pOVNBdUZDS2l4OW1BU18yNklxUkNhQW1OaUl6NDVrOS1GSGdWZFQtZXRSWHEzLXdyWVNyVXZOMTdOWGJfRndjNzNEX21EanUweHp6bmNBd003SFo1Z09FWUFUSU1faFN6N3Y0ZENheTdpNGoyeU15MWp1TFA5ZU1mRlFKTnFYZlJvY2toZXBiVnZYemN0dnFYWkdnaW9DUkF2U05XTTE3RHM1TlM3dlBGZElLMENaMGV0MmIxWWJnWE5ISmJHR2pMYWc?oc=5"
+        }
+      ]
+    },
+    {
+      "personnalite": "David Lisnard",
+      "theme": "Autres propositions",
+      "mesure": "\"Ça sera un bon juge de paix\" : invité de \"L'Heure de vérité\", David Lisnard va défendre son projet libéral face aux critiques de ses adversaires - franceinfo",
+      "proposition": "Publication à examiner : aucune proposition précise encore vérifiée.",
+      "date": "2026-12-10",
+      "nature": "Repérage automatique dans un flux RSS",
+      "statut": "Non vérifié — à examiner",
+      "cout_annuel": null,
+      "cout_cinq_ans": null,
+      "financement": "Non documenté",
+      "analyse": "Source primaire et contexte à vérifier.",
+      "sources": [
+        {
+          "titre": "\"Ça sera un bon juge de paix\" : invité de \"L'Heure de vérité\", David Lisnard va défendre son projet libéral face aux critiques de ses adversaires - franceinfo",
+          "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxQSzQzMkpJM3QwRG0yMjBranQ5Wlo5NHN1VXAyU1JIOV9QSWVEckU0UV9mMEljUmxHYTNNV29SSWJIRTgtbjhLdU90RWxFa1I4cmVnT0tKWG93ckhhTlFKQi15TUJHU3FzSnh0cWV4V2IzTUZ3RTFNV1lCcEhvOVVfaUlJZGNJZGpncG5FY2tVcUNNTmpFMFJwX1d3UktSZXBraVN0YkFaTHFoWTI0d1JGbEMtWkVhVGZkMUxPR1NsN1RkRjdZaUhlRjFMUTFjbkd4aFlqdlNWQ0hXb184YU91RzAwNzR0ZGdiV1ZsUkZ1RTh3NXV4YmljRnpMSnlDZVBGZ25ZMHJ5OThhTnFaTVpTT09vRFVaUQ?oc=5"
+        }
+      ]
+    },
+    {
+      "personnalite": "David Lisnard",
+      "theme": "Autres propositions",
+      "mesure": "Présidentielle 2027. Édouard Philippe sort un livre-programme tandis que David Lisnard affronte une séquence médiatique à haut risque - Ouest-France",
+      "proposition": "Publication à examiner : aucune proposition précise encore vérifiée.",
+      "date": "2026-12-10",
+      "nature": "Repérage automatique dans un flux RSS",
+      "statut": "Non vérifié — à examiner",
+      "cout_annuel": null,
+      "cout_cinq_ans": null,
+      "financement": "Non documenté",
+      "analyse": "Source primaire et contexte à vérifier.",
+      "sources": [
+        {
+          "titre": "Présidentielle 2027. Édouard Philippe sort un livre-programme tandis que David Lisnard affronte une séquence médiatique à haut risque - Ouest-France",
+          "url": "https://news.google.com/rss/articles/CBMixAJBVV95cUxNLTZSZVV6YVZYeV9pVEtMQW5rSVBKZzEyR05LWUxSOWd1VU1KQjR5aFpxNTVwMXVrVWNvdDJybHE2NjVha19nTUpnRkR6dTY1blVpYm5MY3ZoeWwyYU9OSTJsekZtX1lWUzNJNm9uV1dWN0pXTllMbDR2aDNORzA2UjRJUnVjOGhLNjBWc3paSG5LMXptcXpUdEFMYkp2dzk0ZGRVd0M2dENzVDJXUWFteXBFWDBNTlVLZXpBWHBHWks2NkhBTVVhYU13Ym9HZmppR0tPZmRKS2NWYklVZmI4OXpLd2ZLZzNhR1F2Si1DYkkzc0s0am8zTENHc1lsclFrYzFITnJnWlBoX2YyTmJwR3RPb0lid2JfNFhMTTJ3clBUQVVELVZMVm1XLTlvcWNfcWRRbE9tRUhWVDRZRS1FWjhGSU0?oc=5"
+        }
+      ]
+    },
+    {
+      "personnalite": "David Lisnard",
+      "theme": "Retraites",
+      "mesure": "Programme David Lisnard : retraites et services publics - https://www.parlons-politique.fr/",
+      "proposition": "Publication à examiner : aucune proposition précise encore vérifiée.",
+      "date": "2026-12-10",
+      "nature": "Repérage automatique dans un flux RSS",
+      "statut": "Non vérifié — à examiner",
+      "cout_annuel": null,
+      "cout_cinq_ans": null,
+      "financement": "Non documenté",
+      "analyse": "Source primaire et contexte à vérifier.",
+      "sources": [
+        {
+          "titre": "Programme David Lisnard : retraites et services publics - https://www.parlons-politique.fr/",
+          "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPb1VTV0w4cGdkMGpVd0xyeDJUbG5RX1liZHp1T2lRc1Z6ZjhHSWRLTHotSXpLVWRJM0hveVRnOVVrUFozNUZDeUdtWnRrUlZoeUU4b0oya3dTYnNoeDI3TFVITXFGWkR3WUVjcGJUck5oRi00TWUyMTBQTm14Y1Zjc1phamhnQThPc3VwUHVDNXBNNFJwRDRCLWNGc2kzSjlYeE13eHFXeEt5UVEwZTJEOTh6alNSLUw1ZkVnTUJIYVZQVDJ6TGFIRk55MGFfTUhvWTgxRlREbjU3Wjdpa1JBWGgwclRiTTY1YlVLNm0zMzBaOXJneUN6R09vUmpwQQ?oc=5"
+        }
+      ]
+    },
+    {
+      "personnalite": "David Lisnard",
+      "theme": "Économie",
+      "mesure": "France Inter. . Le modèle économique de David Lisnard convainc-t-il Roland Lescure ? Le ministre de l’Économie déclare qu’il se prononcera sur l’élection présidentielle en début d’année 2027, mais que le candidat qu’il soutiendra ne doit présenter aucune ambiguïté avec l’extrême droite.\n\n➡️ https://l.franceinter.fr/Hvn - Facebook",
+      "proposition": "Publication à examiner : aucune proposition précise encore vérifiée.",
+      "date": "2026-12-10",
+      "nature": "Repérage automatique dans un flux RSS",
+      "statut": "Non vérifié — à examiner",
+      "cout_annuel": null,
+      "cout_cinq_ans": null,
+      "financement": "Non documenté",
+      "analyse": "Source primaire et contexte à vérifier.",
+      "sources": [
+        {
+          "titre": "France Inter. . Le modèle économique de David Lisnard convainc-t-il Roland Lescure ? Le ministre de l’Économie déclare qu’il se prononcera sur l’élection présidentielle en début d’année 2027, mais que le candidat qu’il soutiendra ne doit présenter aucune ambiguïté avec l’extrême droite.\n\n➡️ https://l.franceinter.fr/Hvn - Facebook",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPdy1mWXBzazRxV3NnVGtTYktBb0o2Q2Z2TWtDY2tCOVA4VDZ3a3JOUmlkSEJUcENYcVl4a3NqMnBJU0RFa3ljd1J4ZERsYl82VHoxSHZfbWlpTDZPdE1icmE1TmN6OEtGSThDRHBFTjh1VFk4bF9ma2tyNEhfYmV2c2FPbXc4MzFSUjR2aVd5MmhvSDAtZHFVWg?oc=5"
+        }
+      ]
+    },
+    {
+      "personnalite": "Édouard Philippe",
+      "theme": "Retraites",
+      "mesure": "La première mesure d'Édouard Philippe, candidat Horizons, s'il est élu président, serait une réforme des retraites - BFM",
+      "proposition": "Publication à examiner : aucune proposition précise encore vérifiée.",
+      "date": "2026-12-09",
+      "nature": "Repérage automatique dans un flux RSS",
+      "statut": "Non vérifié — à examiner",
+      "cout_annuel": null,
+      "cout_cinq_ans": null,
+      "financement": "Non documenté",
+      "analyse": "Source primaire et contexte à vérifier.",
+      "sources": [
+        {
+          "titre": "La première mesure d'Édouard Philippe, candidat Horizons, s'il est élu président, serait une réforme des retraites - BFM",
+          "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxOTTVJWi1QVzFrbmtBeXRDSF9wekJUNlpEMzNiZEllTnRpVjllOW1GM3hOUzNlZTVkRFdaR3FsN1h3ZndkVWU0X05aZjQ2QkctNEFqTXlyM3ZPc1RESU9CSDlOa0lXYWRHeW9kRWJvNkhPWHFMZG9IZlNTYTl6SGlIbGt1dGN6VS1MZWNxRTZBc0RjOVM3ekpiRzY1VWlFNW44M180THF6aGhSR25pdWRBN25YUGNhaWZnV204YVBuUVJTZFN5TFVDSGRpOGM1dlI1THFmTHlVY1FaQnVwWDhCMkhsSVJlTk5wLS1ZWndFUWR2SElOaTFGYWpYTS04blhWeU5oYXQ4TDdTbTJvU3B3QVh5OEJMRFVRbVJ4dFNZTjQ?oc=5"
+        }
+      ]
+    },
+    {
+      "personnalite": "Édouard Philippe",
+      "theme": "Autres propositions",
+      "mesure": "\"Le pari de la vérité\" : le livre-programme d'Édouard Philippe pour espérer redonner un second souffle à sa candidature - Sud Radio",
+      "proposition": "Publication à examiner : aucune proposition précise encore vérifiée.",
+      "date": "2026-12-09",
+      "nature": "Repérage automatique dans un flux RSS",
+      "statut": "Non vérifié — à examiner",
+      "cout_annuel": null,
+      "cout_cinq_ans": null,
+      "financement": "Non documenté",
+      "analyse": "Source primaire et contexte à vérifier.",
+      "sources": [
+        {
+          "titre": "\"Le pari de la vérité\" : le livre-programme d'Édouard Philippe pour espérer redonner un second souffle à sa candidature - Sud Radio",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNekhZQk5kdTF2WmVjNlpvNEl0a29SSEQ3anFBcnFBS19ycTFjRUJDRVZqQ1U1bTZJRWF6bVRRYzB1LWNlRnJjR05LV0Z2ckJVckdnbVBYVXBWcTJpMHZVRHp5M21SMFg1VTVyODRISFV2TVhBWDJSUnAxV1FiYVpCTmRtV0ZNbWNQUHJPdjg5T1dxdlQ2TkE1bnRNT09NUGJIZENkMW1aRQ?oc=5"
+        }
+      ]
+    },
+    {
+      "personnalite": "Édouard Philippe",
+      "theme": "Retraites",
+      "mesure": "65 ans et 45 années de cotisation : Édouard Philippe promet de lancer sa réforme dans les six premiers mois - Capital.fr",
+      "proposition": "Publication à examiner : aucune proposition précise encore vérifiée.",
+      "date": "2026-12-09",
+      "nature": "Repérage automatique dans un flux RSS",
+      "statut": "Non vérifié — à examiner",
+      "cout_annuel": null,
+      "cout_cinq_ans": null,
+      "financement": "Non documenté",
+      "analyse": "Source primaire et contexte à vérifier.",
+      "sources": [
+        {
+          "titre": "65 ans et 45 années de cotisation : Édouard Philippe promet de lancer sa réforme dans les six premiers mois - Capital.fr",
+          "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPNU5lblVGS3BFR05fdnlEbkQ0ZEsyaGhsejBlYTlZUUVvWnhsM0dtYW43Z0R6ZWRkeUlYNWw0REQ3ODY1VDI5ajZUMmphZ016V0hOVmlhQ04yRk4zWm5GWmxrbHBDcVprOVlPZ01xSFVUZUx5Z2hnSmk4eGt2eFFWb2RQX25XMWp2Y0pXeHA2VzBob09ZR0gtTWdUM3pXM0Jia3RiY1FxVG9meXlSU0xZajhDeUVjWDRVQmRSQzhndG9nQW9aZ2ljVEFxTC1TU2ZvaEhjVTBRY3hLQmRGYXp5Mkw0dm1OQQ?oc=5"
+        }
+      ]
+    },
+    {
+      "personnalite": "Édouard Philippe",
+      "theme": "Autres propositions",
+      "mesure": "Édouard Philippe, candidat Horizons à l’élection présidentielle, table son programme sur \"une remise ordre dans les comptes\" et \"ordre dans la rue\" - BFM",
+      "proposition": "Publication à examiner : aucune proposition précise encore vérifiée.",
+      "date": "2026-12-09",
+      "nature": "Repérage automatique dans un flux RSS",
+      "statut": "Non vérifié — à examiner",
+      "cout_annuel": null,
+      "cout_cinq_ans": null,
+      "financement": "Non documenté",
+      "analyse": "Source primaire et contexte à vérifier.",
+      "sources": [
+        {
+          "titre": "Édouard Philippe, candidat Horizons à l’élection présidentielle, table son programme sur \"une remise ordre dans les comptes\" et \"ordre dans la rue\" - BFM",
+          "url": "https://news.google.com/rss/articles/CBMiyAJBVV95cUxQcXN2Qlp2Y2JhMERwZkdXbm12eW5fMnFwdVpEMTJtejBRRzFtWHh2Y3ZhUUljUU81WjdkSGhjeTlud3R2bE9GNGtPT05iVFNobEZXQUhrblllajI4LXNOd0NsckZiUHFyWWQ0YmdPVVVNX042VGN4TGZBRkJfS003QTI5STNZUmFyd2xYaGdUR2FtdUpseDE5ZzFlTVRzWm5HeWN4dldLNVBhaVZUN1NuQy1JbjlzMmtmZHVrUGhHbG1WQWxCZXN0TkJ5dlJHLTRhVjV2RTVLTDJwRUQxR3pJMGRodlk3UzF2X2IyR2VpV2dJVENtUDZPV2J0cHRldWtaQ1pkczRtel92LWo0SElXRnI5OFlnMzJRUlM4cnlvaFliSzA5WTRfcVowcm9VcG5wWDU3QVVDSklvVk9WNHFZMlR1RUZiRlJX?oc=5"
+        }
+      ]
+    },
+    {
+      "personnalite": "Gabriel Attal",
+      "theme": "Autres propositions",
+      "mesure": "Élection présidentielle : Gabriel Attal attendu dans le sud-Manche jeudi 10 décembre - ici.fr",
+      "proposition": "Publication à examiner : aucune proposition précise encore vérifiée.",
+      "date": "2026-12-05",
+      "nature": "Repérage automatique dans un flux RSS",
+      "statut": "Non vérifié — à examiner",
+      "cout_annuel": null,
+      "cout_cinq_ans": null,
+      "financement": "Non documenté",
+      "analyse": "Source primaire et contexte à vérifier.",
+      "sources": [
+        {
+          "titre": "Élection présidentielle : Gabriel Attal attendu dans le sud-Manche jeudi 10 décembre - ici.fr",
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNVzJKalFaT0hYeWx5cEg5T25FVVRObTFST2ZJLWhSaGtUeXREMzM0eHVualpkYk1nN216NF9GcGIxYkxicFh2RnFnQUxsXzdXVDhmZVlQcTI1T2NyeTE4UVZkQmRYZjJBdjM4V0hPb05tOG9MX1d0MXJteDNhUE9WeHJncXI5N1ppR25aYjVGRnBWX29TV0R0MVptaTlLZk12bENhQUpGM2diZ3Y2aGhXMjNXWkxmNm5mY2hndEFETzRodnlNeFJJMXExUTFOTWVOVW5KOE1B?oc=5"
+        }
+      ]
+    },
+    {
+      "personnalite": "Gabriel Attal",
+      "theme": "Autres propositions",
+      "mesure": "Attal veut faire du maire l’élu le plus puissant de France - attalpresident.fr",
+      "proposition": "Publication à examiner : aucune proposition précise encore vérifiée.",
+      "date": "2026-11-25",
+      "nature": "Repérage automatique dans un flux RSS",
+      "statut": "Non vérifié — à examiner",
+      "cout_annuel": null,
+      "cout_cinq_ans": null,
+      "financement": "Non documenté",
+      "analyse": "Source primaire et contexte à vérifier.",
+      "sources": [
+        {
+          "titre": "Attal veut faire du maire l’élu le plus puissant de France - attalpresident.fr",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxON3BxNzdjM1FSbElaZTM1RThLY3VqX1ZQQ3VpRzhXQjFrMDdUc053d1VTU0NMY3hIZ2hCeUJqeDc3U1pBekE3ZzVXSWtsRmVUMlJ0Q1dkN3l6LWZnR3BLSVR0OVN3RXZEbWE3Sm1EM2R4VEJuVGVzUFAyQWtSbTRkaldHanh3bkR5cWdSMFo0TWlNWlRXN2hxWWVQeHNXai1vWEY0MmFxSQ?oc=5"
+        }
+      ]
+    },
+    {
+      "personnalite": "Bruno Retailleau",
+      "theme": "Autres propositions",
+      "mesure": "Le grand entretien *2020 - Bruno Retailleau, à la tv - Linternaute.com",
+      "proposition": "Publication à examiner : aucune proposition précise encore vérifiée.",
+      "date": "2026-12-09",
+      "nature": "Repérage automatique dans un flux RSS",
+      "statut": "Non vérifié — à examiner",
+      "cout_annuel": null,
+      "cout_cinq_ans": null,
+      "financement": "Non documenté",
+      "analyse": "Source primaire et contexte à vérifier.",
+      "sources": [
+        {
+          "titre": "Le grand entretien *2020 - Bruno Retailleau, à la tv - Linternaute.com",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNejRmaTExQ01EQjZnYzl5bkVtN2tQQVkxQ0ZOV0M1ZzdmWHBQbGJDcDRFRVFLZkNieXpmbkJZM3NnaDVsMWRmMFVNRUFkbjZRWXp2UlRqcTNlb3RXYW4yRFpod1pUN3JCaVMwWUxGNWpaNVp3UDQ3UXJOUUpyUE9yMDcyaU96WjBHV3Y5eEI4OHJrZDJZTHRBZ2JUUXlySDVFZWZscFRaZHYzVTA?oc=5"
+        }
+      ]
+    },
+    {
+      "personnalite": "Marine Le Pen",
+      "theme": "Europe",
+      "mesure": "Programmes de la présidentielle 2027 : l'Europe des nations de Marine Le Pen - Touteleurope.eu",
+      "proposition": "Publication à examiner : aucune proposition précise encore vérifiée.",
+      "date": "2026-12-09",
+      "nature": "Repérage automatique dans un flux RSS",
+      "statut": "Non vérifié — à examiner",
+      "cout_annuel": null,
+      "cout_cinq_ans": null,
+      "financement": "Non documenté",
+      "analyse": "Source primaire et contexte à vérifier.",
+      "sources": [
+        {
+          "titre": "Programmes de la présidentielle 2027 : l'Europe des nations de Marine Le Pen - Touteleurope.eu",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOaXZ5Y05kRW1qbzdHTXRJY2RqaXEwWHIxQmFjTTlvWWtuRHRVSW1iU2xHUXBNb0tTRE9JS1BFRzdWZ1g4cUs3NTNUdjdVbDNuX3REclM3QkZHSzFBQjNvaC1xakFCbkZTYmxLSzJ3cmxrNGxEOC1MQnV1c1VUQ2hfWDNnTVQ1bXhSQllobkdsQzFMaEFveGFuSnF3T1RwQnZpd29KakdjeU0ta1RhTEJZMUJ5SGU4Wnh5VUtIeVZpR09zS3VZazkwWE1yQWFja2Z1?oc=5"
+        }
+      ]
+    },
+    {
+      "personnalite": "Marine Le Pen",
+      "theme": "Institutions",
+      "mesure": "Présidentielle 2027 : Marine Le Pen toujours pour le « référendum d’initiative populaire », mais à partir de deux millions de signatures - Le Parisien",
+      "proposition": "Publication à examiner : aucune proposition précise encore vérifiée.",
+      "date": "2026-12-09",
+      "nature": "Repérage automatique dans un flux RSS",
+      "statut": "Non vérifié — à examiner",
+      "cout_annuel": null,
+      "cout_cinq_ans": null,
+      "financement": "Non documenté",
+      "analyse": "Source primaire et contexte à vérifier.",
+      "sources": [
+        {
+          "titre": "Présidentielle 2027 : Marine Le Pen toujours pour le « référendum d’initiative populaire », mais à partir de deux millions de signatures - Le Parisien",
+          "url": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxPRnA3YWRZNjBaenl5dWthdE0yR0trMEZrVS03WktLODdoWnFYX0FJeG5nYUE1dWlBN2VkdXhFa3JWSXRXbzFKMU5NT0xmSmZmY2QxbkxVSUFBWUh5Zl9BVmZuXy1OSnlHaDh5U091eUtydktoWkJKNHNkZHNUYVlqZzZTOVV3ZlBaX1RtN1JqTGdla3lwc3BhcDVQNXFWSDhZWjlLLVV0RHFfMEFGdF9Zc0dWTXNBQUZiRElQVUJxY0J6ZU1zYW85eWpsWnFzbWpqYlJZcFlFX0FJaUhIa0NCdVlyeHVxSVV3LVZmbjBIMmdaTXQxYjRWSmJQcnM1eWdfdHZqMURaU0p3cy1EZXFpVXVPODBnUnhRWEI3SUp1a1h1QkR2VWtZOXdpNGVsX0ZEMldDeHVKeWRHMkw3YVMxMWZrZw?oc=5"
+        }
+      ]
+    },
+    {
+      "personnalite": "Raphaël Glucksmann",
+      "theme": "Autres propositions",
+      "mesure": "Duralex, laiterie de Saint-Denis-de-l’Hôtel : candidat à l’élection présidentielle, Raphaël Glucksmann attendu près d’Orléans - La République du Centre",
+      "proposition": "Publication à examiner : aucune proposition précise encore vérifiée.",
+      "date": "2026-12-09",
+      "nature": "Repérage automatique dans un flux RSS",
+      "statut": "Non vérifié — à examiner",
+      "cout_annuel": null,
+      "cout_cinq_ans": null,
+      "financement": "Non documenté",
+      "analyse": "Source primaire et contexte à vérifier.",
+      "sources": [
+        {
+          "titre": "Duralex, laiterie de Saint-Denis-de-l’Hôtel : candidat à l’élection présidentielle, Raphaël Glucksmann attendu près d’Orléans - La République du Centre",
+          "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNa3pQcXRWOFZkR3NZVVhNWlVnVi00MEVjQ2ctcjZQQnlBaG9zWUI4QnVuU3dlSk1peWN2ZjVYaEV6QS1ndVc4bjdWWGJ3RGlmUUtYLXNGMmtKZnlyQ2dCZ3pERmxmaVFHbThsaXFwZzY5Z3pxZWFPRzZ5NTI2UjhHUXJnS0tVaGd0UlJLdTdGU2JoVm9hX1hpRGxudXBzR3Atc2g1TndLWU14VGluaV9MZjZ6ekJQVnVNRGdMUGk5ekxlSm9JUElTbmFMSFUtZzYxODRnN3ZzdmFFbnNzZEs1a2VSLWdxNDloWkxpSFA5dXVOT3dWNDJtRWlwSHdSZDd6Q2xTSA?oc=5"
+        }
+      ]
+    },
+    {
+      "personnalite": "Raphaël Glucksmann",
+      "theme": "Autres propositions",
+      "mesure": "Raphaël Glucksmann, un premier meeetng pour relancer sa campagne - franceinfo",
+      "proposition": "Publication à examiner : aucune proposition précise encore vérifiée.",
+      "date": "2026-12-07",
+      "nature": "Repérage automatique dans un flux RSS",
+      "statut": "Non vérifié — à examiner",
+      "cout_annuel": null,
+      "cout_cinq_ans": null,
+      "financement": "Non documenté",
+      "analyse": "Source primaire et contexte à vérifier.",
+      "sources": [
+        {
+          "titre": "Raphaël Glucksmann, un premier meeetng pour relancer sa campagne - franceinfo",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPVmNORFI3cUlZVVdTbHE0T0ZaaGZKb0s2Q3NpOTdpWlR6MWRQenE2b2drSEYwUkRTem5KNUtiOEFLWTdXbF9XSk05TmJPMmNGbV82a1NyX25RMVZWcVIxTUxhWEFRN3NydDRQQWNBejVFempULUdEVmktczNsdll6SjVQT19Xc0tWTGlYX3ZmTDAyQ3gxNmNWYmhuOFZFYzZibk9BRzB1MWJwYnowN0t3bUNKakVseVhadXlVZll6Q0hpaVNQbHQybUczRQ?oc=5"
+        }
+      ]
+    },
+    {
+      "personnalite": "Raphaël Glucksmann",
+      "theme": "Autres propositions",
+      "mesure": "Mathilde Panot : \"Raphaël Glucksmann doit arrêter de penser que détester Mélenchon est un programme\" - franceinfo",
+      "proposition": "Publication à examiner : aucune proposition précise encore vérifiée.",
+      "date": "2026-12-07",
+      "nature": "Repérage automatique dans un flux RSS",
+      "statut": "Non vérifié — à examiner",
+      "cout_annuel": null,
+      "cout_cinq_ans": null,
+      "financement": "Non documenté",
+      "analyse": "Source primaire et contexte à vérifier.",
+      "sources": [
+        {
+          "titre": "Mathilde Panot : \"Raphaël Glucksmann doit arrêter de penser que détester Mélenchon est un programme\" - franceinfo",
+          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOU3JEcGNmZWRGLUJvekFZSHBwdEFzWk1QNFZvakJWSlVtN0xCcGxYT1JSclR5ZmxJdXNRemE2YlhpeENyZ3JNcGRtSndMeW9WYVJVT2ttbzBHNHlFbjVKenJPT2hzNkVNZFMtaTNqMjZNYW1uQy1xbWlfZF9MaWlYUExCOUJqZ0xmY08xT0J1YzQza1ZoOTBRWkZVUWZvMXo5VE5wRFgtS2NIUUNBVFNBNVNKYkxRY1M1U0FvTExYSFUyVEdmWUU2SWllYm80bGxMRFFRbU1waXdOVUowM1E?oc=5"
+        }
+      ]
+    },
+    {
+      "personnalite": "Jean-Luc Mélenchon",
+      "theme": "Autres propositions",
+      "mesure": "Comment nous allons remettre la laïcité au service de l’émancipation - Mélenchon 2027",
+      "proposition": "Publication à examiner : aucune proposition précise encore vérifiée.",
+      "date": "2026-12-09",
+      "nature": "Repérage automatique dans un flux RSS",
+      "statut": "Non vérifié — à examiner",
+      "cout_annuel": null,
+      "cout_cinq_ans": null,
+      "financement": "Non documenté",
+      "analyse": "Source primaire et contexte à vérifier.",
+      "sources": [
+        {
+          "titre": "Comment nous allons remettre la laïcité au service de l’émancipation - Mélenchon 2027",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBYY1hKQU41RDA2d2pVdXBmTW5pUnlweGZEWU5feXNHSTJoZGR6TnpQZlhMQVVBUGJtWS1qblpjWnFyMUJpUGRTTG5GS2w0Nm1EWUFLYlJoZGRGWTB4dkRhbkZfbUVTSUtFa0ZXVUNB?oc=5"
+        }
+      ]
+    },
+    {
+      "personnalite": "Jean-Luc Mélenchon",
+      "theme": "Autres propositions",
+      "mesure": "« 80 % de notre activité dépend d’eux » : pourquoi la proposition anti-superyachts de Jean-Luc Mélenchon inquiète les professionnels du port Vauban à Antibes - Nice-Matin",
+      "proposition": "Publication à examiner : aucune proposition précise encore vérifiée.",
+      "date": "2026-12-10",
+      "nature": "Repérage automatique dans un flux RSS",
+      "statut": "Non vérifié — à examiner",
+      "cout_annuel": null,
+      "cout_cinq_ans": null,
+      "financement": "Non documenté",
+      "analyse": "Source primaire et contexte à vérifier.",
+      "sources": [
+        {
+          "titre": "« 80 % de notre activité dépend d’eux » : pourquoi la proposition anti-superyachts de Jean-Luc Mélenchon inquiète les professionnels du port Vauban à Antibes - Nice-Matin",
+          "url": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxNb0tQUFh5QkhrNDhrOThRelFRZ3hNWU5NcWp3ajFaUmxzQ0owZDZFZnAycFg5Y0RuS3p3VkZEdnBsWEYtTEVXLVU2N2JtTEEtY2dZQ1N4dXBCTDlYSnJfYW04YjdENTZKTDdGRHFTTUtMLURsWW9JQ05nQXp0ZTBFUE94N3o1YVY0TC1INmstNmN4M2MtU2FYb29pWHFabkFhWlpYNDFOYXlCYjUwUjJrQklSdFBFT2VCWmVocDVtaEh4eWd0eW9MZzkwdGZKR0hiVlhadFdlZ2g5YjRDYy1QWTJQZHlCQ3pKVmEyOHZPOGlzU0RPeFhoNm10ZVlmOHo4NEkwdVRuclc1RGkzU0FfejBmM016UTBDSnFUUkxIM2RPTGhKOS16X0ZB?oc=5"
+        }
+      ]
+    },
+    {
+      "personnalite": "Jean-Luc Mélenchon",
+      "theme": "Retraites",
+      "mesure": "Présidentielle 2027 : voici le montant de la retraite déclarée par Jean-Luc Mélenchon - CNews",
+      "proposition": "Publication à examiner : aucune proposition précise encore vérifiée.",
+      "date": "2026-12-09",
+      "nature": "Repérage automatique dans un flux RSS",
+      "statut": "Non vérifié — à examiner",
+      "cout_annuel": null,
+      "cout_cinq_ans": null,
+      "financement": "Non documenté",
+      "analyse": "Source primaire et contexte à vérifier.",
+      "sources": [
+        {
+          "titre": "Présidentielle 2027 : voici le montant de la retraite déclarée par Jean-Luc Mélenchon - CNews",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQQklSUm5vSWhTNk5HQW1wbVdBUElpc3JvQ1Jyd3g4ZThMUUNEcFd3X2doRkVRNG44bzdHcGhsQ3Y2WVJ6YUJoSmFJYUsySVNLV3lUeVpITUZ3ejNSczhTZTFGelA3d1RYbERnU0diOFJ1QWVoVk9SbEdXdmo1S1lNU05uOFdlTkhqWF84MlBPTHFkNlY5UG9URmExdW04Z2ZGYlJqc3p5akQ5TnZ3dUxOTm9R?oc=5"
+        }
+      ]
+    },
+    {
+      "personnalite": "Jean-Luc Mélenchon",
+      "theme": "Autres propositions",
+      "mesure": "“Les groupes d’action, c’est la clé” : comment Jean-Luc Mélenchon part à la conquête du vote rural - Le Populaire du Centre",
+      "proposition": "Publication à examiner : aucune proposition précise encore vérifiée.",
+      "date": "2026-12-10",
+      "nature": "Repérage automatique dans un flux RSS",
+      "statut": "Non vérifié — à examiner",
+      "cout_annuel": null,
+      "cout_cinq_ans": null,
+      "financement": "Non documenté",
+      "analyse": "Source primaire et contexte à vérifier.",
+      "sources": [
+        {
+          "titre": "“Les groupes d’action, c’est la clé” : comment Jean-Luc Mélenchon part à la conquête du vote rural - Le Populaire du Centre",
+          "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNZ2VjYXY3emtLYlhraUN0M0RZOTcxcWxUemVBdmxSR2hFV3BJUDQ1bGdKRmRiTDdhU09IOXpmRU9KLXpxSzdxWERlZWs0TUJoUEMtMmNzRHlJN0NVZ3cyWnZsanN5ZXdsVHpvbFc2VTFpbGE1TVFWTjE1T2tYbm1VQU9BNm1Mb1kxQWh6cnpiOGdhWGRvalkwZFJiSktQS09BTDl6U01KMzJCUTA5VzJZUlMzcEpYdVZ5aXczU1hLVjFaMi1YcjVQVFVsbndPcTctOG54b09zRFFzODJ0LUMzR185Qk1UODVkV2ExQ0laZw?oc=5"
+        }
+      ]
+    },
+    {
+      "personnalite": "Jean-Luc Mélenchon",
+      "theme": "Autres propositions",
+      "mesure": "Faire campagne pour Jean-Luc Mélenchon sans renoncer à leurs convictions : le dilemme des militants écologistes - La Montagne",
+      "proposition": "Publication à examiner : aucune proposition précise encore vérifiée.",
+      "date": "2026-12-09",
+      "nature": "Repérage automatique dans un flux RSS",
+      "statut": "Non vérifié — à examiner",
+      "cout_annuel": null,
+      "cout_cinq_ans": null,
+      "financement": "Non documenté",
+      "analyse": "Source primaire et contexte à vérifier.",
+      "sources": [
+        {
+          "titre": "Faire campagne pour Jean-Luc Mélenchon sans renoncer à leurs convictions : le dilemme des militants écologistes - La Montagne",
+          "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNZThxNTBiQXV4Y3JEaEc4VjBuSF91djRSR0R2TVhJbmZlUFVFa1V2RDZIUDkzVWhDdmRkSGFzY043cF9LV0VyUmI4T3MtM3Jpcmp3ZWxiR3FUVmdXQlNrN1E4bHVaMmFpSzlGakRVTkhyZEZmRkFZWGpiTDNIX2FReUppaURyc2xsbkxNdGV6bk91UXdQWGMyV3BBUVE1ci14RDFWWEdUdUxBUmhuU0xnekk5M3JZR005Q0VZbkI0bGZLbDhscU11dENQai02Sk9qX0VRcW5tSXhCNGhERFJlaFRxLUlOZXl6UVVMVWY1SlRnNTdvZ09aVURGek5MQQ?oc=5"
+        }
+      ]
+    },
+    {
+      "personnalite": "Jean-Luc Mélenchon",
+      "theme": "Retraites",
+      "mesure": "Budget 2027 : avec ses \"plus de 4 000 euros\" de retraite, Jean-Luc Mélenchon prêt à \"payer davantage\", tandis que Marine Le Pen \"n’a pas encore pris sa décision\" - L'Indépendant",
+      "proposition": "Publication à examiner : aucune proposition précise encore vérifiée.",
+      "date": "2026-12-09",
+      "nature": "Repérage automatique dans un flux RSS",
+      "statut": "Non vérifié — à examiner",
+      "cout_annuel": null,
+      "cout_cinq_ans": null,
+      "financement": "Non documenté",
+      "analyse": "Source primaire et contexte à vérifier.",
+      "sources": [
+        {
+          "titre": "Budget 2027 : avec ses \"plus de 4 000 euros\" de retraite, Jean-Luc Mélenchon prêt à \"payer davantage\", tandis que Marine Le Pen \"n’a pas encore pris sa décision\" - L'Indépendant",
+          "url": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxOUnBfeTBNLXNqVWVVQ1ZfLXlfYmh6OE1kWHEwVXpjMTdXYXpIRDY0SVFJdlNRMkVwMWQ5X2VFb3JXUUN6ZnlHQlIxUHhsMHhUVURqRHctWnpseUtyUm5taktpTThrVXZkVUFQc0h1Rk8xS0FiMGhnNGg5My1PaTJKWU1PUnkwZVJyMFJzMW5Dc3JyVC1hR2FfZUtvVkZkdTNDYVh3ejJ0S1JPcjMxdUlkZ2p4RXFoVVUxcW1teE8zLWtOU3B0RmQ3SDYzMjdnQUh5N3U1YUpsUXJHZ1RtbmNhOVhqZXh5M2hkRUtaMW44dzcya2xDNTRMM3YyMmU5YWVIRGF4cUZqT0tqQ2t4QjVsd2JYaGhsajF5cU9ZbXZ5T3VhNjhzLTFNNGFn?oc=5"
+        }
+      ]
+    },
+    {
+      "personnalite": "Marine Tondelier",
+      "theme": "Logement",
+      "mesure": "Séquestrer les loyers des propriétaires qui ont les moyens et ne font pas les travaux, une mesure de «coercition» proposée par Marine Tondelier - Figaro Immobilier",
+      "proposition": "Publication à examiner : aucune proposition précise encore vérifiée.",
+      "date": "2026-12-09",
+      "nature": "Repérage automatique dans un flux RSS",
+      "statut": "Non vérifié — à examiner",
+      "cout_annuel": null,
+      "cout_cinq_ans": null,
+      "financement": "Non documenté",
+      "analyse": "Source primaire et contexte à vérifier.",
+      "sources": [
+        {
+          "titre": "Séquestrer les loyers des propriétaires qui ont les moyens et ne font pas les travaux, une mesure de «coercition» proposée par Marine Tondelier - Figaro Immobilier",
+          "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxPTXUtbV8xaWVIakNyNms3cDV1MzMxWTV4WGNQT0c2cUlpYVNicnQ0cGhwcXlSS2lQbnNzQ0ZJUi10U3h5RmNBNUNOU0xGTDZmT2F1WXpoVmlIUTNaWTRxekZGWnZOLVN6Z0UwaW9BY2lqOVdiRjh3Nmg2Rk85M0JmT19sY0ZaVHZ4M2dadThVVmVBd0l0OWJDLWJoMnp3VjVMZElwdkdETlBSYmFLSWd4aEdzMnNtZTJ3UHBGeFRUYWl4YTBwTk5OOXZLdUtuc1dHQVFDcW8tMEFROXVVUl9ZQkxQWHFUUmRZMWQ3aFExSHltQndST0FKOV84RUhXVEF4SVRIR2xoQkVoTE1VUkF1aVI0SkMwSjg?oc=5"
+        }
+      ]
+    },
+    {
+      "personnalite": "Marine Tondelier",
+      "theme": "Écologie",
+      "mesure": "Un plan de bataille pour la campagne, des mesures sociales et environnementales... Que contient l'accord entre La France insoumise et Les Ecologistes - franceinfo",
+      "proposition": "Publication à examiner : aucune proposition précise encore vérifiée.",
+      "date": "2026-12-01",
+      "nature": "Repérage automatique dans un flux RSS",
+      "statut": "Non vérifié — à examiner",
+      "cout_annuel": null,
+      "cout_cinq_ans": null,
+      "financement": "Non documenté",
+      "analyse": "Source primaire et contexte à vérifier.",
+      "sources": [
+        {
+          "titre": "Un plan de bataille pour la campagne, des mesures sociales et environnementales... Que contient l'accord entre La France insoumise et Les Ecologistes - franceinfo",
+          "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxQYzI4VUFqcHlyOUpUblpiWWxIQnBRZDJQYXk2Qk5SbWFSQUdQRUJDRGpkMXZkd3NuYXhaTU5UQ21MelM4MFR2U1VVdmlUYmp3bVV2cFdNdGdGM01ISDl1V2JDWmoweGFPdVNPTGdFblYyM0JmMGpLZFQ1WTNOaDR0QmtQRWcyTU5JN3RVa09XMkFvbGpQX3pEc0l4RjhCbmJLMlo3YnVQSmlIM1RfNWozdGJjTGZITnRSN2l1WXg5VG1QZVF5THJ6aGYzS3ljSW0wYkJKdWVtWDdYSXVfc2hTVVZtWXJOS1VwaVNUTHNDT3gzeEpFWUdvdzdXUmJJU21qQmxtOGt1WWh5cFFMTlZqaUJRMEdONEUtQWsyMW9YNA?oc=5"
+        }
+      ]
+    },
+    {
+      "personnalite": "Teddy Riner",
+      "theme": "Autres propositions",
+      "mesure": "Les premiers indices sur le programme de Teddy Riner - Sports.fr",
+      "proposition": "Publication à examiner : aucune proposition précise encore vérifiée.",
+      "date": "2026-12-09",
+      "nature": "Repérage automatique dans un flux RSS",
+      "statut": "Non vérifié — à examiner",
+      "cout_annuel": null,
+      "cout_cinq_ans": null,
+      "financement": "Non documenté",
+      "analyse": "Source primaire et contexte à vérifier.",
+      "sources": [
+        {
+          "titre": "Les premiers indices sur le programme de Teddy Riner - Sports.fr",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPdDM5elJuZnVKdThmRzUtMVg0eEFhdExuckNDS05mQWhYM21VUGZMMEZPUEgyd0lldjZ6bFBrblJ4cTNwUUloZ041Ykd5QzYyaWZGaXdINlhnczFWYzBVRm5UOFA5Yk56S2dRLWJFSTV0WHhfb2FxTERiWGhxQmVmVXBES21IdGZ4VDZ4dmgtQ1RWQU1OblRaTERNQXJoUjNL?oc=5"
         }
       ]
     }
