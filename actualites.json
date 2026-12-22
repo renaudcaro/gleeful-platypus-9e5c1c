@@ -1,6 +1,32 @@
 {
-  "derniere_mise_a_jour": "2026-12-21",
+  "derniere_mise_a_jour": "2026-12-22",
   "articles": [
+    {
+      "titre": "Proposition de résolution n° 3675 - Assemblée nationale",
+      "date": "2026-12-22",
+      "type": "Repérage documentaire",
+      "statut": "Non vérifié — signalement RSS, à contrôler dans la source originale",
+      "resume": "Publication repérée automatiquement dans un flux d’actualités. Son contenu, sa date et ses affirmations n’ont pas été vérifiés indépendamment. Ouvrir la source avant toute conclusion.",
+      "sources": [
+        {
+          "titre": "Lien vers la publication repérée (Google Actualités)",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNUDBCQ3p5V2VzT3UxTDJsYVJYcHR4cUZvc1UwZEpWVks3QlFicVFiWU1GRVBXc3diR2FlZ0V4bWNRSXVVejRVdFFxV2dWSEpYRGNtQU02S1pGRDZtOXd3NXNsRmFUdlFOSlhIeUhOWlp0eXhwcU5YMlJxdndlclA0b2hva1dHU1U?oc=5"
+        }
+      ]
+    },
+    {
+      "titre": "Financement de la rénovation énergétique par les économies d'énergie - Sénat",
+      "date": "2026-12-21",
+      "type": "Repérage documentaire",
+      "statut": "Non vérifié — signalement RSS, à contrôler dans la source originale",
+      "resume": "Publication repérée automatiquement dans un flux d’actualités. Son contenu, sa date et ses affirmations n’ont pas été vérifiés indépendamment. Ouvrir la source avant toute conclusion.",
+      "sources": [
+        {
+          "titre": "Lien vers la publication repérée (Google Actualités)",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5IbGZXVnBPOFBSR18zQWxuREYtb0VBTmJwSWVxWVVEUDJscGhJUXVLUThuazBaSjBDNEhjY0ZJLUtCd25wNWlZdVk1M3A3NVVk?oc=5"
+        }
+      ]
+    },
     {
       "titre": "Compte rendu de réunion n° 50 - Commission des finances, de l'économie générale et du contrôle budgétaire - Assemblée nationale",
       "date": "2026-12-19",
