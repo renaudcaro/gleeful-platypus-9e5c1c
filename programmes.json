@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "derniere_mise_a_jour": "2026-12-23",
+  "derniere_mise_a_jour": "2026-12-24",
   "description": "Base documentaire des propositions politiques pour la présidentielle française de 2027. Les absences ne signifient pas absence de position. Les propositions de partis ne sont pas nécessairement des engagements personnels pour 2027.",
   "personnalites": [
     "David Lisnard",
@@ -26470,6 +26470,329 @@
         {
           "titre": "Investir 200 milliards d’euros pour l'IA - attalpresident.fr",
           "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1ETHlqQzVwV0d4TDlJd0RsWFNUY0RxMTFiT01Bcm05dlFjX3dtMGVwVHlQSVdsTFBtWDlxUU9GQUhUTFIwQVhaczBGNUtUUnFxTzB5WEFpYWVaSlV6SUFrclFidDJNVEE1RGNYRA?oc=5"
+        }
+      ]
+    },
+    {
+      "personnalite": "David Lisnard",
+      "theme": "Fiscalité",
+      "mesure": "Taxe foncière : David Lisnard veut l'augmenter «de manière considérable», accuse le camp de Marine Le Pen - Capital.fr",
+      "proposition": "Publication à examiner : aucune proposition précise encore vérifiée.",
+      "date": "2026-12-24",
+      "nature": "Repérage automatique dans un flux RSS",
+      "statut": "Non vérifié — à examiner",
+      "cout_annuel": null,
+      "cout_cinq_ans": null,
+      "financement": "Non documenté",
+      "analyse": "Source primaire et contexte à vérifier.",
+      "sources": [
+        {
+          "titre": "Taxe foncière : David Lisnard veut l'augmenter «de manière considérable», accuse le camp de Marine Le Pen - Capital.fr",
+          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPX0Z2c0lVdElBNkxQbGMzQXJtY1FLcXFqVUZaZW1ZamtjUFU0ZXdiZDNiNk54M3hxV09VT1NITlFsQWhfLW5HaXl6Q2p6TVljX3Z6X1l0Y0RKcEhVbkJYUmJsWmdDVjVsYUpTWlNDYUN0NGFIOEtwR1hFa1VSMEkyWXNYanNQMXl3R0dYN1N6dFRkb0pvRExsaFR4MDJBckNrTm45ZjI1SERIdHVZQk93YnlqMlJ3ZDJ3Y1gzSHNoV3FFR0N2bWVfWFNURWpacVZDX1lHVENpemoxZw?oc=5"
+        }
+      ]
+    },
+    {
+      "personnalite": "David Lisnard",
+      "theme": "Autres propositions",
+      "mesure": "\"Le pire des modèles néerlandais et français\" : le projet de David Lisnard sur la Sécu épinglé par l’économiste Frédéric Bizard - L'Express",
+      "proposition": "Publication à examiner : aucune proposition précise encore vérifiée.",
+      "date": "2026-12-23",
+      "nature": "Repérage automatique dans un flux RSS",
+      "statut": "Non vérifié — à examiner",
+      "cout_annuel": null,
+      "cout_cinq_ans": null,
+      "financement": "Non documenté",
+      "analyse": "Source primaire et contexte à vérifier.",
+      "sources": [
+        {
+          "titre": "\"Le pire des modèles néerlandais et français\" : le projet de David Lisnard sur la Sécu épinglé par l’économiste Frédéric Bizard - L'Express",
+          "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPWlpob29ZaW0wMG5ycDBMY1JEdVNrM1c5blplaTBoUDFIbFZCNEsxM2xBYjdjTXMzS3NtY2NUMmY5cld6X3FORW1OWm1JTnhnUHhBQnV5bExxR250Z0tGai16U2JpeElVMTRWVE81ZGVsU0J6QXNQQk15amRnV0VtMllFNmVHdkdSbm9tREVfVmo5X2JCZ3ktUWt0MDIwQlFRejhmWTlyZDNWS1kxc3BHd1c0U3RRUU1RRkx3Y3VTY1BHZWpuXzJ4TmVkZ1NuLWREdEJQYVFJX0MxRV9wQ1pVRjFjTWVNcjVYZTh5SjVsaUExMEpFZDI2SUFqYktFZjU5YzBkSkI5SQ?oc=5"
+        }
+      ]
+    },
+    {
+      "personnalite": "David Lisnard",
+      "theme": "Sécurité",
+      "mesure": "Sécurité sociale : « Les grands perdants de la tronçonneuse Lisnard seraient les assurés et les grands gagnants, les compagnies d’assurances » - Le Monde.fr",
+      "proposition": "Publication à examiner : aucune proposition précise encore vérifiée.",
+      "date": "2026-12-24",
+      "nature": "Repérage automatique dans un flux RSS",
+      "statut": "Non vérifié — à examiner",
+      "cout_annuel": null,
+      "cout_cinq_ans": null,
+      "financement": "Non documenté",
+      "analyse": "Source primaire et contexte à vérifier.",
+      "sources": [
+        {
+          "titre": "Sécurité sociale : « Les grands perdants de la tronçonneuse Lisnard seraient les assurés et les grands gagnants, les compagnies d’assurances » - Le Monde.fr",
+          "url": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxPVVhneXNxMUIxWXpJS2dOMFp4OUZOQk1yTk5NdmlIdDcxNkl0NUs4X3VlYXpvRWMtUWZiNTBuR3VobEdWRXZ5YkF6N3daUjlmbHBCRTVWMVBVQU5EVkhQcmEtbTFhWm9YY2NuZTNmUmpZWVNIMWZETHRuZnFGVTlaREV4UHp6MUk0Qk9zcmJORHRPU0M3QWhEVy1TQ2tobUlOaVNMZVI5N2xIMks1SnBkb3hHVFNZd3NpaWdzbW9ha3Ita1VvSklFaGUxN0FVZWM1cjU3NHA0RUJRdFc0UkZZcEI5SkpjU2d0TjQtc3JCcVI2TmpDc09ncDhrdUt0UUtob2ZhSjF1X0dSMzgybktyM2xEQlZJeWstTGhTbmpSWUs5OVlmLWlBMg?oc=5"
+        }
+      ]
+    },
+    {
+      "personnalite": "Édouard Philippe",
+      "theme": "Autres propositions",
+      "mesure": "Présidentielle 2027 : quelles sont les 5 principales différences entre Edouard Philippe et Gabriel Attal ? - CNews",
+      "proposition": "Publication à examiner : aucune proposition précise encore vérifiée.",
+      "date": "2026-12-24",
+      "nature": "Repérage automatique dans un flux RSS",
+      "statut": "Non vérifié — à examiner",
+      "cout_annuel": null,
+      "cout_cinq_ans": null,
+      "financement": "Non documenté",
+      "analyse": "Source primaire et contexte à vérifier.",
+      "sources": [
+        {
+          "titre": "Présidentielle 2027 : quelles sont les 5 principales différences entre Edouard Philippe et Gabriel Attal ? - CNews",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQdnFHUEtxa21yemVuZzlSUFBCMzVpMC1zTk1raDFyeXRNdWRpLTMyZW5vanBCaXhUZTlRdzJxMFBycTBTQ1hQeE5uSmxjZEt6NFRiRjhvMWZaUWQwbXR3V0lkMVFVVXNrVFRfTWZ4S3ZiZEMwZU1zVWFjNFF4cFdVRWhONWNNb2kyc2JjbXcwT1VJYThDWVNmR0VfWjNaRHh5eENzZUtUalNGbXNyeDRGVmYzUTJDdw?oc=5"
+        }
+      ]
+    },
+    {
+      "personnalite": "Gabriel Attal",
+      "theme": "Autres propositions",
+      "mesure": "Famille, pouvoir, Élysée : ce qu'a dit Gabriel Attal dans Dos à Dos - attalpresident.fr",
+      "proposition": "Publication à examiner : aucune proposition précise encore vérifiée.",
+      "date": "2026-12-24",
+      "nature": "Repérage automatique dans un flux RSS",
+      "statut": "Non vérifié — à examiner",
+      "cout_annuel": null,
+      "cout_cinq_ans": null,
+      "financement": "Non documenté",
+      "analyse": "Source primaire et contexte à vérifier.",
+      "sources": [
+        {
+          "titre": "Famille, pouvoir, Élysée : ce qu'a dit Gabriel Attal dans Dos à Dos - attalpresident.fr",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQa3RVSnpjb01XczNnRWJaZXdkdmpfRTNxcjZPVWlZQmkxLXVfa1p5Y1ZIQVhDLWRybmFFZFBwSEVGRGoxRUJFTDlxWkhsRl96Vl91ZnhBZl9uZXVYNlZwcDFTaFdzQ3pnUU4zamNYQk91T1BpbUhKUFZCeWZxVjhMZ0NieGREQWRJYm5sNTNJV1puaU5JS2cyRg?oc=5"
+        }
+      ]
+    },
+    {
+      "personnalite": "Gabriel Attal",
+      "theme": "Europe",
+      "mesure": "Frappes russes à la veille de Noël : pour Gabriel Attal, les Ukrainiens sont « les héros de l'Europe » - attalpresident.fr",
+      "proposition": "Publication à examiner : aucune proposition précise encore vérifiée.",
+      "date": "2026-12-23",
+      "nature": "Repérage automatique dans un flux RSS",
+      "statut": "Non vérifié — à examiner",
+      "cout_annuel": null,
+      "cout_cinq_ans": null,
+      "financement": "Non documenté",
+      "analyse": "Source primaire et contexte à vérifier.",
+      "sources": [
+        {
+          "titre": "Frappes russes à la veille de Noël : pour Gabriel Attal, les Ukrainiens sont « les héros de l'Europe » - attalpresident.fr",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQcno2Z1I1ZFNiSEV1TlVQaW5mOExlc1haVGExUDFtMVVVRHNqbk9hOEhZbjVBYmMyWmg3ZWpiTE5ic0FhdzFUcG4zOEREc2NlMUxUQ1FsMkRMRklZTUlvNU1KMm5mODZFQUUzTzllaEZUNy1HXzBRVHFGNFh2aGF2Qmh3a3pLNk5ZNTBzenVn?oc=5"
+        }
+      ]
+    },
+    {
+      "personnalite": "Gabriel Attal",
+      "theme": "Autres propositions",
+      "mesure": "Électrifier la France : pourquoi le plan de Gabriel Attal fait baisser nos factures et nos dépendances - attalpresident.fr",
+      "proposition": "Publication à examiner : aucune proposition précise encore vérifiée.",
+      "date": "2026-12-23",
+      "nature": "Repérage automatique dans un flux RSS",
+      "statut": "Non vérifié — à examiner",
+      "cout_annuel": null,
+      "cout_cinq_ans": null,
+      "financement": "Non documenté",
+      "analyse": "Source primaire et contexte à vérifier.",
+      "sources": [
+        {
+          "titre": "Électrifier la France : pourquoi le plan de Gabriel Attal fait baisser nos factures et nos dépendances - attalpresident.fr",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQTTh2Q3o0T2hNOHk1Q3NMZk04ejFIV1RGVkdpbkJSMWpfd1lab3NuSG95Z01xQ2xQNDFSbDVxV2dJYkpnM0ZXS0kzbVNfS0NPUXFvYWJQZGxuUDU0cmh0dng3WVlKYzlKaHJvQkdZcnQ0SmVhYjFyRi1zMlY1RzRMUENxbFJKXzRhYXdaRW1n?oc=5"
+        }
+      ]
+    },
+    {
+      "personnalite": "Bruno Retailleau",
+      "theme": "Autres propositions",
+      "mesure": "Présidentielle: Bruno Retailleau va-t-il se rallier à David Lisnard dès le début de l'année 2027? - RMC",
+      "proposition": "Publication à examiner : aucune proposition précise encore vérifiée.",
+      "date": "2026-12-24",
+      "nature": "Repérage automatique dans un flux RSS",
+      "statut": "Non vérifié — à examiner",
+      "cout_annuel": null,
+      "cout_cinq_ans": null,
+      "financement": "Non documenté",
+      "analyse": "Source primaire et contexte à vérifier.",
+      "sources": [
+        {
+          "titre": "Présidentielle: Bruno Retailleau va-t-il se rallier à David Lisnard dès le début de l'année 2027? - RMC",
+          "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOVWNSaE05WFdTakJiZ3lMLU1Wc3NOcE9OWGl6UTV5aE5Rai0zTUhKdlVsTXdEeEpoelA3Z2VsSXV6YkRVYTZ2TzNjby1pY3VIdUpUTlZYQmpJOV9PeXdfUEFqaWZ2UWFodER2LV9VRmQzM090QXFmdnhHbTBlNzhGWlFRcHUwTHdaODVqalQ5UTFnWVBpQWN1OC1xcDdhS2VscjBhd0Q0ZVVBYVV1ZHVvaXVPc0dKM1FwZkMwT1lkcW4wVFZVVFlTUlVLeHpsbWFHR05POFZaOXlJRE9lbHY4LW1TQ0JHdHFLeWhPU25Za3c?oc=5"
+        }
+      ]
+    },
+    {
+      "personnalite": "Bruno Retailleau",
+      "theme": "Institutions",
+      "mesure": "\"C'est ridicule\": Guillaume Roubaud-Quashie, porte-parole du Parti communiste Français, réagit à la proposition de Bruno Retailleau d'inscrire dans la Constitution \"nos racines judéo-chrétiennes\" - BFM",
+      "proposition": "Publication à examiner : aucune proposition précise encore vérifiée.",
+      "date": "2026-12-24",
+      "nature": "Repérage automatique dans un flux RSS",
+      "statut": "Non vérifié — à examiner",
+      "cout_annuel": null,
+      "cout_cinq_ans": null,
+      "financement": "Non documenté",
+      "analyse": "Source primaire et contexte à vérifier.",
+      "sources": [
+        {
+          "titre": "\"C'est ridicule\": Guillaume Roubaud-Quashie, porte-parole du Parti communiste Français, réagit à la proposition de Bruno Retailleau d'inscrire dans la Constitution \"nos racines judéo-chrétiennes\" - BFM",
+          "url": "https://news.google.com/rss/articles/CBMihwNBVV95cUxNdUpLMHNsU2V4MHVLTDFKSllMb1BONmh0b2Z0VU9IQ1c5YnRKYlI1NmdnbmJhUFI2ZUZmcEJKU0NRNzRJQjAyb3FvOFlBZ0NFUTlFMlItSko3ektXX0Q2SkNNSnZ0SWZlQTdGcHJzR292MEROWjJWczc0Z0xNTk4zZXp1WFNkNXI1OFpBbzgtX2hsenpyUzRZVC1XTFNLd2JEa2Ywb2ZZdDI0UjdhTUo1bXZpeTFkN1pHRW93LVc0SzBlenFRZV9RRXdMd3ZDSlA0QkR1S0NuOEFpUHFNTjUyVHhIRFlSX0h4UC11bm5tNC1SN0oxa2l0QVFOWFJVTnM2RUZTemtwRGUwSEJJeEw0T1QxdGNYSDhuSzFIS1g0MFByQUVtUHROX2NTZWdNZHdxZ2ZqdHpXSGVxZ3kzWVlyVG9OWnZJU1hfQ21nYnljbTFuYXo4TFhpSElRSkpSODZleGtsWlJfVmhGMGJqcFd3NDJuRkRoSk9KMHVpQkxYYXNvalF5YmZB?oc=5"
+        }
+      ]
+    },
+    {
+      "personnalite": "Bruno Retailleau",
+      "theme": "Autres propositions",
+      "mesure": "Bruno Retailleau au marché de Noël de Strasbourg - Strasinfo.fr",
+      "proposition": "Publication à examiner : aucune proposition précise encore vérifiée.",
+      "date": "2026-12-23",
+      "nature": "Repérage automatique dans un flux RSS",
+      "statut": "Non vérifié — à examiner",
+      "cout_annuel": null,
+      "cout_cinq_ans": null,
+      "financement": "Non documenté",
+      "analyse": "Source primaire et contexte à vérifier.",
+      "sources": [
+        {
+          "titre": "Bruno Retailleau au marché de Noël de Strasbourg - Strasinfo.fr",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5Mcm9FSVRPSFRZbXVvc3VPNHBCRVpGRFpBOHp5S0lpWmkzZFRSWFRVM2Rsdjl6TXJkUkFqSWN3QkFPdUJXNVRtQVp6RGFwSncyOHpHeTVSZnRRVVFONEVoeUlsS2xHTnAzdWRlUFE2aFRUV0lw?oc=5"
+        }
+      ]
+    },
+    {
+      "personnalite": "Bruno Retailleau",
+      "theme": "Autres propositions",
+      "mesure": "«Ce n’est pas un coup monté» : David Pujadas s’explique sur la présence d’une élue de gauche face à Bruno Retailleau dans «Devine qui vient dîner» - TV Magazine",
+      "proposition": "Publication à examiner : aucune proposition précise encore vérifiée.",
+      "date": "2026-12-23",
+      "nature": "Repérage automatique dans un flux RSS",
+      "statut": "Non vérifié — à examiner",
+      "cout_annuel": null,
+      "cout_cinq_ans": null,
+      "financement": "Non documenté",
+      "analyse": "Source primaire et contexte à vérifier.",
+      "sources": [
+        {
+          "titre": "«Ce n’est pas un coup monté» : David Pujadas s’explique sur la présence d’une élue de gauche face à Bruno Retailleau dans «Devine qui vient dîner» - TV Magazine",
+          "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxORDNmT0hQRXVSYUhsVmJVazBhd0JXN2MyejBYa3hFVC1NYUp2aG1yeEg0ckZxTkhRSlVlX294MmwtVG04ell1N3ZKaHY5dDhhTmZrSWxoVEstZHZMbDQ1QnRZcng2aDRMdGZUTTJDRWpzU2NvcHpFT3puTUZHS2o5MkVnMVdUZFVCNkoxeW5EMktHZTRuSzRmYXI5WEpHMUk4VTYzRzYxc1FUY09hOEQ2STEtTDh4cGc0aHRWSmt3X0lONXU2UDNtd2p3VGg1Q0lRX2pJUjhEN1ZOX2F3QXpxQk1ONTVRZ1htMGJ6aW1SeGVqaDlhdUQyUUg0QUpsSWkzRG00dEh4RUh0UXV3SVUwb1owTmFtek1MSzhzbEQtMkEwalct?oc=5"
+        }
+      ]
+    },
+    {
+      "personnalite": "Bruno Retailleau",
+      "theme": "Autres propositions",
+      "mesure": "La proposition de Retailleau sur les racines chrétiennes peut-elle rassembler sans fragiliser la laïcité ? - https://www.parlons-politique.fr/",
+      "proposition": "Publication à examiner : aucune proposition précise encore vérifiée.",
+      "date": "2026-12-23",
+      "nature": "Repérage automatique dans un flux RSS",
+      "statut": "Non vérifié — à examiner",
+      "cout_annuel": null,
+      "cout_cinq_ans": null,
+      "financement": "Non documenté",
+      "analyse": "Source primaire et contexte à vérifier.",
+      "sources": [
+        {
+          "titre": "La proposition de Retailleau sur les racines chrétiennes peut-elle rassembler sans fragiliser la laïcité ? - https://www.parlons-politique.fr/",
+          "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNdlJtT3h5dUtvUm5aeFNZbHFOQ2pYc1ZaTnBPRFJITkRwNTZkOHFVUFpwZmZZd1FQeXNJMnVJSGtvOS05M3FaaThvMXpGNnNKdmNQeERDc1lnanVtS2o2UDhkZzRhSzJVVnk2QVUyUGF1SEZHUEpYTzluV0dwYnZaNk9zSGNlTGZQQmlGX2pjdmhkaU1KUERzcHFsdlRvc25Gb2xVNlhFeDF5ZVBZcFREVWRnNXR4SmFsZkx1RWt6WUE3ZzZXZXVCTWI0cVJYV1ROR2djeGh0Y29zTmxaeVFMaHZ1X1JKYjk2bXc?oc=5"
+        }
+      ]
+    },
+    {
+      "personnalite": "Bruno Retailleau",
+      "theme": "Autres propositions",
+      "mesure": "Bruno RETAILLEAU / Nicolas DUPONT-AIGNAN : comparer les programmes - Présidentielle 2027 - mesinfos",
+      "proposition": "Publication à examiner : aucune proposition précise encore vérifiée.",
+      "date": "2026-12-21",
+      "nature": "Repérage automatique dans un flux RSS",
+      "statut": "Non vérifié — à examiner",
+      "cout_annuel": null,
+      "cout_cinq_ans": null,
+      "financement": "Non documenté",
+      "analyse": "Source primaire et contexte à vérifier.",
+      "sources": [
+        {
+          "titre": "Bruno RETAILLEAU / Nicolas DUPONT-AIGNAN : comparer les programmes - Présidentielle 2027 - mesinfos",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQendlR25HMWlRUVpWTTA5TGY3QkQyV1JqLW1sUU9zZTN4S09Zb2N1V2EtYnZhZUVVdGdCQ2xTVVhwdENUTjNaVnVWVUFBaG5EM2VuTERRd25ZNDU2QlQwakhFOTFfQnhwMDE2QnZrazd4WjhrU1dJcmtuSllJYkpjOTBKUmVxTHBxUjVpMFZfMmNuaG1nSHA5UEotcjZ0SFFRV2c?oc=5"
+        }
+      ]
+    },
+    {
+      "personnalite": "Marine Le Pen",
+      "theme": "Autres propositions",
+      "mesure": "Budget 2027 : ce que le RN pourra vraiment défaire en cas d'élection - L'Express",
+      "proposition": "Publication à examiner : aucune proposition précise encore vérifiée.",
+      "date": "2026-12-24",
+      "nature": "Repérage automatique dans un flux RSS",
+      "statut": "Non vérifié — à examiner",
+      "cout_annuel": null,
+      "cout_cinq_ans": null,
+      "financement": "Non documenté",
+      "analyse": "Source primaire et contexte à vérifier.",
+      "sources": [
+        {
+          "titre": "Budget 2027 : ce que le RN pourra vraiment défaire en cas d'élection - L'Express",
+          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOUG9XNjB5OG1zcW5mVndFMGVMMXI3Ykxxci0wSy14VDkyRTRuVmNVSVpGUTlJZlBhNnhoNzd6UVJOTUFMSWlxR3JRcDhDTGpGSzREVXJ2NnlLaGFFVmc3aUdOVElZS3NYNWFMY2F1RDNHa0hlbVlwMVpzLXh6ekdHdEV3UWl0VzBrcFEtUmh1VldKM05OZGFCOHU3eTNjRWJsRnIwTlRNTzJjVkJ6OHROSTd5cVVad2I1cy1SMWU2TWFkd3RLd2s0VDVRSWpabTU3MEVOanFLOG9vNEJVUlMzNg?oc=5"
+        }
+      ]
+    },
+    {
+      "personnalite": "Marine Le Pen",
+      "theme": "Autres propositions",
+      "mesure": "SONDAGE EXCLUSIF - La chute de Philippe, la « remontada » Mélenchon, Le Pen insubmersible, la surprise Lisnard… une année de popularité des candidats passée au crible - Les Echos",
+      "proposition": "Publication à examiner : aucune proposition précise encore vérifiée.",
+      "date": "2026-12-24",
+      "nature": "Repérage automatique dans un flux RSS",
+      "statut": "Non vérifié — à examiner",
+      "cout_annuel": null,
+      "cout_cinq_ans": null,
+      "financement": "Non documenté",
+      "analyse": "Source primaire et contexte à vérifier.",
+      "sources": [
+        {
+          "titre": "SONDAGE EXCLUSIF - La chute de Philippe, la « remontada » Mélenchon, Le Pen insubmersible, la surprise Lisnard… une année de popularité des candidats passée au crible - Les Echos",
+          "url": "https://news.google.com/rss/articles/CBMisAJBVV95cUxNSVdMNUxMYV8tZzJQTzVEUEZzbEZvUnl1SnJMZFFudGFxM1JQeEo3S3FYdDhpSl9tMWtMUm1FeDZaSlVSQnl2elh5UkZiNjdBWm9meXVHenFwNndsS3JacGRwd1lqTHJuTHNrcUZ4cHpxQ3djSmpHckpjaGRBX1dIMVFxRGhVbVAzM0hTbGVrM0k5dzBaNE1UUE44TUk4eTI0azZhSVc0WEtWUXlHMWE0dTFNXy1DYTRobUV3OTNiSXhSNGE1TDM3ZmVIVmg3TVNKWGRWTldOYS1UR1RpX2pyMkRCOW1BZGljallPN3E3dWpENnFaNXRLMVVVajlhUVlEU1BodkVSNGtwdUpNTDM5QzJqdkYzWG5yM0QtZG84TldTUUYyVFlrbDNhamxQdlB1?oc=5"
+        }
+      ]
+    },
+    {
+      "personnalite": "Jean-Luc Mélenchon",
+      "theme": "Autres propositions",
+      "mesure": "Présidentielle 2027 : Jean-Luc Mélenchon promet de limoger le patron de la Banque de France s'il est élu - lejdd.fr",
+      "proposition": "Publication à examiner : aucune proposition précise encore vérifiée.",
+      "date": "2026-12-22",
+      "nature": "Repérage automatique dans un flux RSS",
+      "statut": "Non vérifié — à examiner",
+      "cout_annuel": null,
+      "cout_cinq_ans": null,
+      "financement": "Non documenté",
+      "analyse": "Source primaire et contexte à vérifier.",
+      "sources": [
+        {
+          "titre": "Présidentielle 2027 : Jean-Luc Mélenchon promet de limoger le patron de la Banque de France s'il est élu - lejdd.fr",
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPWmRoSFoya295SXRxSXpIVmNNR0NrelZVdmIwNm42VktlcHVjaHJRSVBwTm96ajRQdnZZMjJqRGIwTFFkV016cjBBSlhpN3ZPOHRzU1NnRF9QejhLWmNGNDBlUURXcnJXdHVvNU1yVFU2LUxQZXk4NEl1VzlqWWpDaGhWRWFnME1kWWJlMjAwUHk3Tk5KV2xBei1rSzBYSEpsM0RvRXVZZkNJQ2RQaXUyX0FIS2hVeEhYSFA3UEx0WndYcXZjbFFQaTBqOFVPZWpXaXFmd213?oc=5"
+        }
+      ]
+    },
+    {
+      "personnalite": "Teddy Riner",
+      "theme": "Autres propositions",
+      "mesure": "Teddy Riner organise son premier meeting de campagne en Guadeloupe samedi - franceguyane.fr",
+      "proposition": "Publication à examiner : aucune proposition précise encore vérifiée.",
+      "date": "2026-12-24",
+      "nature": "Repérage automatique dans un flux RSS",
+      "statut": "Non vérifié — à examiner",
+      "cout_annuel": null,
+      "cout_cinq_ans": null,
+      "financement": "Non documenté",
+      "analyse": "Source primaire et contexte à vérifier.",
+      "sources": [
+        {
+          "titre": "Teddy Riner organise son premier meeting de campagne en Guadeloupe samedi - franceguyane.fr",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPTmFSZU04YzJnSERyTU9nbWdjR2NHdWVTeTVXYjg2MDRzd0RZRHRlQzlrQU9YZmdVVmk5bm02cUIzUjJJY0tRdmNiclJoTWFnTElBVnFZRUpqNFRRcG5iX3lhOUh2LWFSOVg2OEVOVWUwcHdMVU93WTVPYkVCQnZhLUd0SGZzcnFraWk0OEhFSkRqRVV0aTdheWFzUUN3d2xSM29qYlFQcG5MTG0wTEVLcTVqMHhERlRiQU1ocG9fUmRUaVY1QlZnMFA3RExLQQ?oc=5"
         }
       ]
     }
