@@ -54,6 +54,19 @@
       ]
     },
     {
+      "titre": "Test_web_r9-6 - Direct Sénat",
+      "date": "2026-12-29",
+      "type": "Repérage documentaire",
+      "statut": "Non vérifié — signalement RSS, à contrôler dans la source originale",
+      "resume": "Publication repérée automatiquement dans un flux d’actualités. Son contenu, sa date et ses affirmations n’ont pas été vérifiés indépendamment. Ouvrir la source avant toute conclusion.",
+      "sources": [
+        {
+          "titre": "Lien vers la publication repérée (Google Actualités)",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1aWEcxUVkxWXFZUmRJczNQaFhaVXNKX1p3TUV2cWw4c1dtU0hfZ0FLVWgzc1lSQXlfRWZRelBoQUZJd1F3amRkUWpvdEh5Rk5MM0M1cW1Ua2t0WnZIaWM0NVFPRy1Ra1Exems3UGtqNDdjM0E?oc=5"
+        }
+      ]
+    },
+    {
       "titre": "Arrêté modifiant divers arrêtés relatifs à la sécurité des liquides inflammables - Vie publique",
       "date": "2026-12-28",
       "type": "Repérage documentaire",
