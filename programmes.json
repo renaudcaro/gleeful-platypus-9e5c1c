@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "derniere_mise_a_jour": "2026-12-29",
+  "derniere_mise_a_jour": "2026-12-30",
   "description": "Base documentaire des propositions politiques pour la présidentielle française de 2027. Les absences ne signifient pas absence de position. Les propositions de partis ne sont pas nécessairement des engagements personnels pour 2027.",
   "personnalites": [
     "David Lisnard",
@@ -28427,6 +28427,443 @@
         {
           "titre": "Rencontre avec les élus, visites de terrain... En Guyane, le programme de Teddy Riner, candidat à la présidentielle - Outre-mer La 1ère",
           "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxObVZpWEwzSTBnbXJSakcwSDFyaVpraW9XZ09fYmUwVUFDdXo0eURoY3Joc0kyZGNWaVVWWGlfdVlUYmZZSGdORGNLZ1J6Ty13aFUtSXFUUTBRdXNacTJESnhQeWkwSW1lOVZic0pGTVFLa1RSbU9tY2l3Y2p5Vm1zc09Hd2h5VGVvTzhzWWtyWnF0Unh1bFljM2NVNlpfYmhFX1ZxN1lESWFLZmp4YXVySGtoWmlTanVGcUpxczYzeTdJcXhJXzdHOUR6WmJ0My1OZGdpN2lsLVNiWWJmdEg0OERlYTc4emZ4dWQtT0RYaw?oc=5"
+        }
+      ]
+    },
+    {
+      "personnalite": "David Lisnard",
+      "theme": "Autres propositions",
+      "mesure": "Comment David Lisnard veut présider la France. Entretien exclusif - Le Grand Continent",
+      "proposition": "Publication à examiner : aucune proposition précise encore vérifiée.",
+      "date": "2026-12-28",
+      "nature": "Repérage automatique dans un flux RSS",
+      "statut": "Non vérifié — à examiner",
+      "cout_annuel": null,
+      "cout_cinq_ans": null,
+      "financement": "Non documenté",
+      "analyse": "Source primaire et contexte à vérifier.",
+      "sources": [
+        {
+          "titre": "Comment David Lisnard veut présider la France. Entretien exclusif - Le Grand Continent",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNU0xQXzNzbTV5aWxPcjk3RVVIUDJOb0dZMU9zR3Mwd0VvcVpPTU81bmtYcnBjQlJySFFRTXBZRjZfS0ljWjVoZVFIRXNiQk9iNjh1VWJZemVudEcwNzJKN0hkUms4c042RVFDSHg5YmFrSDhTWVFpZ3hxc1ExeHRGNE9rMUVsVWpiZFhvQjZLNWtVQ1lUZklvNlJsZU01NkJMS3UxSUNScmpYLTg?oc=5"
+        }
+      ]
+    },
+    {
+      "personnalite": "David Lisnard",
+      "theme": "Autres propositions",
+      "mesure": "David Lisnard veut qu'un salarié à temps plein gagne au moins 500 euros de plus que celui qui ne travaille pas - Capital.fr",
+      "proposition": "Publication à examiner : aucune proposition précise encore vérifiée.",
+      "date": "2026-12-29",
+      "nature": "Repérage automatique dans un flux RSS",
+      "statut": "Non vérifié — à examiner",
+      "cout_annuel": null,
+      "cout_cinq_ans": null,
+      "financement": "Non documenté",
+      "analyse": "Source primaire et contexte à vérifier.",
+      "sources": [
+        {
+          "titre": "David Lisnard veut qu'un salarié à temps plein gagne au moins 500 euros de plus que celui qui ne travaille pas - Capital.fr",
+          "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPd3c0bnZJNnRva3pFTWxuSEtTbVB0amtPbks2NTNsSkJqQTVzdWxaRzBoQWwzTFhDVmRacGl2cmk5ekNiNE43UENDbk1LT3RqMEhVRFo4eXdhSm5MQ2NMcGFBQ0lTdGNhUWJPbHN2enV0VWdfdGVBTjBoUnhVaTFyVDZZQm1BaWlFNjRrM3g1MUJpRXNTWmNFb0hCZVMwNEtsa2s2MVRkWkNnaHJGTHk4V25XQUI2T2YtdmI3ZmJkMVl6RU5GRUVCWGhJZHlodnVOc0xtUnVHRTNBaWlGazVrcjVnVGRZR3J5VVUySQ?oc=5"
+        }
+      ]
+    },
+    {
+      "personnalite": "David Lisnard",
+      "theme": "Institutions",
+      "mesure": "Présidentielle 2027 : l’inquiétante offensive contre la Constitution et le Conseil constitutionnel - Le Monde.fr",
+      "proposition": "Publication à examiner : aucune proposition précise encore vérifiée.",
+      "date": "2026-12-30",
+      "nature": "Repérage automatique dans un flux RSS",
+      "statut": "Non vérifié — à examiner",
+      "cout_annuel": null,
+      "cout_cinq_ans": null,
+      "financement": "Non documenté",
+      "analyse": "Source primaire et contexte à vérifier.",
+      "sources": [
+        {
+          "titre": "Présidentielle 2027 : l’inquiétante offensive contre la Constitution et le Conseil constitutionnel - Le Monde.fr",
+          "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOWWdvV3pvTHJVR0hSd1BhTkRRUjlCNUtSdEI5UHg1ekhPNktwTGJuVU5SWW04T2g0VGx4dENJRjdEY3VXUkI5SW9vbFRzdGRHMVBORzFxV3lURjVJTmJCUzZzQzJsSWk0d21QTkZTYnlDQ0RsWGh5VC1QOEpXb3ZUeWN1UG1HUWw4YWxkYVdTWTlLRHVzWWVZQmF5NnBoTlRQN05kaHo2SncycGRxeXNXQWw3NU5kOW9tVnVKOHQyREgyeVNrd2pKRmFjcERQX2xtRFV1TUlkaE84V1NCSENjazUwNFlpZmNjNEkzbEREazNDbFZR?oc=5"
+        }
+      ]
+    },
+    {
+      "personnalite": "David Lisnard",
+      "theme": "Éducation",
+      "mesure": "Fin de la carte scolaire, « chèque éducation »… La méthode choc de David Lisnard pour dégraisser le mammouth - Le Point",
+      "proposition": "Publication à examiner : aucune proposition précise encore vérifiée.",
+      "date": "2026-12-30",
+      "nature": "Repérage automatique dans un flux RSS",
+      "statut": "Non vérifié — à examiner",
+      "cout_annuel": null,
+      "cout_cinq_ans": null,
+      "financement": "Non documenté",
+      "analyse": "Source primaire et contexte à vérifier.",
+      "sources": [
+        {
+          "titre": "Fin de la carte scolaire, « chèque éducation »… La méthode choc de David Lisnard pour dégraisser le mammouth - Le Point",
+          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOUmQ4QW5GTkx0bkMyRE1xUjBnUHJ4VG5UeklUSkFLOGRGdTVFUWJGTjR5VTVPeHRfVHVvSUpzQlRzNGNoTWJld0hsNVVWOUh4SU9KVjBlUW8xNklVTVdtdFk2ZWFxU0NCcEExdnNuVWtDeWxGNmwtWWRwWklzTGlwYVFFN0hrU05DYWt1MXpydXRaMEh0bnB3X1QybEgwYnU5TUJZYjFJTmhVN1NiN1V0M3FkZjhzdmhQUlBrNUhLRlluV0duUFJuUUR5MV9jV3BpLUZ3?oc=5"
+        }
+      ]
+    },
+    {
+      "personnalite": "David Lisnard",
+      "theme": "Retraites",
+      "mesure": "« Non-revalorisation systématique » des retraites : ce qu'a dit Guillaume Kasbarian, soutien de David Lisnard, et ce que risque votre pension - SeniorActu",
+      "proposition": "Publication à examiner : aucune proposition précise encore vérifiée.",
+      "date": "2026-12-30",
+      "nature": "Repérage automatique dans un flux RSS",
+      "statut": "Non vérifié — à examiner",
+      "cout_annuel": null,
+      "cout_cinq_ans": null,
+      "financement": "Non documenté",
+      "analyse": "Source primaire et contexte à vérifier.",
+      "sources": [
+        {
+          "titre": "« Non-revalorisation systématique » des retraites : ce qu'a dit Guillaume Kasbarian, soutien de David Lisnard, et ce que risque votre pension - SeniorActu",
+          "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOR05qcEJVRTJfbmIwdGtNN3dzLVVOajRmNDRNMDlSenI3dUVoa01NNVY3TDRVMUxsM2tCZHpGbGZYemlQajRxUFZabnM2ZERPb2VwdWdaQWhyMXU1bWRUZkVGa2dXMW80S2M4bTFsZkZBUlZxcjM2SUM3SElrcGZaUjU3UXNHLWhickZiQU1jRnQ4amhFMmF0WTBoWW11QzZ2Tm9abjhPSVNJX0tMY3ByalhQTUlUek5JVnJlaGdIV2tSYVFwN0t4QXZ6WHZQR0hhay1KcjVUY09henJVeV9rUlFXNHI3UQ?oc=5"
+        }
+      ]
+    },
+    {
+      "personnalite": "Gabriel Attal",
+      "theme": "Autres propositions",
+      "mesure": "Si la France lâchait l'Ukraine : les 4 conséquences pour les Français, selon Gabriel Attal - attalpresident.fr",
+      "proposition": "Publication à examiner : aucune proposition précise encore vérifiée.",
+      "date": "2026-12-30",
+      "nature": "Repérage automatique dans un flux RSS",
+      "statut": "Non vérifié — à examiner",
+      "cout_annuel": null,
+      "cout_cinq_ans": null,
+      "financement": "Non documenté",
+      "analyse": "Source primaire et contexte à vérifier.",
+      "sources": [
+        {
+          "titre": "Si la France lâchait l'Ukraine : les 4 conséquences pour les Français, selon Gabriel Attal - attalpresident.fr",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOa0szNFhqc2w4ZEM4M1pzMFpQUS1hNzFMUi0yR2xfbmdUNE9QWjFPcFgzakZQMjZiREVrSmlxbS02YmxXMGVQLXh4QV9UdFc3SHgwVUNwY193aDJVUkFHTFp2SWEtbmYxLWtIYWpXeGRCVTNYRHFLT1N3LVgxeVlycmJHMDF5eXFCZDZZUEt3ZkFMVU1JcTFQLTlR?oc=5"
+        }
+      ]
+    },
+    {
+      "personnalite": "Gabriel Attal",
+      "theme": "Autres propositions",
+      "mesure": "Gabriel Attal et Xavier Lépine s'adressent aux agents immobiliers - attalpresident.fr",
+      "proposition": "Publication à examiner : aucune proposition précise encore vérifiée.",
+      "date": "2026-12-29",
+      "nature": "Repérage automatique dans un flux RSS",
+      "statut": "Non vérifié — à examiner",
+      "cout_annuel": null,
+      "cout_cinq_ans": null,
+      "financement": "Non documenté",
+      "analyse": "Source primaire et contexte à vérifier.",
+      "sources": [
+        {
+          "titre": "Gabriel Attal et Xavier Lépine s'adressent aux agents immobiliers - attalpresident.fr",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQTlFZS25wWEpiWXZlaFZVNDZRWW9WRGJ0d3lYS211Y21nNXNWbEIwOEVWRGR5Q3h5VEpNWFVrRnZvTFlRYW5kRjd0N3NNUlBmaEpHTmRxa0dwRkZOdm5xblg3ZUw5Vlk2U1pOS0hOU3dtcnN3cnJ3Sl9KNGw5SjVyOVh6VmN0TmkzQTNTUWs4aTBKU1huV3FZ?oc=5"
+        }
+      ]
+    },
+    {
+      "personnalite": "Gabriel Attal",
+      "theme": "Retraites",
+      "mesure": "Retraite : une part de capitalisation fléchée vers l'innovation - attalpresident.fr",
+      "proposition": "Publication à examiner : aucune proposition précise encore vérifiée.",
+      "date": "2026-12-23",
+      "nature": "Repérage automatique dans un flux RSS",
+      "statut": "Non vérifié — à examiner",
+      "cout_annuel": null,
+      "cout_cinq_ans": null,
+      "financement": "Non documenté",
+      "analyse": "Source primaire et contexte à vérifier.",
+      "sources": [
+        {
+          "titre": "Retraite : une part de capitalisation fléchée vers l'innovation - attalpresident.fr",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE82WGVlRFR1OUt6bUNVZWg0WGRETHlzeXQxdTRVXzlTU090dFFIRm1OMmQwOENiX25Ud0dWemlyTmZUczBBS3ItQlZxbWo1N0lBOG1oTHNRbjRoV0JVQmlqN3dEV0NBR1pvSGhLTDVQUktRLXh3Rnc?oc=5"
+        }
+      ]
+    },
+    {
+      "personnalite": "Bruno Retailleau",
+      "theme": "Autres propositions",
+      "mesure": "Suppression des CEE : qui paierait les travaux de rénovation ? - L'Energeek",
+      "proposition": "Publication à examiner : aucune proposition précise encore vérifiée.",
+      "date": "2026-12-30",
+      "nature": "Repérage automatique dans un flux RSS",
+      "statut": "Non vérifié — à examiner",
+      "cout_annuel": null,
+      "cout_cinq_ans": null,
+      "financement": "Non documenté",
+      "analyse": "Source primaire et contexte à vérifier.",
+      "sources": [
+        {
+          "titre": "Suppression des CEE : qui paierait les travaux de rénovation ? - L'Energeek",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQVVFPMEY5eUI3XzYtMURLdHVEUV9vRWhSeUdlYjZmUVE4UkU1a1VnX2RDa0szRlBhRnY5UnR4R1ZwWkF3TmYwbWJnM3JCZGxVWnZYMU03TE1QS0w5VzVsMXhFMnFpYTlPVk04b0poZUZ3MG1wc3loY2lYYndJd3ZsR3NSUUcxZkRvdjVoSHM2bHR2YVVON3c?oc=5"
+        }
+      ]
+    },
+    {
+      "personnalite": "Jordan Bardella",
+      "theme": "Autres propositions",
+      "mesure": "Jordan Bardella à Beaucaire : 300 personnes attendent la séance de dédicace, bain de foule au marché de Noël - ici.fr",
+      "proposition": "Publication à examiner : aucune proposition précise encore vérifiée.",
+      "date": "2026-12-12",
+      "nature": "Repérage automatique dans un flux RSS",
+      "statut": "Non vérifié — à examiner",
+      "cout_annuel": null,
+      "cout_cinq_ans": null,
+      "financement": "Non documenté",
+      "analyse": "Source primaire et contexte à vérifier.",
+      "sources": [
+        {
+          "titre": "Jordan Bardella à Beaucaire : 300 personnes attendent la séance de dédicace, bain de foule au marché de Noël - ici.fr",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOMkdkbEFsSm5VVUE5WEhxWFB1TWhSZDItb1lpeFVLVGt4N1hFMG95UHZEenA4eHNKbTgwQnFQT3ZCOUJtNFVfX3lCd1lEak9iSmNjRzIwR2dxN3M5eW8yVWFiZXhBVXVIRW5KWFNCT1E0MFlhelhNVGxXUTVCUk5vaV9acGJNWUZ2aUFYZWtzbEQzWmxEX3g5WU5DUUdzTndxV1UyVlh4RkliQm0wR05RRDZTV0c4aVZxd3NF?oc=5"
+        }
+      ]
+    },
+    {
+      "personnalite": "Marine Le Pen",
+      "theme": "Fiscalité",
+      "mesure": "Taxe «émeutes» : Marine Le Pen propose d’y mettre un terme en cas de victoire en 2027 - CNews",
+      "proposition": "Publication à examiner : aucune proposition précise encore vérifiée.",
+      "date": "2026-12-30",
+      "nature": "Repérage automatique dans un flux RSS",
+      "statut": "Non vérifié — à examiner",
+      "cout_annuel": null,
+      "cout_cinq_ans": null,
+      "financement": "Non documenté",
+      "analyse": "Source primaire et contexte à vérifier.",
+      "sources": [
+        {
+          "titre": "Taxe «émeutes» : Marine Le Pen propose d’y mettre un terme en cas de victoire en 2027 - CNews",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOcTFIQy1mdFI3ZTlLaEFBazNiVndFcW1ENEI0bTcxS1hnUzc5TDhqY0I2X1gyS2UzUjQzME0tZ21mOEwyOXBHcjhhbDljVGtmLXJXMW5kaF9YMUhfXzNvOWYzMzNFRXRIVU9KTGRURmlrWXp4eUYxWHV1elRYbFhrZXhlak5QVTQ4MEg0VjNMV1RsMkc5QzVTY0RyX09CazNfV0JqVU5jU19aR1ZabHg4NkllT3EzWk5LWjdr?oc=5"
+        }
+      ]
+    },
+    {
+      "personnalite": "Marine Le Pen",
+      "theme": "Fiscalité",
+      "mesure": "«Un scandale absolu» : Marine Le Pen promet de supprimer la taxe émeutes - lejdd.fr",
+      "proposition": "Publication à examiner : aucune proposition précise encore vérifiée.",
+      "date": "2026-12-30",
+      "nature": "Repérage automatique dans un flux RSS",
+      "statut": "Non vérifié — à examiner",
+      "cout_annuel": null,
+      "cout_cinq_ans": null,
+      "financement": "Non documenté",
+      "analyse": "Source primaire et contexte à vérifier.",
+      "sources": [
+        {
+          "titre": "«Un scandale absolu» : Marine Le Pen promet de supprimer la taxe émeutes - lejdd.fr",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNWEtmSl8tSzlRX0Z5MGRKS0UzYmliNVdyS1hqWlZpYkQzVWVkVjhrcWlZYVRqSWJWSjIxSFhvYS15dFlGQ0lMZ21WV3diNFdRQ3BMcGhHTEVINFV0VlBHd2ZHbDRRVlpVcmhCdGM5YXl5TEFvM3I5eHQ4bThRblAxMGUyWno3NW1OWEpSdFhYVkxOcU1OcFZyR3I2cUxGQWZEaExibkpUWUo?oc=5"
+        }
+      ]
+    },
+    {
+      "personnalite": "Marine Le Pen",
+      "theme": "Fiscalité",
+      "mesure": "«Ils cassent, vous payez, ils recommencent» Marine Le Pen promet de supprimer la taxe émeutes si elle est élue en 2027 - Gentside",
+      "proposition": "Publication à examiner : aucune proposition précise encore vérifiée.",
+      "date": "2026-12-30",
+      "nature": "Repérage automatique dans un flux RSS",
+      "statut": "Non vérifié — à examiner",
+      "cout_annuel": null,
+      "cout_cinq_ans": null,
+      "financement": "Non documenté",
+      "analyse": "Source primaire et contexte à vérifier.",
+      "sources": [
+        {
+          "titre": "«Ils cassent, vous payez, ils recommencent» Marine Le Pen promet de supprimer la taxe émeutes si elle est élue en 2027 - Gentside",
+          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNallycmlsdXROSVFSNWJ1cVBISjhRYUdHS0VmVmNVckdtbGhDTXpPcjMyN0xuZldFNndPaXZmYXlHMWN1RWRnYUJkYS1Ic0JoVGtZczk3T3BsNVNTbUxpTlJZd0dsTEYyeElITk84N2h6TUpBSXJlVUtMeGZZNWYwZUJyRmNkaDc1QTNMU0xXa0FrSkJCdk9nbTlPTTlYbHJ2YnJ6d1A1cjJiRVE2LVVKSzI4X1VMa1Y0R1RsZzZla3NaN1ZoQXlrVTVBTjdFcmFzNFhCemxocE5nbEFD?oc=5"
+        }
+      ]
+    },
+    {
+      "personnalite": "Marine Le Pen",
+      "theme": "Autres propositions",
+      "mesure": "« La liberté du renard dans le poulailler » : Marine Le Pen s’en prend au programme de David Lisnard - Entrevue.fr",
+      "proposition": "Publication à examiner : aucune proposition précise encore vérifiée.",
+      "date": "2026-12-29",
+      "nature": "Repérage automatique dans un flux RSS",
+      "statut": "Non vérifié — à examiner",
+      "cout_annuel": null,
+      "cout_cinq_ans": null,
+      "financement": "Non documenté",
+      "analyse": "Source primaire et contexte à vérifier.",
+      "sources": [
+        {
+          "titre": "« La liberté du renard dans le poulailler » : Marine Le Pen s’en prend au programme de David Lisnard - Entrevue.fr",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQS1ltSTUxcmRSb2NRdWpuMjlHUFBKTHlQWEU2cTJFeVV4aV9QNjRRUnNDcHo3bHRvempXU29DM0dPME0xd1doSWNyeXpmeVhMbnNpOUJydXBKQTUxY1lkaWhuY1VqMDljazBiTTV0LUVONkx5TWZadzVBN3J2Z1hKdkVzZnFSeEdrYS1zT2htY3FrLTV6X1ZrWFN4cFdYRmw0dExfV1E1SQ?oc=5"
+        }
+      ]
+    },
+    {
+      "personnalite": "Marine Le Pen",
+      "theme": "Autres propositions",
+      "mesure": "Marine Le Pen : biographie, parcours, affaires judiciaires et programme 2027 - L'Hémicycle",
+      "proposition": "Publication à examiner : aucune proposition précise encore vérifiée.",
+      "date": "2026-12-28",
+      "nature": "Repérage automatique dans un flux RSS",
+      "statut": "Non vérifié — à examiner",
+      "cout_annuel": null,
+      "cout_cinq_ans": null,
+      "financement": "Non documenté",
+      "analyse": "Source primaire et contexte à vérifier.",
+      "sources": [
+        {
+          "titre": "Marine Le Pen : biographie, parcours, affaires judiciaires et programme 2027 - L'Hémicycle",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1mWjFIbDgtVE9wNi1OcEhMdHpqaF9JbkxxR0YyWDNUd1p3d1RuNEhrRGhIVk1Ud252dFhHNVNPNkloSGNwTEtJNzBmc3l4b0hRRU1IYjA2dVlmWF80Q1NoNDF2ZGstSHlFTU5yRUlCZTB0eFhneE42bGlCbTY?oc=5"
+        }
+      ]
+    },
+    {
+      "personnalite": "Jean-Luc Mélenchon",
+      "theme": "Autres propositions",
+      "mesure": "Présidentielle 2027 : Jean-Luc Mélenchon veut remplacer les congés paternité et maternité par un congé d'accueil de l’enfant d’une durée de 20 semaines et obligatoire - ladepeche.fr",
+      "proposition": "Publication à examiner : aucune proposition précise encore vérifiée.",
+      "date": "2026-12-29",
+      "nature": "Repérage automatique dans un flux RSS",
+      "statut": "Non vérifié — à examiner",
+      "cout_annuel": null,
+      "cout_cinq_ans": null,
+      "financement": "Non documenté",
+      "analyse": "Source primaire et contexte à vérifier.",
+      "sources": [
+        {
+          "titre": "Présidentielle 2027 : Jean-Luc Mélenchon veut remplacer les congés paternité et maternité par un congé d'accueil de l’enfant d’une durée de 20 semaines et obligatoire - ladepeche.fr",
+          "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxQSUp0OVRINFZIdlU5RnB6SFJTUkFYN1JzVklRZnVHclJBT0RFZzNGTGh0REtyTUJwT1laZ3BWc2xVOGdqTTNfY0QxTTVzQU1zdVV2ODFQYWNzRTQzVmlMSkdQZThUcTllaV81blBxampiX2E1dUszNUwwMXpLRmZtVkdXMkNMQWZkSGdxTDFXRE12Qm5KU1p0TG9wd3lUU2cybUt1dGNrQkY2VjFkT3QtLVNhV3lwdW5sUTBRdXZCZTlBcExiQUpUMkhBaktReUpKT0QyN1NiS2EtcnZBLWdxZGtta0NIM0s1a0NubXd0UkxNTElBc29NakJ4S2ZLR0FnaUVQM284b3dPcE82NFA2SWN1UDlHUlFtNldhTklxU2l2R1Mx?oc=5"
+        }
+      ]
+    },
+    {
+      "personnalite": "Jean-Luc Mélenchon",
+      "theme": "Autres propositions",
+      "mesure": "Congés maternité et paternité obligatoires : ce que propose Jean-Luc Mélenchon - Zinfos974",
+      "proposition": "Publication à examiner : aucune proposition précise encore vérifiée.",
+      "date": "2026-12-30",
+      "nature": "Repérage automatique dans un flux RSS",
+      "statut": "Non vérifié — à examiner",
+      "cout_annuel": null,
+      "cout_cinq_ans": null,
+      "financement": "Non documenté",
+      "analyse": "Source primaire et contexte à vérifier.",
+      "sources": [
+        {
+          "titre": "Congés maternité et paternité obligatoires : ce que propose Jean-Luc Mélenchon - Zinfos974",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPX2tSRTM2WDFVTDdsb3o4Ul9CdDlKRlR6b0N0SzlMZS1SR1hlZTlnT0FHWTgwcUpmR0RmSkwwazVobEdkN2NFdGRQdkE5R2V1bmFoLVpGTGh6YXpUZTJ4dHFzMUhFS1dBZlQ4U1JpTEktc3RXVnEyelBqQmxSLWd5djJ0RTBmNEdHTC1NbmEtcWxJMjB4Y0pnWFJnVVdZaDR2TGlRWS1B?oc=5"
+        }
+      ]
+    },
+    {
+      "personnalite": "Jean-Luc Mélenchon",
+      "theme": "Autres propositions",
+      "mesure": "Jean-Luc Mélenchon Dénonce Les Frappes Américaines À Cuba Et Fait Le Parallèle Avec Gaza - i24NEWS",
+      "proposition": "Publication à examiner : aucune proposition précise encore vérifiée.",
+      "date": "2026-12-29",
+      "nature": "Repérage automatique dans un flux RSS",
+      "statut": "Non vérifié — à examiner",
+      "cout_annuel": null,
+      "cout_cinq_ans": null,
+      "financement": "Non documenté",
+      "analyse": "Source primaire et contexte à vérifier.",
+      "sources": [
+        {
+          "titre": "Jean-Luc Mélenchon Dénonce Les Frappes Américaines À Cuba Et Fait Le Parallèle Avec Gaza - i24NEWS",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNWGpTaE83Q2lQTGdBVklyUWZzZjNnN2RfbDJ0QmJMdnE1R1NxaUd0bnIxc0VSaXpjcTlGNzlHZUF6dDh6TWNkcEZTRUZfdTAzUzdRVUtRLXdDOWpDejhyMngySEtUMUZVNzY2N0RKSkI1S3VjWUYwM0kyUFk3THNyWDg0ZFlLNmRtNDhEZUExcTZNSjBpVlByWFVLeXAydnRfai1ZTHZwSnE4T0VEMll2UEN4UnFBNWY1amFIaWFnNG13QlREWUhabmx6dw?oc=5"
+        }
+      ]
+    },
+    {
+      "personnalite": "Jean-Luc Mélenchon",
+      "theme": "Retraites",
+      "mesure": "Salaire, logement, santé, retraite : que promet Mélenchon aux classes moyennes ? - Mr Mondialisation",
+      "proposition": "Publication à examiner : aucune proposition précise encore vérifiée.",
+      "date": "2026-12-30",
+      "nature": "Repérage automatique dans un flux RSS",
+      "statut": "Non vérifié — à examiner",
+      "cout_annuel": null,
+      "cout_cinq_ans": null,
+      "financement": "Non documenté",
+      "analyse": "Source primaire et contexte à vérifier.",
+      "sources": [
+        {
+          "titre": "Salaire, logement, santé, retraite : que promet Mélenchon aux classes moyennes ? - Mr Mondialisation",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5hTXlwLW1NenBZS0pSNjRXcTRUU0pLZk12azRXaGVTdjEyai1vUjZUaTZvM0tINHNscmkyWTUwMEZkVjBVYWxKSjVVdUpXcklGdUphZTdWa1o5MFEwRTBxRTVKbWRxNkZpejgtWmtkRmFWZ2c?oc=5"
+        }
+      ]
+    },
+    {
+      "personnalite": "Jean-Luc Mélenchon",
+      "theme": "Autres propositions",
+      "mesure": "Présidentielle 2027 : Total, ArcelorMittal… Peut-on vraiment nationaliser les grands groupes ? - L'Humanité",
+      "proposition": "Publication à examiner : aucune proposition précise encore vérifiée.",
+      "date": "2026-12-29",
+      "nature": "Repérage automatique dans un flux RSS",
+      "statut": "Non vérifié — à examiner",
+      "cout_annuel": null,
+      "cout_cinq_ans": null,
+      "financement": "Non documenté",
+      "analyse": "Source primaire et contexte à vérifier.",
+      "sources": [
+        {
+          "titre": "Présidentielle 2027 : Total, ArcelorMittal… Peut-on vraiment nationaliser les grands groupes ? - L'Humanité",
+          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPdWxoTE1nci1zb2RfdjlYWlQ1ZHZJeEZjRnZMNVpzWTFzM0hqbHlHS1hybElkVGlKYjV3M2RBck45akZiRk13SHgzVHFjb19XQ2JXNmVhU0hiMy1fUGhkTE5EclNRYzEyYUV6Ui14YkNrYl92RDR5bGJ2NXBiX1VhRWxVek10R1c4YnUwc2dIQ2MxamEyUUVTMWJOR2hrakFyb0I1UTRFQTJpWVdHRGtFWVZpUnROOUdpcExvVVZjWXZkbVNlaExNcmJEdkg4S2syQWhpWDVoeW5jZVphbVE?oc=5"
+        }
+      ]
+    },
+    {
+      "personnalite": "Jean-Luc Mélenchon",
+      "theme": "Autres propositions",
+      "mesure": "Noël 2026 : Mélenchon au pied du sapin pour convertir les grands-parents à LFI - Valeurs actuelles",
+      "proposition": "Publication à examiner : aucune proposition précise encore vérifiée.",
+      "date": "2026-12-28",
+      "nature": "Repérage automatique dans un flux RSS",
+      "statut": "Non vérifié — à examiner",
+      "cout_annuel": null,
+      "cout_cinq_ans": null,
+      "financement": "Non documenté",
+      "analyse": "Source primaire et contexte à vérifier.",
+      "sources": [
+        {
+          "titre": "Noël 2026 : Mélenchon au pied du sapin pour convertir les grands-parents à LFI - Valeurs actuelles",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPTmp5WHBfb1lqOVBhVG0weVZndVB5SXQ3TG1wMXY4RGR3TVI5NnpCU0JoNXcxTjN5c2kyNzhxLVJKUk5JWUFEUENvQ21xWUktY0NWZGhMSzdwNlAtRTRhaEZ2TkJlVElQVl91dWxUc0JMRzBjQlR1RFVKWGpGRjNDNGFpaHJoLU5RYzZHN2JseGlmMmY4eEVWUFZ1LUhxME54V3pOTEUwSFNwRGdqeTcyOTFwTDE3c1Rv?oc=5"
+        }
+      ]
+    },
+    {
+      "personnalite": "Teddy Riner",
+      "theme": "Autres propositions",
+      "mesure": "France Inter. . [Rediffusion] Teddy Riner est candidat à l'élection présidentielle, et Léandre... veut être astronaute ? - Facebook",
+      "proposition": "Publication à examiner : aucune proposition précise encore vérifiée.",
+      "date": "2026-12-30",
+      "nature": "Repérage automatique dans un flux RSS",
+      "statut": "Non vérifié — à examiner",
+      "cout_annuel": null,
+      "cout_cinq_ans": null,
+      "financement": "Non documenté",
+      "analyse": "Source primaire et contexte à vérifier.",
+      "sources": [
+        {
+          "titre": "France Inter. . [Rediffusion] Teddy Riner est candidat à l'élection présidentielle, et Léandre... veut être astronaute ? - Facebook",
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxObi1lN0dsX2E2RWR1LWhyVmNUU3VPSkFadE8xdUsyY2EzaE9LbWczX2UwUEdtTGN3TjViUVNrc2N3S3RpeGFNRXBkSVdkdE5BV0lSWjBNWTFXcXRUMnlUWWxnM1hIQm54Zk9PaGlLa1I0V0d4NTZOSnhOQl81RHRWNjdHSm1vWGNWZDFia0JqMnRQSUx3d19MMEpta0dNQUhSY1lHT0gwSlM1VjBjeEh6am13Mk1DWWRmaHBhM0JjRkJ3cnotZEZCODBnTVctbWdlX09ibVhnbWQ?oc=5"
+        }
+      ]
+    },
+    {
+      "personnalite": "Teddy Riner",
+      "theme": "Autres propositions",
+      "mesure": "[Rediffusion] Teddy Riner est candidat à l'élection présidentielle, et Léandre... veut être astronaute ? - Facebook",
+      "proposition": "Publication à examiner : aucune proposition précise encore vérifiée.",
+      "date": "2026-12-30",
+      "nature": "Repérage automatique dans un flux RSS",
+      "statut": "Non vérifié — à examiner",
+      "cout_annuel": null,
+      "cout_cinq_ans": null,
+      "financement": "Non documenté",
+      "analyse": "Source primaire et contexte à vérifier.",
+      "sources": [
+        {
+          "titre": "[Rediffusion] Teddy Riner est candidat à l'élection présidentielle, et Léandre... veut être astronaute ? - Facebook",
+          "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOMWxYQ1NGcUMxSmxoNm9PMmRQZ2w1alEtX2wzQ3ZBMnZ0QTgzcHdXWi1ZZmsyaVkwOUpud3c4d1o0R0NsWmZZemhpUjFEWW1XLUc0ektMcW5lbXhOMEp5QnRwV2txWGZvV1p2a3dxbWMzVGh5eXVPVDZvWVVzUUgwNktLVG52ZUt2Q01kOGVva29qR0FuVGYybnRVR3VEWWVtOHhGQU4tN0NDNC13Vm5rdHBwN0V0UHpWcFdJa0NXN09IQkVaX0dwc2xudnpLMmRVaVdBb1hUTlZ1RWR3Z29adjZMYVROcEFteUc5Tk9wbl9Ddw?oc=5"
         }
       ]
     }
