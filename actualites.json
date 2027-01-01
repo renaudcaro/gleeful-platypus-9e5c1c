@@ -1,5 +1,5 @@
 {
-  "derniere_mise_a_jour": "2026-12-31",
+  "derniere_mise_a_jour": "2027-01-01",
   "articles": [
     {
       "titre": "Loi de finances pour 2027 - Vie publique",
@@ -37,6 +37,19 @@
         {
           "titre": "Lien vers la publication repérée (Google Actualités)",
           "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNZ3ZvVUFGdlp6RXQ1S1NxOTdiaXR3NjZRV0hyRUFxVzhvVVFaZEtrQWlkX3F6dVB2M3o2RWgzTzZna3pINDg2UXBqVDRoYW1uNFFzbEhrdllYemFBMlBtUDVZcEltUUdscm5Kb1JsWS1hM2RiM1ZrLXdkc0xlOWd1XzdJS0FHVVQzZFBPem85Z3RJanBYbkNhZnVfZ1ZVaUFJbFFnTE94V3djcUQ1dTlOOVBIOVN3N2s?oc=5"
+        }
+      ]
+    },
+    {
+      "titre": "Collectivités locales et assurances - Sénat",
+      "date": "2026-12-31",
+      "type": "Repérage documentaire",
+      "statut": "Non vérifié — signalement RSS, à contrôler dans la source originale",
+      "resume": "Publication repérée automatiquement dans un flux d’actualités. Son contenu, sa date et ses affirmations n’ont pas été vérifiés indépendamment. Ouvrir la source avant toute conclusion.",
+      "sources": [
+        {
+          "titre": "Lien vers la publication repérée (Google Actualités)",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5aanJfQ0NzeGF6RDNPOFY5aDVyeUpoYXlUc2JkcmNIcWhZTklVenBzS2pmdWZ6bDZSVG9xTFd5SkZ3bzIxMkl4MTJfMzlRUFpLTW5zd2I3YWlsRV8zb1FlSkRTemtxc0N1aWpj?oc=5"
         }
       ]
     },
